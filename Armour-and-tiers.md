@@ -37,6 +37,8 @@ A blow on the face that lands low lands on the lower face (about one face hit in
 
 A face wrap or jaw guard an old save has in the mask slot moves down to the lower face as you come into the world.
 
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/face_gear.png" alt="The night-vision goggles, the detector and the mouth armour plate" width="400">
+
 ### Night-vision goggles
 
 Cheap twin-tube goggles worn over the upper face, upper face armour +2, and the only cheaply made piece of tier VI. Two string, an iron ingot, two blue stained glass panes and a redstone make them, and the recipe unlocks with your first redstone; the station sells them too, for 150 salt.

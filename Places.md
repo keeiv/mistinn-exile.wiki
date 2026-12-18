@@ -15,6 +15,8 @@ Real drop stations stand here and there across the land too (uncommon): a one-ti
 
 ## Structures of the fog shore
 
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/salt_cairn.png" alt="A salt cairn in the badlands" width="220"> <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/anchor_wreck.png" alt="An anchor wreck half sunk in the sand of a beach" width="220"> <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/watchpost.png" alt="A mist watchpost at the edge of a forest" width="220">
+
 | Structure | Where | What it holds |
 | --- | --- | --- |
 | Drop station | On land, uncommon | A one-time bell; a supply barrel with stone and iron weapons, rations and tier I–II gear |

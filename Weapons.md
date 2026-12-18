@@ -8,6 +8,8 @@ Each weapon has vanilla-style art and a held model, its own swing and hit sounds
 
 Six branches (blade, greatsword, spear, dagger, hammer, scythe) in five materials (wood, stone, iron, diamond, netherite), so there is something to fight with from day one. The branch sets the swing, the footprint and the feel:
 
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/weapon_families.png" alt="An iron weapon of each branch: top row left to right blade, greatsword, spear; bottom row dagger, hammer, scythe" width="400">
+
 | Branch | Swing | Attacks per second | Reach | Footprint | Recipe (`X` material, `#` stick, `.` empty) |
 | --- | --- | --- | --- | --- | --- |
 | Blade | Diagonal slash, upper right to lower left | 1.6 | 3 | 1×3 | `..X` / `.X.` / `#..` |
@@ -33,7 +35,7 @@ Materials match vanilla tools (any planks, cobblestone-like stones, iron ingots,
 
 The Anchor Blade, the Sunken Bell Greatsword, the Mistwalker Spear and the Salt Fang, one to a branch. A Gilded hunter can forge the Anchor Blade and the Sunken Bell Greatsword, a Frostsilver hunter the Mistwalker Spear and the Salt Fang; once made, they work in anyone's hands (see [Getting started](Getting-started#gilded-and-frostsilver)).
 
-<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/anchor_blade.png" alt="The anchor blade" width="200">
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/anchor_blade.png" alt="The Anchor Blade" width="150"> <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/bell_greatsword.png" alt="The Sunken Bell Greatsword" width="150"> <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/mist_spear.png" alt="The Mistwalker Spear" width="150"> <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/salt_fang.png" alt="The Salt Fang" width="150">
 
 | Weapon | Swing | Damage | Attacks per second | Reach |
 | --- | --- | --- | --- | --- |
@@ -60,9 +62,9 @@ How the three keepers fight is under [Lamp keepers](Lamp-keepers).
 
 ## Flintlock and pistol
 
-<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/flintlock.png" alt="The flintlock" width="200" align="right">
-
 Taken from pirates: a captain always carries a pistol, a marksman now and then leaves a musket, and the captain's chest may hold one.
+
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/flintlock.png" alt="The musket" width="200"> <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/flintlock_pistol.png" alt="The pistol" width="200">
 
 - Hold use to raise and aim, let go to fire one paper cartridge.
 - The musket reaches further and hits harder; the pistol comes up quicker.
@@ -70,9 +72,9 @@ Taken from pirates: a captain always carries a pistol, a marksman now and then l
 
 Where the pirates are is under [Places](Places#pirates-of-the-fog-sea).
 
-<br clear="right">
-
 ## Special arrows
+
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/arrows.png" alt="The five special arrows, left to right blast, frost, shock, gilt and chime" width="200" align="right">
 
 For bow or crossbow:
 
@@ -81,6 +83,8 @@ For bow or crossbow:
 - **Shock arrow** (a copper ingot, redstone and four arrows): does 2 more and jolts the hand, so its weapon flies out and must be picked up; great foes like the keepers keep their grip.
 - **Gilt arrow** (gilt dust and four arrows): what it strikes shines through the mist for thirty seconds and cannot be lost.
 - **Chime arrow** (a rime bell shard and four arrows): rings where it lands, and what hunts by ear within 24 blocks and is not yet on you goes there instead: a way to draw things off.
+
+<br clear="right">
 
 About one skeleton in seven carries a blast, frost or shock arrow: its arrowhead wisps its colour as it draws (red-brown, ice blue, yellow), it looses slower and wider, and is rocked back a moment after; brought down, it may leave a few.
 

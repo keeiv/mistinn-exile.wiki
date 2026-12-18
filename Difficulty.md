@@ -24,6 +24,8 @@ Hunter's other rules (no limb is lost, a fall leaves no gravestone) are under [S
 
 ## Rust Anchor's rules
 
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/rust_anchor_station.png" alt="Rust Anchor station: the great anchor driven slantwise into the sea, and the decks round it" width="400">
+
 Rust Anchor also lives by the station's rules. On the training ground, lost limbs and the heavier death do not apply.
 
 The safe box grows to 3x3 (2x2 otherwise); see [Grid inventory](Grid-inventory).

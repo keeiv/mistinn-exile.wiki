@@ -4,6 +4,8 @@ Terra's own people, how a lit homestead works and grows, and the commissions and
 
 ## The tillers' settlements
 
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/terra_settlement.png" alt="A tillers' settlement in a terrace valley" width="400">
+
 Every Terra valley holds a settlement of crystal tillers, built whole once the ground round it has loaded and turned (and never where someone's block entities stand).
 
 | Facility | What it looks like |
@@ -26,6 +28,8 @@ Every Terra valley holds a settlement of crystal tillers, built whole once the g
 Harm any of them and the whole settlement holds it against you for five minutes: the warden attacks and the elder will not trade.
 
 ## Waking a homestead
+
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/terra_homestead.png" alt="A homestead once it is lit" width="400">
 
 Use three crystal cores on the hub core and it wakes: the settlement becomes every hunter's homestead. A crown elder leaves enough cores; see [Ecosystems](Ecosystems#terras-creatures).
 
@@ -160,6 +164,8 @@ A mountaintop above the clouds, from where the forebears meant to go up into the
 - **Relic**: the launch key, in the control room's safe.
 
 ### The Edge of Shi-da's Rift
+
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/rift_edge.png" alt="The broken islands of the observatory floating over the clouds, and the bridge climbing from the base" width="400">
 
 When the craft went up from the station the sky tore, and Shi-da's observatory was dragged up after it and dropped back, broken into islands floating over the void, the tear right overhead.
 

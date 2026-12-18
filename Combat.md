@@ -102,6 +102,8 @@ In first person you have a body: look down and there is your chest, your legs wa
 
 ## Golden bells
 
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/golden_bell.png" alt="A golden bell by its stone shrine" width="400">
+
 Ring one to set your respawn point; the ring also restores you: every part whole (a lost limb stays lost), bleeding stopped and bones set, tourniquets and splints off, fed, the fire out, and every harmful status effect gone.
 
 Each bell cools for an hour of real time for each hunter apart, so teammates need not wait for you. The border world has no such metal, so they cannot be crafted.
@@ -115,6 +117,8 @@ Each bell cools for an hour of real time for each hunter apart, so teammates nee
 - **The end of the mission**: the view darkens to red words saying the mission is terminated, the cause of death and a line from Rust Anchor that fits it. *Return to the mission* respawns you at your golden bell; *Rest* saves and goes back to the title screen. Below them, a heart run through by a short knife slowly stops; after an execution the heart is bitten open, and the word *executed* in the cause is crimson.
 
 ### Residue and gravestones
+
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/gravestone.png" alt="A gravestone left where a hunter fell" width="400">
 
 When you fall, all the salt you carry becomes residue, and everything else you carry (gear, hotbar, pockets, chest rig and backpack; not the safe box) goes into the same gravestone instead of onto the ground; right-click it to take it all back.
 

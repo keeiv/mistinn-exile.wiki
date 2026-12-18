@@ -12,6 +12,8 @@ On Easy and Normal every hunter gets some medicine once per world: two tournique
 
 Where bleeding, broken bones and destroyed parts come from is under [Combat](Combat#body-parts).
 
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/medicine.png" alt="The potent injector, the surgery kit, painkillers and a splint" width="400">
+
 | Item | What it does |
 | --- | --- |
 | Tourniquet | Takes 2 s to tie and stops bleeding on the part losing the most blood. After 3 minutes under a tourniquet, the part starts to die. Only a surgery kit takes it off. |
@@ -75,6 +77,8 @@ Let go before the pin is out and it goes back in, nothing spent. While one is he
 - Some of the walking dead carry one too (in the off hand): hear the fuse hiss, and look away.
 - From the twentieth day some of the walking dead turn away behind an arm (you see it go up); a raised shield or a wall of smoke takes most of the flash.
 
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/throwables.png" alt="A salt bomb, a flare, a flashbang, a bell lure and a ring smoke" width="240" align="right">
+
 What the tooltips say:
 
 - **Salt Bomb**: A clay pot packed with coarse salt and black powder. Salt kills nothing in the fog, but it makes it step back.
@@ -82,6 +86,8 @@ What the tooltips say:
 - **Bell Lure**: A small brass bell on a lead sinker, wound up. The bell keepers say what walks the fog follows a bell.
 - **Ring Smoke**: A tin with a ring of vents round its waist, packed with damp sawdust and saltpetre. In the fog, a wall you can make is worth more than one you find.
 - **Flashbang**: A rolled card canister of ground glowstone and powder. In the mist, a moment of white is worse than the dark.
+
+<br clear="right">
 
 ## Working against each other
 
