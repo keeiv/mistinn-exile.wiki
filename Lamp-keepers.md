@@ -41,16 +41,6 @@ The Snuffer keeps no fixed order. It watches you all the time: how far off you s
 
 37 moves in all, each opening with its own sound and motion; a feint borrows the move it imitates. A heavy move's windup is at least 0.7 seconds, a light one's at least 0.4, a grab's at least 0.8.
 
-Three of them to learn first:
-
-| Move | Tell | Where it lands |
-| --- | --- | --- |
-| Sweep | The lantern flares, it leans back, and metal scrapes | Torso, or the arm on that side |
-| Slam | Salt crackles underfoot and grains rise where it will land | The shockwave takes both legs |
-| Hook | The hook is drawn back and the chain snaps taut | Drags you in, then strikes your face; only a mask helps |
-
-All of them by kind:
-
 | Kind | Moves | Where they land |
 | --- | --- | --- |
 | Footwork | Sidesteps, a backstep, circling, a back leap, a slide, a rush | The slide takes both legs; the rush closes 8 blocks in 0.4 seconds and ends in a thrust to the torso |
