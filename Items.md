@@ -10,8 +10,6 @@ On Easy and Normal every hunter gets some medicine once per world: two tournique
 
 ## Medicine
 
-<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/tourniquet.png" alt="A tourniquet" width="200" align="right">
-
 Where bleeding, broken bones and destroyed parts come from is under [Combat](Combat#body-parts).
 
 | Item | What it does |
@@ -22,7 +20,7 @@ Where bleeding, broken bones and destroyed parts come from is under [Combat](Com
 | Potent Injector | 3 s to inject; then 60 health over 4 s to living parts, most hurt first. |
 | Surgery Kit | 8 s of surgery on the part that needs it most: a destroyed part comes back to 24 health first, then broken bones are set, tourniquets taken off and bleeding stitched (head, torso, legs, then arms). 3 uses. |
 
-<br clear="right">
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/tourniquet.png" alt="A tourniquet" width="200" align="right">
 
 What the tooltips say:
 
@@ -31,6 +29,8 @@ What the tooltips say:
 - **Painkillers**: A small white bottle of bitter, numbing tablets; brine has long since blurred the label. The pain is still there. It is only kept somewhere else for now.
 - **Potent Injector**: An autoinjector from the Rust Anchor infirmary; the dose is cold as the ebb tide. It saves what is still alive. It cannot bring back what is dead.
 - **Surgery Kit**: A cloth roll of blade, needle and thread; the old blood on it dried long ago. What is sewn back moves, but never quite does as it is told.
+
+<br clear="right">
 
 ## Repair kits
 

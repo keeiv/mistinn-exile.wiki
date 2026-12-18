@@ -31,9 +31,9 @@ Materials match vanilla tools (any planks, cobblestone-like stones, iron ingots,
 
 ## Named weapons
 
-<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/anchor_blade.png" alt="The anchor blade" width="200" align="right">
-
 The Anchor Blade, the Sunken Bell Greatsword, the Mistwalker Spear and the Salt Fang, one to a branch. A Gilded hunter can forge the Anchor Blade and the Sunken Bell Greatsword, a Frostsilver hunter the Mistwalker Spear and the Salt Fang; once made, they work in anyone's hands (see [Getting started](Getting-started#gilded-and-frostsilver)).
+
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/anchor_blade.png" alt="The anchor blade" width="200">
 
 | Weapon | Swing | Damage | Attacks per second | Reach |
 | --- | --- | --- | --- | --- |
@@ -43,8 +43,6 @@ The Anchor Blade, the Sunken Bell Greatsword, the Mistwalker Spear and the Salt 
 | Salt Fang | Two crossing cuts in one swing | 5 | 2.6 | 2.6 |
 
 Damage is the tooltip value (including the 1 point of a bare hand).
-
-<br clear="right">
 
 ## Special weapons
 
