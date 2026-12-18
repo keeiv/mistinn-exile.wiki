@@ -2,8 +2,6 @@
 
 Terra's own people, how a lit homestead works and grows, and the commissions and expeditions they hand you.
 
-## Crystal tillers and homesteads
-
 Every Terra valley holds a settlement of crystal tillers, built whole once the ground round it has loaded and turned (and never where someone's block entities stand): a round deck plaza; the hub core on a stepped plinth braced on four sides, under a finned hub spire; three relay pylons, each a four-legged base, a lattice mast and a head hung with ceramic insulators, with crystal cables laid along the deck to the hub; a workshop (with a workbench inside for mending gear; ribbed wall panels with vents, chamfered corner posts, windows with sills and shades, a canopy and sign over the door, a fan unit on its roof, hazard plates before its door), a crystal refinery, a crystal field with its water channel, cargo crates.
 
 When the hub wakes, the spire, the pylons, the cables, the refinery, the turrets, the roof fan and the workshop's windows, corner strips and canopy light with it. The eighteen facility blocks are like bedrock: they cannot be broken, blown up or pushed, and have no recipe and no drop.

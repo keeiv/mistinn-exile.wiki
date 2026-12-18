@@ -51,114 +51,114 @@ The six helmets from the Rustskin Hood to the Bellkeeper Crown, as they look in 
 
 ## Main line
 
-| Tier | Piece | Description |
-| --- | --- | --- |
-| N | Rustleather Hood | Sewn from scrap sails and rusted hide. Keeps off the mist, not the blade. |
-| N | Rustleather Face Wrap | A strip of rusted leather over mouth and nose against grit and mist. It stops no blade, but no one sees your face. |
-| N | Rustleather Vest | Layers of rusted hide tied with rope. Better than nothing: a hunter's first coat. |
-| N | Rustleather Bandolier | Two small pouches sewn onto an old belt; the buckles rusted long ago. Better than nothing: at least your hand can reach them. |
-| N | Rust-Buckle Sack | A sack tied shut with a rusted buckle. Holds a day's food and a little luck. |
-| N | Rustleather Leg Wraps | Strips of rusted leather wound round and round the legs. They loosen as you walk. Tie them again. |
-| N | Rustleather Boots | Short boots sewn from rusted leather, soled with an old tyre. They whisper on the salt flats. |
-| I | Dockhand Helm | A Rust Anchor porter's helm, more rivets than padding. Wear it long and you hear the cranes. |
-| I | Dockhand Goggle Mask | An iron mesh mask against flying splinters; every docker has one. Anyone ever whipped by a mooring line wants one. |
-| I | Dockhand Plate | A porter's iron-strip vest. Takes knocks, not cuts. Just heavy enough to remind you you're standing. |
-| I | Dockhand Belt Rig | A canvas tool rig from the docks, four pouches open to the top. It held hooks and rope. Now it holds your life. |
-| I | Dock Canvas Bag | A porter's canvas bag: hard-wearing, not picky. The most common pack at Rust Anchor. |
-| I | Dockhand Leg Guards | Canvas work trousers lined with iron, thickest at the knees. Kneel on deck all day and feel nothing. |
-| I | Dockhand Work Boots | Steel-capped work boots against dropped cargo. The laces are unpicked mooring line. |
-| II | Tidewatch Helm | Worn by the tide patrol along the ebb line. Its fin parts the sea mist, a little. |
-| II | Tidewatch Mask | Sea glass for eye windows, clear even when a wave breaks over you. The breathing holes are shaped like gills. |
-| II | Tidewatch Cuirass | Salt-cured leather with sea glass set in the chest. Unafraid of the tide, and hardly of the blade. |
-| II | Tidewatch Chest Rig | The Tidewatch's light rig, a square pouch at the centre for the signal lamp. Before the tide turns, everything must be one hand away. |
-| II | Tidewatch Pack | The tide patrol's long pack, made for climbing reefs. Its bottom is lined with waterproof salt cloth. |
-| II | Tidewatch Greaves | Light scale greaves that do not sink when wet. The Tidewatch run the shallows, so only the front is covered. |
-| II | Tidewatch Waders | Tall waterproof boots: wade into the shallows and stay dry. A small knife hides in the shaft. |
-| III | Anchorguard Helm | The station guard's helm, an anchor cast on the brow. Given only to those who held three tides. |
-| III | Anchorguard Jaw Guard | A wrought iron jaw guard with an anchor on the chin. When an Anchorguard speaks, the voice rings inside it. |
-| III | Anchorguard Plate | Station guard plate with a gilded anchor badge. Wear it and you are a wall of the station. |
-| III | Anchorguard Chest Rig | Standard Anchorguard kit: two square pouches and a row of upright ones. First thing the station teaches: never let your hand search. |
-| III | Anchorguard Rucksack | Three compartments: food, ammunition, odds and ends. Anchorguards say the untidy don't survive two tides. |
-| III | Anchorguard Greaves | Anchorguard plate for the legs, the hinges oiled. Stand firm and you hold the line. |
-| III | Anchorguard War Boots | Iron-shod boots with anchor-shaped studs in the heel. Step on a deck and the whole ship hears. |
-| IV | Mistwalker Visor | Mist-glass in the visor shows shapes in thick fog. Mistwalkers say seeing too clearly costs too. |
-| IV | Mistwalker Filter Mask | Eye windows ground from mist glass that sees through thin fog. The filter is packed with salt: every breath of mist tastes of the sea. |
-| IV | Mistwalker Harness | Heavy plate; its mist-crystal belt spreads a blow. Slows you down, and keeps you alive longer. |
-| IV | Mistwalker Chest Rig | Made for long hours in the mist; waterproof and hard-wearing. Four long pouches across the chest, each known by touch. |
-| IV | Mistwalker Pack | A large climbing pack for long trips into the zone. A knot for the way back is tied to its strap. |
-| IV | Mistwalker Greaves | Leather and iron overlapped so the knee bends without a sound. In the mist, footsteps are deadlier than blades. |
-| IV | Mistwalker Climbing Boots | Grippy climbing boots with soles made for wet rock shores. On the lighthouse stairs, they will not let you slip. |
-| V | Bellkeeper Crown | Cast after the golden bells; it hums when still. Only those who understand the toll can bear it. |
-| V | Bellkeeper Faceplate | A golden faceplate cast with a bell on the brow. Wearing it, you hear bells from very far away. |
-| V | Bellkeeper Mail | Forged of a metal the border world lacks, like the bells. When struck, it rings very softly. |
-| V | Bellkeeper Tactical Vest | The vest Bellkeepers wear on their rounds; so many pockets you must remember them. A tiny bell is stitched on every flap. |
-| V | Bellkeeper Frame | A metal load frame Bellkeepers use to carry bell shards. Heavy, but it brings the whole haul home. |
-| V | Bellkeeper Greaves | Gold-edged greaves, heavy and steady. No one has ever seen a Bellkeeper run. |
-| V | Bellkeeper Iron Boots | Heavy gold-iron boots; every step swings like a pendulum. They say Bellkeepers keep time by their footsteps. |
-| VI | Rust God's Skull | A skull from deep in the zone, crusted with rust and salt. Its wearer dreams of tides running backwards. |
-| VI | Rust God's Face | Someone's face bone, stained red by rust. It remembers better than you where to look. |
-| VI | Rust God's Scales | Bone scales overlapping; no one knows whose they were. It remembers the zone's paths better than you. |
-| VI | Rust God's Harness | Bone plates strung into a rig, the pouches set like ribs. When you put it on, it seems to breathe as well. |
-| VI | Rust God's Reliquary | A huge bone-framed case, roomier inside than out. No one knows where its first bearer went. |
+| Piece | Description |
+| --- | --- |
+| <sub>N</sub>&nbsp;Rustleather Hood | Sewn from scrap sails and rusted hide. Keeps off the mist, not the blade. |
+| <sub>N</sub>&nbsp;Rustleather Face Wrap | A strip of rusted leather over mouth and nose against grit and mist. It stops no blade, but no one sees your face. |
+| <sub>N</sub>&nbsp;Rustleather Vest | Layers of rusted hide tied with rope. Better than nothing: a hunter's first coat. |
+| <sub>N</sub>&nbsp;Rustleather Bandolier | Two small pouches sewn onto an old belt; the buckles rusted long ago. Better than nothing: at least your hand can reach them. |
+| <sub>N</sub>&nbsp;Rust-Buckle Sack | A sack tied shut with a rusted buckle. Holds a day's food and a little luck. |
+| <sub>N</sub>&nbsp;Rustleather Leg Wraps | Strips of rusted leather wound round and round the legs. They loosen as you walk. Tie them again. |
+| <sub>N</sub>&nbsp;Rustleather Boots | Short boots sewn from rusted leather, soled with an old tyre. They whisper on the salt flats. |
+| <sub>I</sub>&nbsp;Dockhand Helm | A Rust Anchor porter's helm, more rivets than padding. Wear it long and you hear the cranes. |
+| <sub>I</sub>&nbsp;Dockhand Goggle Mask | An iron mesh mask against flying splinters; every docker has one. Anyone ever whipped by a mooring line wants one. |
+| <sub>I</sub>&nbsp;Dockhand Plate | A porter's iron-strip vest. Takes knocks, not cuts. Just heavy enough to remind you you're standing. |
+| <sub>I</sub>&nbsp;Dockhand Belt Rig | A canvas tool rig from the docks, four pouches open to the top. It held hooks and rope. Now it holds your life. |
+| <sub>I</sub>&nbsp;Dock Canvas Bag | A porter's canvas bag: hard-wearing, not picky. The most common pack at Rust Anchor. |
+| <sub>I</sub>&nbsp;Dockhand Leg Guards | Canvas work trousers lined with iron, thickest at the knees. Kneel on deck all day and feel nothing. |
+| <sub>I</sub>&nbsp;Dockhand Work Boots | Steel-capped work boots against dropped cargo. The laces are unpicked mooring line. |
+| <sub>II</sub>&nbsp;Tidewatch Helm | Worn by the tide patrol along the ebb line. Its fin parts the sea mist, a little. |
+| <sub>II</sub>&nbsp;Tidewatch Mask | Sea glass for eye windows, clear even when a wave breaks over you. The breathing holes are shaped like gills. |
+| <sub>II</sub>&nbsp;Tidewatch Cuirass | Salt-cured leather with sea glass set in the chest. Unafraid of the tide, and hardly of the blade. |
+| <sub>II</sub>&nbsp;Tidewatch Chest Rig | The Tidewatch's light rig, a square pouch at the centre for the signal lamp. Before the tide turns, everything must be one hand away. |
+| <sub>II</sub>&nbsp;Tidewatch Pack | The tide patrol's long pack, made for climbing reefs. Its bottom is lined with waterproof salt cloth. |
+| <sub>II</sub>&nbsp;Tidewatch Greaves | Light scale greaves that do not sink when wet. The Tidewatch run the shallows, so only the front is covered. |
+| <sub>II</sub>&nbsp;Tidewatch Waders | Tall waterproof boots: wade into the shallows and stay dry. A small knife hides in the shaft. |
+| <sub>III</sub>&nbsp;Anchorguard Helm | The station guard's helm, an anchor cast on the brow. Given only to those who held three tides. |
+| <sub>III</sub>&nbsp;Anchorguard Jaw Guard | A wrought iron jaw guard with an anchor on the chin. When an Anchorguard speaks, the voice rings inside it. |
+| <sub>III</sub>&nbsp;Anchorguard Plate | Station guard plate with a gilded anchor badge. Wear it and you are a wall of the station. |
+| <sub>III</sub>&nbsp;Anchorguard Chest Rig | Standard Anchorguard kit: two square pouches and a row of upright ones. First thing the station teaches: never let your hand search. |
+| <sub>III</sub>&nbsp;Anchorguard Rucksack | Three compartments: food, ammunition, odds and ends. Anchorguards say the untidy don't survive two tides. |
+| <sub>III</sub>&nbsp;Anchorguard Greaves | Anchorguard plate for the legs, the hinges oiled. Stand firm and you hold the line. |
+| <sub>III</sub>&nbsp;Anchorguard War Boots | Iron-shod boots with anchor-shaped studs in the heel. Step on a deck and the whole ship hears. |
+| <sub>IV</sub>&nbsp;Mistwalker Visor | Mist-glass in the visor shows shapes in thick fog. Mistwalkers say seeing too clearly costs too. |
+| <sub>IV</sub>&nbsp;Mistwalker Filter Mask | Eye windows ground from mist glass that sees through thin fog. The filter is packed with salt: every breath of mist tastes of the sea. |
+| <sub>IV</sub>&nbsp;Mistwalker Harness | Heavy plate; its mist-crystal belt spreads a blow. Slows you down, and keeps you alive longer. |
+| <sub>IV</sub>&nbsp;Mistwalker Chest Rig | Made for long hours in the mist; waterproof and hard-wearing. Four long pouches across the chest, each known by touch. |
+| <sub>IV</sub>&nbsp;Mistwalker Pack | A large climbing pack for long trips into the zone. A knot for the way back is tied to its strap. |
+| <sub>IV</sub>&nbsp;Mistwalker Greaves | Leather and iron overlapped so the knee bends without a sound. In the mist, footsteps are deadlier than blades. |
+| <sub>IV</sub>&nbsp;Mistwalker Climbing Boots | Grippy climbing boots with soles made for wet rock shores. On the lighthouse stairs, they will not let you slip. |
+| <sub>V</sub>&nbsp;Bellkeeper Crown | Cast after the golden bells; it hums when still. Only those who understand the toll can bear it. |
+| <sub>V</sub>&nbsp;Bellkeeper Faceplate | A golden faceplate cast with a bell on the brow. Wearing it, you hear bells from very far away. |
+| <sub>V</sub>&nbsp;Bellkeeper Mail | Forged of a metal the border world lacks, like the bells. When struck, it rings very softly. |
+| <sub>V</sub>&nbsp;Bellkeeper Tactical Vest | The vest Bellkeepers wear on their rounds; so many pockets you must remember them. A tiny bell is stitched on every flap. |
+| <sub>V</sub>&nbsp;Bellkeeper Frame | A metal load frame Bellkeepers use to carry bell shards. Heavy, but it brings the whole haul home. |
+| <sub>V</sub>&nbsp;Bellkeeper Greaves | Gold-edged greaves, heavy and steady. No one has ever seen a Bellkeeper run. |
+| <sub>V</sub>&nbsp;Bellkeeper Iron Boots | Heavy gold-iron boots; every step swings like a pendulum. They say Bellkeepers keep time by their footsteps. |
+| <sub>VI</sub>&nbsp;Rust God's Skull | A skull from deep in the zone, crusted with rust and salt. Its wearer dreams of tides running backwards. |
+| <sub>VI</sub>&nbsp;Rust God's Face | Someone's face bone, stained red by rust. It remembers better than you where to look. |
+| <sub>VI</sub>&nbsp;Rust God's Scales | Bone scales overlapping; no one knows whose they were. It remembers the zone's paths better than you. |
+| <sub>VI</sub>&nbsp;Rust God's Harness | Bone plates strung into a rig, the pouches set like ribs. When you put it on, it seems to breathe as well. |
+| <sub>VI</sub>&nbsp;Rust God's Reliquary | A huge bone-framed case, roomier inside than out. No one knows where its first bearer went. |
 
 ## Light line
 
-| Tier | Piece | Description |
-| --- | --- | --- |
-| N | Scavenger's Cloth Cap | A cap patched and patched again, a scrap of tin sewn in. It stops little, but you hear the footsteps. |
-| N | Scavenger's Padded Coat | A coat stuffed with rags, the cuffs tied with rope. Warm, light, good against scrapes. |
-| N | Scavenger's Hip Pouch | A small cloth pouch hung at the small of the back. It holds a few things and never gets in the way. |
-| I | Fisher's Oilskin Hat | A waxed oilskin sou'wester, the brim long at the back. No sea wind gets in, nor fog. |
-| I | Fisher's Oilskin Coat | A long waxed oilskin coat, fish hooks in the pockets. Wet, it still weighs nothing. |
-| I | Fisher's Sling Bag | A slung oilskin bag with a cork float. A fisher's whole day is in it. |
-| II | Tide Scout Light Helm | A thin leather helm, close to the head, few rivets. Tide scouts outrun the tide. |
-| II | Tide Scout Leathers | Close green leathers, riveted only where it matters. Tide scouts trust their feet, not their armour. |
-| II | Tide Scout Daypack | A thin leather daypack, two small pockets on top. Reach in without stopping. |
-| III | Anchor Scout Helm | The anchor scouts' open-faced helm, a small anchor on the brow. It sees far, and clearly. |
-| III | Anchor Scout Jack | A quilted navy leather jack, a small anchor pinned at the chest. Half the weight of the issue armour. |
-| III | Anchor Assault Pack | An Anchorguard's assault pack, a flat pocket in front. Only what one fight needs. |
-| IV | Mistveil Hood | A quilted hood that swallows sound, a teal glass bead sewn on. In the fog not even your breath is heard. |
-| IV | Mistveil Quilted Armour | Layer on layer of quilting that swallows sound; no step is heard. The mist-hidden come from behind. |
-| IV | Mistveil Light Pack | A quilted pack, three little pouches on top. Walk with it and make no sound. |
-| V | Bell Herald Helm | A herald's light helm, gold-edged, a small bell stuffed with cotton. The bell is silent so the word runs fast. |
-| V | Bell Herald Coat | A gold-edged linen herald's coat, a bell embroidered on the back. Whoever wears it is sent farthest. |
-| V | Bell Herald's Satchel | A gold-edged herald's satchel, a message tube at the side. The letter matters more than the life. |
-| VI | Rustfeather Crown | A crown of rust-red feathers held up by slivers of bone. Wear it and the fog makes way. |
-| VI | Rustfeather Mantle | A mantle of rust-red feathers, bone for shoulders. As light as a breath of rust. |
-| VI | Rustfeather Pouch | A feather pouch on a bone frame, the feathers standing up at the back. So light it is barely there. |
+| Piece | Description |
+| --- | --- |
+| <sub>N</sub>&nbsp;Scavenger's Cloth Cap | A cap patched and patched again, a scrap of tin sewn in. It stops little, but you hear the footsteps. |
+| <sub>N</sub>&nbsp;Scavenger's Padded Coat | A coat stuffed with rags, the cuffs tied with rope. Warm, light, good against scrapes. |
+| <sub>N</sub>&nbsp;Scavenger's Hip Pouch | A small cloth pouch hung at the small of the back. It holds a few things and never gets in the way. |
+| <sub>I</sub>&nbsp;Fisher's Oilskin Hat | A waxed oilskin sou'wester, the brim long at the back. No sea wind gets in, nor fog. |
+| <sub>I</sub>&nbsp;Fisher's Oilskin Coat | A long waxed oilskin coat, fish hooks in the pockets. Wet, it still weighs nothing. |
+| <sub>I</sub>&nbsp;Fisher's Sling Bag | A slung oilskin bag with a cork float. A fisher's whole day is in it. |
+| <sub>II</sub>&nbsp;Tide Scout Light Helm | A thin leather helm, close to the head, few rivets. Tide scouts outrun the tide. |
+| <sub>II</sub>&nbsp;Tide Scout Leathers | Close green leathers, riveted only where it matters. Tide scouts trust their feet, not their armour. |
+| <sub>II</sub>&nbsp;Tide Scout Daypack | A thin leather daypack, two small pockets on top. Reach in without stopping. |
+| <sub>III</sub>&nbsp;Anchor Scout Helm | The anchor scouts' open-faced helm, a small anchor on the brow. It sees far, and clearly. |
+| <sub>III</sub>&nbsp;Anchor Scout Jack | A quilted navy leather jack, a small anchor pinned at the chest. Half the weight of the issue armour. |
+| <sub>III</sub>&nbsp;Anchor Assault Pack | An Anchorguard's assault pack, a flat pocket in front. Only what one fight needs. |
+| <sub>IV</sub>&nbsp;Mistveil Hood | A quilted hood that swallows sound, a teal glass bead sewn on. In the fog not even your breath is heard. |
+| <sub>IV</sub>&nbsp;Mistveil Quilted Armour | Layer on layer of quilting that swallows sound; no step is heard. The mist-hidden come from behind. |
+| <sub>IV</sub>&nbsp;Mistveil Light Pack | A quilted pack, three little pouches on top. Walk with it and make no sound. |
+| <sub>V</sub>&nbsp;Bell Herald Helm | A herald's light helm, gold-edged, a small bell stuffed with cotton. The bell is silent so the word runs fast. |
+| <sub>V</sub>&nbsp;Bell Herald Coat | A gold-edged linen herald's coat, a bell embroidered on the back. Whoever wears it is sent farthest. |
+| <sub>V</sub>&nbsp;Bell Herald's Satchel | A gold-edged herald's satchel, a message tube at the side. The letter matters more than the life. |
+| <sub>VI</sub>&nbsp;Rustfeather Crown | A crown of rust-red feathers held up by slivers of bone. Wear it and the fog makes way. |
+| <sub>VI</sub>&nbsp;Rustfeather Mantle | A mantle of rust-red feathers, bone for shoulders. As light as a breath of rust. |
+| <sub>VI</sub>&nbsp;Rustfeather Pouch | A feather pouch on a bone frame, the feathers standing up at the back. So light it is barely there. |
 
 ## Heavy line
 
-| Tier | Piece | Description |
-| --- | --- | --- |
-| N | Scrap Bucket Helm | A dented iron bucket with two eye slits cut in. Loud, heavy, and it holds. |
-| N | Scrap Plate | Scavenged iron plates riveted onto a leather vest. Three clanks to every step. |
-| N | Scrap Tool Harness | A tool harness of scrap and rope. Many pockets, much clatter. |
-| N | Scrap Frame | An iron frame lashed with everything picked up. Carry it all, slowly. |
-| I | Stevedore's Iron Helm | A stevedore's iron helm, its rim wrapped in thick hide. Crates have hit it, and fists. |
-| I | Stevedore's Heavy Leathers | Two hides stitched together, iron hooks at the shoulders. It bears cargo, and blows. |
-| I | Stevedore's Tool Vest | A thick leather tool vest, pockets across the chest. Hooks, rope, everything. |
-| I | Stevedore's Great Sack | A stevedore's great sack, thick rope round its mouth. Like carrying half a ship. |
-| II | Breakwater Heavy Helm | The breakwater guards' slate-grey heavy helm, grown with barnacles. Waves do not break it, nor blades. |
-| II | Breakwater Heavy Armour | Slate-grey iron armour, weed growing in the seams. On the wall, not even the waves move you. |
-| II | Breakwater Ammo Vest | A slate-grey canvas vest hung with ammo pouches. A night on the wall, all on the chest. |
-| II | Breakwater Supply Pack | The breakwater's supply pack, a bedroll on top. One guard's whole night is in it. |
-| III | Anchor Breacher Helm | The breachers' closed helm, covering the face. Worn by the first one through the door. |
-| III | Anchor Breacher Plate | The breachers' thick steel plate, a brass anchor at the chest. So heavy it takes two to put on. |
-| III | Anchor Assault Vest | The breachers' assault vest, four long pouches. Every pouch full before going in. |
-| III | Anchor Siege Pack | An Anchorguard's siege pack, pouches hung at both sides. Carry it, and the breachers will have you. |
-| IV | Mistwall Full Helm | A blackened purple full helm, its teal eye slits faintly lit. The mist wall never shows a face. |
-| IV | Mistwall Plate | Blackened purple plate, teal light in the seams. The mist wall stands before everyone. |
-| IV | Mistwall Ammo Vest | A heavy blackened purple vest, teal glass set in the flaps. More rounds than men. |
-| IV | Mistwall Expedition Pack | A blackened purple expedition pack, a teal lamp hung in front. The mist wall goes farthest, and slowest. |
-| V | Belltower Great Helm | A bell-shaped bronze great helm, engraved in rings. Strike it and the wearer hears the whole tower. |
-| V | Belltower Heavy Mail | Heavy bronze and gold mail, ringed with bell engravings. Every step rings like a bell. |
-| V | Belltower Heavy Vest | A heavy vest with bronze clasps, a bell on every pouch. Full, the whole body rings. |
-| V | Belltower Carrying Frame | A bronze carrying frame, a small bell slung beneath. What the bell tower moves house with. |
-| VI | Rust Coffin Skull | A rust-black iron skull, nailed to the face with bone. It does not come off; no one tries. |
-| VI | Rust Coffin Armour | A breastplate of rusted iron like a coffin lid, nailed with bone. Whoever wears it no longer fears dying. |
-| VI | Rust Coffin Harness | A harness of rusted iron plates and bone. Like wearing the lid of a coffin. |
-| VI | The Rust Coffin | A coffin of rusted iron, carried on the back. What it holds weighs more than the coffin. |
+| Piece | Description |
+| --- | --- |
+| <sub>N</sub>&nbsp;Scrap Bucket Helm | A dented iron bucket with two eye slits cut in. Loud, heavy, and it holds. |
+| <sub>N</sub>&nbsp;Scrap Plate | Scavenged iron plates riveted onto a leather vest. Three clanks to every step. |
+| <sub>N</sub>&nbsp;Scrap Tool Harness | A tool harness of scrap and rope. Many pockets, much clatter. |
+| <sub>N</sub>&nbsp;Scrap Frame | An iron frame lashed with everything picked up. Carry it all, slowly. |
+| <sub>I</sub>&nbsp;Stevedore's Iron Helm | A stevedore's iron helm, its rim wrapped in thick hide. Crates have hit it, and fists. |
+| <sub>I</sub>&nbsp;Stevedore's Heavy Leathers | Two hides stitched together, iron hooks at the shoulders. It bears cargo, and blows. |
+| <sub>I</sub>&nbsp;Stevedore's Tool Vest | A thick leather tool vest, pockets across the chest. Hooks, rope, everything. |
+| <sub>I</sub>&nbsp;Stevedore's Great Sack | A stevedore's great sack, thick rope round its mouth. Like carrying half a ship. |
+| <sub>II</sub>&nbsp;Breakwater Heavy Helm | The breakwater guards' slate-grey heavy helm, grown with barnacles. Waves do not break it, nor blades. |
+| <sub>II</sub>&nbsp;Breakwater Heavy Armour | Slate-grey iron armour, weed growing in the seams. On the wall, not even the waves move you. |
+| <sub>II</sub>&nbsp;Breakwater Ammo Vest | A slate-grey canvas vest hung with ammo pouches. A night on the wall, all on the chest. |
+| <sub>II</sub>&nbsp;Breakwater Supply Pack | The breakwater's supply pack, a bedroll on top. One guard's whole night is in it. |
+| <sub>III</sub>&nbsp;Anchor Breacher Helm | The breachers' closed helm, covering the face. Worn by the first one through the door. |
+| <sub>III</sub>&nbsp;Anchor Breacher Plate | The breachers' thick steel plate, a brass anchor at the chest. So heavy it takes two to put on. |
+| <sub>III</sub>&nbsp;Anchor Assault Vest | The breachers' assault vest, four long pouches. Every pouch full before going in. |
+| <sub>III</sub>&nbsp;Anchor Siege Pack | An Anchorguard's siege pack, pouches hung at both sides. Carry it, and the breachers will have you. |
+| <sub>IV</sub>&nbsp;Mistwall Full Helm | A blackened purple full helm, its teal eye slits faintly lit. The mist wall never shows a face. |
+| <sub>IV</sub>&nbsp;Mistwall Plate | Blackened purple plate, teal light in the seams. The mist wall stands before everyone. |
+| <sub>IV</sub>&nbsp;Mistwall Ammo Vest | A heavy blackened purple vest, teal glass set in the flaps. More rounds than men. |
+| <sub>IV</sub>&nbsp;Mistwall Expedition Pack | A blackened purple expedition pack, a teal lamp hung in front. The mist wall goes farthest, and slowest. |
+| <sub>V</sub>&nbsp;Belltower Great Helm | A bell-shaped bronze great helm, engraved in rings. Strike it and the wearer hears the whole tower. |
+| <sub>V</sub>&nbsp;Belltower Heavy Mail | Heavy bronze and gold mail, ringed with bell engravings. Every step rings like a bell. |
+| <sub>V</sub>&nbsp;Belltower Heavy Vest | A heavy vest with bronze clasps, a bell on every pouch. Full, the whole body rings. |
+| <sub>V</sub>&nbsp;Belltower Carrying Frame | A bronze carrying frame, a small bell slung beneath. What the bell tower moves house with. |
+| <sub>VI</sub>&nbsp;Rust Coffin Skull | A rust-black iron skull, nailed to the face with bone. It does not come off; no one tries. |
+| <sub>VI</sub>&nbsp;Rust Coffin Armour | A breastplate of rusted iron like a coffin lid, nailed with bone. Whoever wears it no longer fears dying. |
+| <sub>VI</sub>&nbsp;Rust Coffin Harness | A harness of rusted iron plates and bone. Like wearing the lid of a coffin. |
+| <sub>VI</sub>&nbsp;The Rust Coffin | A coffin of rusted iron, carried on the back. What it holds weighs more than the coffin. |
 
 ## Tiers and gear
 

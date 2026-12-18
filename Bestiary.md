@@ -2,8 +2,6 @@
 
 Every quarry the guide's bestiary keeps: what it is, its weakness, the tell before it strikes, and what it leaves behind.
 
-## Bestiary
-
 The guide's Bestiary bookmark keeps sixty-three creatures: the shore's, the three keepers, the pirates and bandits, the rift's, Terra's, the lantern fen's and the ochre spires', the deep places', the great beasts of the wilds, and the zombies, skeletons, spiders, creepers and others found everywhere.
 
 Once one strikes you, you strike it or it winds up at you, its name, a picture that turns after the pointer, and what it is are written down; one brought down tells its **weakness**, five its **tell** (a boss such as a keeper, the crown elder or the rift herald tells everything at once). Hunters within 24 blocks share the count. Old worlds fill in the bosses already brought down from the achievements earned.
