@@ -1,0 +1,105 @@
+<sub>[中文](戰鬥)</sub>
+
+Swings, stamina, rolls and guarding; how the six parts of the body take harm; and what happens when you fall.
+
+## At a glance
+
+**Swings.** Every blow has a wind-up, a strike, an overshoot and a recovery, and leaves a cut of vanilla-style pixel light where it lands, turned to the blow: the blade's diagonal, the greatsword's chop, the spear's line, the dagger's two crossing cuts, the hammer's sweep, the scythe's rising reap. Hold use to charge a **heavy blow** that hits everything in its reach. Third person twists and steps into it. In first person the view swings with the blow and jolts on a hit.
+
+**Stamina and rolls.** Swings, sprints and rolls cost stamina. The legs determine how far a roll goes and the arms shape its motion. Badly injured legs can force a dive, whose landing strains the upper body.
+
+**Guard and parry.** With a weapon in hand, press `Z` to bring it across your body for 0.6 seconds, for 10 stamina, at most once a second. A melee blow from in front within the first 0.25 seconds is **parried**: nothing taken, the attacker staggers for a second and a half and is pushed back, 18 stamina comes back and the view jolts; later in the guard only half is stopped. Blows from behind, arrows and blasts get through. A boss's blows, such as a keeper's, the crown elder's or the rift herald's, are never stopped whole (three tenths still land through a parry), but a parry counts against a keeper as a full heavy blow, so three in a row throw it off balance as well. Guide page 54.
+
+**Body parts.** Hearts are replaced by six parts (head, torso, both arms, both legs), 80 health each (up to 120 with constitution); three destroyed parts kill. Each part is protected only by the gear that covers it, and a destroyed one has lasting effects.
+
+**Bleeding and broken bones.** Blows can open a bleeding wound that slowly kills the part until a tourniquet stops it; falls, explosions and crushing blows can break a limb, which then works as if destroyed (a broken leg only dives) until surgery sets it; a splint holds it for a while.
+
+**Residue and gravestones.** When you fall, all the salt you carry becomes residue, and everything else you carry (gear, hotbar, pockets, chest rig and backpack; not the safe box) goes into the same gravestone instead of onto the ground; right-click it to take it all back. Fall again first and the old residue fades: the salt is lost and the things spill where the stone stood.
+
+**Death scene.** Killed by a creature, every other creature vanishes; the hunter drops to one knee, topples onto one side and turns to smoke. Other deaths are a plain fall. Then the mission ends: the cause, a line from Rust Anchor, and the choice to return or to rest.
+
+**Golden bells.** Ring one to set your respawn point; the ring also restores you: every part whole (a lost limb stays lost), bleeding stopped and bones set, tourniquets and splints off, fed, the fire out, and every harmful status effect gone. Each bell cools for an hour of real time for each hunter apart, so teammates need not wait for you. The border world has no such metal, so they cannot be crafted.
+
+**One-time bells.** Fragile bells cast from gold ore (ore or raw gold) and an iron chain. Ringing one restores you too. Every hunter can have it remember them once; it calls each one it remembers back once, and breaks after the last of them. A bell that has rung drops nothing when broken.
+
+## Swings, stamina and rolls
+
+| | |
+| --- | --- |
+
+- **Swings**: every blow has four beats: the wind-up strains harder towards its end and the arms shake, the strike breaks loose and accelerates, the weapon's weight carries the body past the line, and the recovery hauls it back. Heavy weapons wind up and recover longer.
+- **Sword qi**: every blow leaves a cut of vanilla-style pixel light where it lands, turned to the blow and mirrored for the left hand.
+- **Heavy blows**: with a weapon in hand, **hold use** to charge (a gauge appears under the crosshair) and **let go** to strike. A heavy blow hits everything in its reach, not only what the crosshair is on, for the weapon's damage × (1 + the charge), and 4% more per point of strength; at a full charge a bell chimes, and the blow breaks off the attack a creature it hits was winding up. Let go under 30% and nothing happens. You walk slowly and cannot sprint while charging, and stamina does not come back; letting go costs the swing's stamina × (1 + the charge) and 2 durability. Speed makes the charge quicker.
+
+| Branch | Full charge | Heavy blow |
+| --- | --- | --- |
+| Dagger | 0.6 s | Two crossing cuts across 90° in front, 0.6× each |
+| Blade | 0.8 s | A diagonal cut across 110° in front |
+| Spear | 0.9 s | Straight through a whole line, 2 blocks farther than usual |
+| Scythe | 1 s | A reap across 200° in front that drags what it catches toward you |
+| Hammer | 1.2 s | A sweep across 180° in front, with heavier knockback |
+| Greatsword | 1.3 s | A chop across 50° in front, 1 block farther, and the ground shakes where it lands (half damage) |
+
+| | |
+| --- | --- |
+
+- **View**: in first person the view turns, dips and tilts with the swing and jolts on a hit (harder for a heavy blow). Press `J` to turn this off; the setting is kept in `config/mistinn-client.properties`.
+- **Stamina**: 100 at most (3 more per point of constitution). Swings (misses too), sprinting and rolls cost it, and it starts coming back a second after you stop spending. At zero you cannot sprint or swing.
+
+| Weapon | Stamina per swing |
+| --- | --- |
+| Dagger | 7 |
+| Blade | 11 |
+| Spear | 13 |
+| Greatsword | 22 |
+| Hammer | 24 |
+| Scythe | 15 |
+| Anything else | 4 |
+
+- **Roll** (Left Alt): 22 stamina, in the direction you are moving, or a step back if you are not. You cannot be hit for 10 ticks on whole legs, fewer as they are hurt, and the roll gets shorter too.
+- **Guard** (`Z`): 10 stamina, held 0.6 seconds; the first 0.25 seconds parry (18 stamina back), later only half is stopped.
+- **The arms shape the roll**: a whole arm tucks in and pushes off; a destroyed arm hangs and is flung about, and the roll leans to that side; with both arms destroyed you roll over a shoulder.
+- **Dive**: an unsplinted broken leg or two destroyed legs without painkillers force a dive. It costs 28 stamina and gives no protection from blows. The usual landing spreads 12 points of damage over the living parts of the upper body.
+- A destroyed torso slows stamina recovery; destroyed legs make sprinting cost more.
+
+### Through your own eyes
+
+In first person you have a body: look down and there is your chest, your legs walking, your hands hanging at your sides with whatever they hold. They come up in front of you only to swing, charge, draw a bow, eat or dig, and sink back afterwards.
+
+- **The hand that holds it**: the work is done by the body's own arms, raised from its shoulders, fist closed on the grip of what it holds; a swing, a heavy blow, a drawn bow, a pick at work or food brought up is those hands moving the thing. No second pair of hands floats in front of the eye, and the body never loses its arms. While the hands work the body steps up under the eye and turns square to where you look, so they reach far enough. Each of the six weapon branches has its own swing, the hand stays in sight all the way through it, and a left-handed hunter sees it mirrored.
+- **The view moves with the body**: it rocks from foot to foot at a walk and harder at a sprint; a landing dips it, harder from higher. Below 35% stamina it heaves with your breath.
+- **Running looks like running**: at a sprint the body leans in and the arms pump, in the same stride the view rocks to. A hand with a weapon in it pumps less.
+- **Treatment with your own hands**: to inject, tie a tourniquet, splint or operate, the body's own hands come up in front of the eye: one holds the tool and the other forearm is held out for it to work on, so the hand with the needle never works on its own arm. The injector is drawn back and driven into the forearm near the wrist, the tourniquet slipped over the hand, pulled up the forearm and wrenched tight, the splint laid along the forearm, the stitches put in one after another; pills are tipped to the mouth with one hand and the head thrown back. Whatever the other hand held is put away meanwhile and taken up again after; left-handed, the sides swap. Armour and helmet repair are still done looking down at the body, pressed beat by beat.
+- **Your own voice**: the first time you enter a world you are asked for a man's voice, a girl's, or none (you can listen first), and it stays with that hunter; `V` changes it at any time. You hear yourself struck, badly wounded, straining behind a heavy blow or a roll, out of breath, landing hard and falling; others nearby hear your cries too.
+
+## Body parts
+
+| Part | Health | Protected by |
+| --- | --- | --- |
+| Head (with the face) | 80 | Crown: helmet; upper face (eyes and brow) and lower face (mouth and jaw): what each wears |
+| Torso | 80 | Body armour |
+| Left and right arm | 80 each | Nothing |
+| Left and right leg | 80 each | Leggings and boots |
+
+- **Death**: any three parts destroyed. Damage to a destroyed part spreads, weakened, over the others, so you cannot become unkillable.
+- **Where hits land**: by height and direction. High from the front is the face, from behind the crown; the middle is the torso or the arm on that side; low is the leg on that side. Falls land on both legs, drowning and starving on the torso, fire and explosions over the whole body.
+- **Recovery**: living parts that are no longer losing blood mend slowly while your food is at 6 or more. Potions and golden apples mend the most hurt living parts first. A surgery kit brings back one destroyed part at a time.
+- **Destroyed parts**: legs slow you and cut your jump; arms weaken blows, attack speed and mining; the torso makes you hungry faster; the head darkens the edges of your view and stops the minimap.
+- **HUD**: a small figure where the hearts were, each part green to red by its health; a bleeding part flashes red, a broken one shows a crack, and tourniquets and splints show too. The inventory lists each part's wounds and the time left on them.
+
+### Bleeding and broken bones
+
+| Wound | From | What it does | What to do |
+| --- | --- | --- | --- |
+| Bleeding | Creatures' blows, arrows | The part loses 0.5 a second until it is destroyed, and does not mend by itself | A **tourniquet** stops it. After 3 minutes under a tourniquet, the part starts to die. Only a surgery kit takes it off |
+| Broken bone (arms and legs) | Falls, explosions, very heavy blows | The limb works as if destroyed before it is: a broken leg cannot roll, only dive, and slows you; a broken arm weakens blows and mining | A **splint** holds it for 4 minutes, then it is broken again; a **surgery kit** sets it |
+
+- A **surgery kit** treats one part at a time, in order of priority: destroyed parts, broken bones, tourniquets, then bleeding. A destroyed part comes back with 24 health.
+- **Painkillers** temporarily suppress the effects of destroyed parts.
+
+## Death and the end of the mission
+
+- **Killed by a creature** (keepers too): every other creature vanishes and the view swings out in front of and above the hunter, who drops to one knee, holds themselves up on a shaking hand, then topples onto one side and turns to smoke, leaving the residue.
+- **Any other death** (hunger, a fall, drowning, fire): a stagger, then a fall face down, and the same smoke.
+- **The end of the mission**: the view darkens to red words saying the mission is terminated, the cause of death and a line from Rust Anchor that fits it. *Return to the mission* respawns you at your golden bell; *Rest* saves and goes back to the title screen. Below them, a heart run through by a short knife slowly stops; after an execution the heart is bitten open, and the word *executed* in the cause is crimson.
+- The gravestone rises as the body turns to smoke. If something was put down on that spot in the meantime, it rises nearby instead and the minimap mark follows.
