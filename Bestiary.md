@@ -36,17 +36,25 @@ T​‌​‌​‌​​​‌‌​‌​​​​‌‌​​‌​‌​​�
 
 ### Salt Corpse
 
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/salt_corpse.png" alt="Salt Corpse" width="200" align="right">
+
 - **Kind**: Common
 - **What it is**: A hunter dried in brine: slow and hard.
 - **Weakness**: Fallen, it may get up. Strike it again.
 - **Tell**: Bodies by a lighthouse may not be bodies.
 
+<br clear="right">
+
 ### Lamp Thrall
+
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/lamp_thrall.png" alt="Lamp Thrall" width="200" align="right">
 
 - **Kind**: Common
 - **What it is**: A shade with a little blue lamp.
 - **Weakness**: A full heavy blow breaks it as it stops.
 - **Tell**: Its lamp turns orange: it lunges. Roll.
+
+<br clear="right">
 
 ### Mist Shade
 
@@ -82,11 +90,15 @@ T​‌​‌​‌​​​‌‌​‌​​​​‌‌​​‌​‌​​�
 
 ### The Snuffer
 
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/snuffer.png" alt="The Snuffer" width="200" align="right">
+
 - **Kind**: Great
 - **What it is**: The first keeper. It learns your habits.
 - **Weakness**: In the dark, light all four lamp stands.
 - **Tell**: Chain taut: the hook. Crouched low: a lunge.
 - **Materials**: Snuffer's Hook, Salt of the Rust God
+
+<br clear="right">
 
 ### The Sunken Bell
 
@@ -165,11 +177,15 @@ T​‌​‌​‌​​​‌‌​‌​​​​‌‌​​‌​‌​​�
 
 ### Crystal Drake
 
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/crystal_drake.png" alt="Crystal Drake" width="200" align="right">
+
 - **Kind**: Common
 - **What it is**: A drake of grown lattice in Terra's sky.
 - **Weakness**: Greatswords and hammers crack it; spears glance off.
 - **Tell**: It shrieks before it dives; its shadow grows. After, it hangs low.
 - **Materials**: Crystal Grit, Crystal Core
+
+<br clear="right">
 
 ### Gate Sentry
 
@@ -251,11 +267,15 @@ T​‌​‌​‌​​​‌‌​‌​​​​‌‌​​‌​‌​​�
 
 ### Cinderback
 
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/cinderback.png" alt="Cinderback" width="200" align="right">
+
 - **Kind**: Great
 - **What it is**: A badlands brute; coal smoulders under its back.
 - **Weakness**: Hammer the head, cut the tail. A charge into stone stuns it.
 - **Tell**: It crouches, plates lifting: its back will blow.
 - **Materials**: Cinderback Scale, Cinderback Ember Heart, Cinderback Ruby
+
+<br clear="right">
 
 ### Grindmaw
 
@@ -485,10 +505,14 @@ T​‌​‌​‌​​​‌‌​‌​​​​‌‌​​‌​‌​​�
 
 ### Zombie
 
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/zombie.png" alt="Zombie" width="200" align="right">
+
 - **Kind**: Common
 - **What it is**: The dead, everywhere.
 - **Weakness**: A full heavy blow breaks its windup.
 - **Tell**: It draws back before it strikes. In Rust Anchor, it feints.
+
+<br clear="right">
 
 ### Husk
 

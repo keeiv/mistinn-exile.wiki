@@ -2,6 +2,8 @@
 
 What to know before your first walk onto the fog shore: installing, the two editions, playing with friends, and the controls.
 
+<p><img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/drop_station.png" alt="A drop station" width="380"></p>
+
 ## Salt
 
 The currency. Defeating a hostile creature gives salt equal to its maximum health; others give a fifth (at least 1), and an elite that again for each of its affixes. Salt found in structures is worth 10 each when used.

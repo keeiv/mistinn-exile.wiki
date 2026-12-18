@@ -40,6 +40,8 @@ A tier III plate of hardened steel buckled over the chin, worn over the lower fa
 
 The six helmets from the Rustskin Hood to the Bellkeeper Crown, as they look in the game, so you know them on the rack.
 
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/helmets.png" alt="The six main-line helmets: top row left to right tiers N, I and II, bottom row tiers III, IV and V" width="460">
+
 | Helmet | Tier | Look |
 | --- | --- | --- |
 | Rustleather Hood | N | The brim lies flat. |

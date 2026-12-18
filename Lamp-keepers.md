@@ -2,6 +2,10 @@
 
 The keepers of the fog shore: the Snuffer in the lighthouse, the Sunken Bell in the fog-bell station, the Rust Wheel in the salt works.
 
+<p><img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/snuffer.png" alt="The Snuffer" width="250">
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/lighthouse.png" alt="The fog-shore lighthouse" width="380">
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/salt_works.png" alt="The salt works" width="380"></p>
+
 ## Fog-shore lighthouses
 
 Dead lighthouses on the coast; the lamp room at the top is held by the first keeper, **the Snuffer**, whose every move strikes a set part of the body. The fight has its own music, which turns more frantic in its dark half.

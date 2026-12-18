@@ -2,6 +2,8 @@
 
 Medicine, throwables, crafting and supply drops, and how the tools work against each other.
 
+<p><img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/tourniquet.png" alt="A tourniquet" width="250"></p>
+
 ## Medicine and repair
 
 Potent injector, surgery kit, painkillers, tourniquet, splint, and tier III–VI armour and helmet repair kits; each takes a few seconds with its own motion and sounds, and a heavy hit or a roll breaks it off; those in the pockets or the rig can be used from the wheel (hold `R`). On Easy and Normal every hunter gets some medicine once per world (two tourniquets, a splint, painkillers and a potent injector); Rust Anchor gives none.

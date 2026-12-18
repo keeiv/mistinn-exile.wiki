@@ -2,6 +2,9 @@
 
 Six weapon families in five materials, four named weapons and five special ones, and the flintlock, the pistol and the special arrows.
 
+<p><img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/anchor_blade.png" alt="The anchor blade" width="250">
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/flintlock.png" alt="The flintlock" width="250"></p>
+
 ## Flintlock and pistol
 
 Taken from pirates (a captain always carries a pistol, a marksman now and then leaves a musket, the captain's chest may hold one). Hold use to raise and aim, let go to fire one paper cartridge; the musket reaches further and hits harder, the pistol comes up quicker. Paper cartridges: paper, gunpowder and an iron nugget make three; they are taken from the hotbar, the offhand, or the pockets, rig and backpack.
