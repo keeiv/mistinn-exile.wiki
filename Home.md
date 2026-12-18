@@ -19,7 +19,7 @@
 
 **世界**　[魔物圖鑑](魔物圖鑑) · [燈守](燈守) · [地點與建築](地點與建築) · [生態系](生態系) · [晶耕族與家園](晶耕族與家園)
 
-**故事**　[故事與模式](故事與模式) · [成就](成就)
+**故事**　[故事與模式](故事與模式) · [成就](成就) · [勘誤](勘誤)
 
 ---
 
@@ -42,4 +42,4 @@ The players' wiki for Mistinn: Exile, written from the game as of 1.2.5: how to 
 
 **The world.** [Bestiary](Bestiary) · [Lamp keepers](Lamp-keepers) · [Places](Places) · [Ecosystems](Ecosystems) · [Tillers and homesteads](Tillers-and-homesteads)
 
-**Stories.** [Story and modes](Story-and-modes) · [Achievements](Achievements)
+**Stories.** [Story and modes](Story-and-modes) · [Achievements](Achievements) · [Errata](Errata)

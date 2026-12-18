@@ -18,6 +18,7 @@
 - [晶耕族與家園](晶耕族與家園)
 - [故事與模式](故事與模式)
 - [成就](成就)
+- [勘誤](勘誤)
 
 **English**
 
@@ -37,3 +38,4 @@
 - [Tillers and homesteads](Tillers-and-homesteads)
 - [Story and modes](Story-and-modes)
 - [Achievements](Achievements)
+- [Errata](Errata)
