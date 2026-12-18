@@ -89,12 +89,12 @@ The six helmets from the Rustleather Hood to the Bellkeeper Crown, as they look 
 
 | Helmet | Tier | Look |
 | --- | --- | --- |
-| Rustleather Hood | N | The brim lies flat. |
-| Dockhand Helm | I | The cheek guards fall straight down both sides. |
-| Tidewatch Helm | II | A spot of teal on the brow. A fin on top. |
-| Anchorguard Helm | III | A small patch of gold on the brow. |
-| Mistwalker Visor | IV | A thin strip of mist-glass. |
-| Bellkeeper Crown | V | Three points, thin and straight. |
+| Rustleather Hood | N | A pale slanting seam across the brim. |
+| Dockhand Helm | I | Cheek guards in plates, a row of rivets under the brow. |
+| Tidewatch Helm | II | A spot of teal on top, at the front of the fin. |
+| Anchorguard Helm | III | An anchor cast on the brow, its shank and both flukes clear. |
+| Mistwalker Visor | IV | The mist-glass runs further down, darker. |
+| Bellkeeper Crown | V | Wide at the sides, tall in the middle, a band across the brow. |
 
 ## Light and heavy lines
 
