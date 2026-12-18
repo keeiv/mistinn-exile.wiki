@@ -1,16 +1,22 @@
-<sub>[中文](武器)</sub>
+<sub>[中文](武器) · English</sub>
 
 Six weapon families in five materials, four named weapons and five special ones, and the flintlock, the pistol and the special arrows.
 
-## At a glance
+## Flintlock and pistol
 
-**Weapons.** Six branches (blade, greatsword, spear, dagger, hammer, scythe) in five materials (wood, stone, iron, diamond, netherite), so there is something to fight with from day one; four named weapons: Anchor Blade, Sunken Bell Greatsword, Mistwalker Spear and Salt Fang; and five special weapons that only answer a hunter who has earned them: the Snuffer's Hook, the Mist-Lantern Staff, the Tide-Bell Maul, the Bell Clapper and the Rust Rim. Each has vanilla-style art and a held model, its own swing and hit sounds, and its own first- and third-person swing.
+Taken from pirates (a captain always carries a pistol, a marksman now and then leaves a musket, the captain's chest may hold one). Hold use to raise and aim, let go to fire one paper cartridge; the musket reaches further and hits harder, the pistol comes up quicker. Paper cartridges: paper, gunpowder and an iron nugget make three; they are taken from the hotbar, the offhand, or the pockets, rig and backpack.
 
-**Flintlock and pistol.** Taken from pirates (a captain always carries a pistol, a marksman now and then leaves a musket, the captain's chest may hold one). Hold use to raise and aim, let go to fire one paper cartridge; the musket reaches further and hits harder, the pistol comes up quicker. Paper cartridges: paper, gunpowder and an iron nugget make three; they are taken from the hotbar, the offhand, or the pockets, rig and backpack.
+## Special arrows
 
-**Special arrows.** Three arrows, for bow or crossbow: the blast arrow (gunpowder, paper and four arrows make four) bursts where it strikes, hurting and throwing what is near, breaking no block; the frost arrow (two snowballs and four arrows) leaves its mark badly slowed and shivering for 4 seconds; the shock arrow (a copper ingot, redstone and four arrows) does 2 more and jolts the hand: its weapon flies out and must be picked up (great foes like the keepers keep their grip). About one skeleton in seven carries one kind: its arrowhead wisps its colour as it draws (red-brown, ice blue, yellow), it looses slower and wider, and is rocked back a moment after; brought down, it may leave a few.
+Three arrows, for bow or crossbow: the blast arrow (gunpowder, paper and four arrows make four) bursts where it strikes, hurting and throwing what is near, breaking no block; the frost arrow (two snowballs and four arrows) leaves its mark badly slowed and shivering for 4 seconds; the shock arrow (a copper ingot, redstone and four arrows) does 2 more and jolts the hand: its weapon flies out and must be picked up (great foes like the keepers keep their grip).
+
+About one skeleton in seven carries one kind: its arrowhead wisps its colour as it draws (red-brown, ice blue, yellow), it looses slower and wider, and is rocked back a moment after; brought down, it may leave a few.
 
 ### Weapons
+
+Six branches (blade, greatsword, spear, dagger, hammer, scythe) in five materials (wood, stone, iron, diamond, netherite), so there is something to fight with from day one; four named weapons: Anchor Blade, Sunken Bell Greatsword, Mistwalker Spear and Salt Fang; and five special weapons that only answer a hunter who has earned them: the Snuffer's Hook, the Mist-Lantern Staff, the Tide-Bell Maul, the Bell Clapper and the Rust Rim.
+
+Each has vanilla-style art and a held model, its own swing and hit sounds, and its own first- and third-person swing.
 
 Each of the six branches has its own swing, footprint and feel; the material sets damage, durability and tier.
 

@@ -1,17 +1,18 @@
-<sub>[中文](成就)</sub>
+<sub>[中文](成就) · English</sub>
 
 The seventy-four achievements and their tabs.
 
-## At a glance
-
-**Achievements.** Seventy-four of them (five hidden), from the first hunt, a monster down with each of the six branches and three hit by one heavy blow, to bringing down the Snuffer, the Sunken Bell and the Rust Wheel, taking a pirate ship, holding the shore, bringing down an elite of three affixes, the story's two endings, the salt vein in the Nether and the anchor chain in the End, the end of the Path of Longing, and every step of An Epic Written. The game's toast shows at the top right and some salt is paid; they are kept on six tabs of the advancements screen: the hunt, the mist shore, survival, afar, the Path of Longing and An Epic Written. See [Achievements](Achievements#achievements).
-
 ## Achievements
 
-| | |
-| --- | --- |
+Seventy-four of them (five hidden), from the first hunt, a monster down with each of the six branches and three hit by one heavy blow, to bringing down the Snuffer, the Sunken Bell and the Rust Wheel, taking a pirate ship, holding the shore, bringing down an elite of three affixes, the story's two endings, the salt vein in the Nether and the anchor chain in the End, the end of the Path of Longing, and every step of An Epic Written.
 
-Achievements are the game's own **advancements**: press `L` and the mod's achievements are on six tabs: **the Hunt**, **the Mist Shore**, **Survival**, **Afar**, **the Path of Longing**, which shows only in a world of the way or for a hunter who has walked it, and **An Epic Written**, which shows only in a world of the epic or for a hunter whose pack carries its achievements. The guide's deeds bookmark opens the hunt's tab. When you do something worth remembering, the game's toast shows at the top right (left of the minimap, so neither hides the other), a bell chimes and some salt is paid (the first time only); the chat tells everyone who earned what, as it does for the game's own advancements (hover the name for what it asks; `/gamerule show_advancement_messages false` turns it off). The Armory shows how many of the six weapon branches are done. Three hidden ones are two-sided: once earned, their words read by what you chose across your worlds, and a hunter who let others live reads the kind side. Achievements are saved and kept through death; achievements in an older save are moved into the advancements when you enter the world, without paying their salt again; bringing down the Snuffer is also what the Snuffer's Hook asks for.
+The game's toast shows at the top right and some salt is paid; they are kept on six tabs of the advancements screen: the hunt, the mist shore, survival, afar, the Path of Longing and An Epic Written. See [Achievements](Achievements#achievements).
+
+Achievements are the game's own **advancements**: press `L` and the mod's achievements are on six tabs: **the Hunt**, **the Mist Shore**, **Survival**, **Afar**, **the Path of Longing**, which shows only in a world of the way or for a hunter who has walked it, and **An Epic Written**, which shows only in a world of the epic or for a hunter whose pack carries its achievements. The guide's deeds bookmark opens the hunt's tab.
+
+When you do something worth remembering, the game's toast shows at the top right (left of the minimap, so neither hides the other), a bell chimes and some salt is paid (the first time only); the chat tells everyone who earned what, as it does for the game's own advancements (hover the name for what it asks; `/gamerule show_advancement_messages false` turns it off). The Armory shows how many of the six weapon branches are done.
+
+Three hidden ones are two-sided: once earned, their words read by what you chose across your worlds, and a hunter who let others live reads the kind side. Achievements are saved and kept through death; achievements in an older save are moved into the advancements when you enter the world, without paying their salt again; bringing down the Snuffer is also what the Snuffer's Hook asks for.
 
 **The Hunt** (weapons, footwork, stats and elites)
 

@@ -1,15 +1,10 @@
-<sub>[中文](屬性與技能)</sub>
+<sub>[中文](屬性與技能) · English</sub>
 
 Strength, speed, constitution and intellect, and the great skills learnt with the Rust God's salt.
 
-## At a glance
-
-**Stats and skills.** Bring back a keeper's rust god salt to learn the **slide**, the first major skill, on the guide's skills page; after that, salt buys strength, speed, constitution and intellect a point at a time. See [Stats and skills](Stats-and-skills#stats-and-skills).
-
 ## Stats and skills
 
-| | |
-| --- | --- |
+Bring back a keeper's rust god salt to learn the **slide**, the first major skill, on the guide's skills page; after that, salt buys strength, speed, constitution and intellect a point at a time. See [Stats and skills](Stats-and-skills#stats-and-skills).
 
 A hunter starts growing once a keeper falls and its rust god salt comes home. Open the **Hunter's Guide** on its Skills page: major nodes are unlocked with a rust god salt, the first being the **slide**; after that, salt buys minor nodes one at a time, each adding to one of four stats. Every node needs the one before it; click once to choose a node and again to learn it.
 

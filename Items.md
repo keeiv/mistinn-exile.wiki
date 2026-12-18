@@ -1,22 +1,50 @@
-<sub>[中文](道具)</sub>
+<sub>[中文](道具) · English</sub>
 
 Medicine, throwables, crafting and supply drops, and how the tools work against each other.
 
-## At a glance
+## Medicine and repair
 
-**Medicine and repair.** Potent injector, surgery kit, painkillers, tourniquet, splint, and tier III–VI armour and helmet repair kits; each takes a few seconds with its own motion and sounds, and a heavy hit or a roll breaks it off; those in the pockets or the rig can be used from the wheel (hold `R`). On Easy and Normal every hunter gets some medicine once per world (two tourniquets, a splint, painkillers and a potent injector); Rust Anchor gives none.
+Potent injector, surgery kit, painkillers, tourniquet, splint, and tier III–VI armour and helmet repair kits; each takes a few seconds with its own motion and sounds, and a heavy hit or a roll breaks it off; those in the pockets or the rig can be used from the wheel (hold `R`). On Easy and Normal every hunter gets some medicine once per world (two tourniquets, a splint, painkillers and a potent injector); Rust Anchor gives none.
 
-**Throwables.** A salt bomb bursts where it lands: creatures within 4 blocks are staggered and their windups broken off, but it is loud and draws others; a flare burns half a minute, lighting the ground and showing creatures within 16 blocks through the fog; a bell lure rings ten seconds, drawing idle creatures within 20 blocks; a ring smoke raises a wall of smoke round where it lands, 3 to 4.5 blocks out, taller than a man and clear in the middle, for about twenty seconds: neither side sees through it, a creature that loses you in it lets you go sooner or later (the more it has learnt, the later) and goes to where it last saw you, and a flash through it loses six tenths of its strength. Throwing is held: first the pin comes out (a click those near can hear; a flare is struck instead), then the arm draws back, the further the longer you hold, full in about 1.2 seconds; let go to throw, crouched to lob it short underhand; let go before the pin is out and it goes back in, nothing spent. While one is held ready you walk, not run. Crafted at the table, one a second.
+## Throwables
 
-**Counters.** Things answer one another, so think before you use them: goggles that are on, looking at a burning flare, go white and wear their tube (worn through, they burst on your face as under a blow); firing a gun with them on, the muzzle flash whitens your own view a moment; a flare's light shows up a stalking hunter, and so does a flashbang a creature throws; a flash scorches a detector's plate, so the ores it showed go and it shows nothing for a minute; a salt bomb smothers a flare burning within 4 blocks. A target frozen stiff shatters under a blast arrow, hurt the more and thawed, and takes half again from a shock arrow; heavy body armour carries the transit station's surges half again as hard; behind a mouth armour plate stamina comes back a tenth slower.
+A salt bomb bursts where it lands: creatures within 4 blocks are staggered and their windups broken off, but it is loud and draws others; a flare burns half a minute, lighting the ground and showing creatures within 16 blocks through the fog; a bell lure rings ten seconds, drawing idle creatures within 20 blocks; a ring smoke raises a wall of smoke round where it lands, 3 to 4.5 blocks out, taller than a man and clear in the middle, for about twenty seconds: neither side sees through it, a creature that loses you in it lets you go sooner or later (the more it has learnt, the later) and goes to where it last saw you, and a flash through it loses six tenths of its strength.
 
-**Crafting.** Every medical item, repair kit, piece of gear and weapon can be crafted or smithed, and the Hunter's Guide's Crafting bookmark shows every recipe with its grid and a description (in chapters: weapons, gear, medicine, repair kits, food and other; the contents page turns to each). Permanent golden bells are found in the world. Keepers drop the Rust God's salt block, an ingredient in tier VI gear. Redstone soil breeds redstone by itself: ripe every few minutes, it gives two or three to an empty hand, so mending the radio no longer means hunting for redstone. Small patches of grassy redstone soil lie here and there on the surface (red grains show between the blades from above), and dirt redstone soil in the dirt layers, both ripe when found; four dirt, a bone meal and an iron nugget also make two dirt redstone soil, and grassy soil dug without silk touch becomes the dirt kind. It is found only in chunks generated from now on, not in places an old world has already been. Weapons and helmets, body armour, leggings and boots take enchantments at the table or the anvil: weapons take Sharpness, Smite, Bane of Arthropods, Fire Aspect, Knockback and Looting, armour takes the protections and its own slot's enchantments, and all of them Unbreaking and Mending; heavy blows count Sharpness and Fire Aspect too.
+Throwing is held: first the pin comes out (a click those near can hear; a flare is struck instead), then the arm draws back, the further the longer you hold, full in about 1.2 seconds; let go to throw, crouched to lob it short underhand; let go before the pin is out and it goes back in, nothing spent. While one is held ready you walk, not run. Crafted at the table, one a second.
 
-**Supply drops.** The guide's Supply tab orders from the anchor station for salt: tourniquets, a splint, painkillers, a potent injector, a surgery kit, paper cartridges, salt bombs, flares, a bell lure, a ring smoke, a tier III armour and helmet repair kits and the night-vision goggles, 50 to 600 salt each. One order at a time; half a minute to a minute later a barrel comes down trailing smoke and fire on open ground 8 to 16 blocks from the hunter, and the minimap marks it until it is emptied or for two minutes; where there is no room to stand it, what it held lands loose instead, and nothing is ever built over. The landing is heard 32 blocks off, and whatever is near comes to look.
+## Counters
 
-**Rift beacon.** Made of 5 rift shards, a crystal core and an iron ingot (the shards round the core, the iron beneath). Held up for 3 seconds, it tears a sky rift open somewhere off by the same rules as one coming of itself (on land 96 to 192 blocks from every hunter), and from there all goes as usual: three waves, the herald, the reward for sealing it. Overworld only; it does not answer while another rift hangs open, on Peaceful or in a training world, and is not spent when there is nowhere to tear.
+Things answer one another, so think before you use them: goggles that are on, looking at a burning flare, go white and wear their tube (worn through, they burst on your face as under a blow); firing a gun with them on, the muzzle flash whitens your own view a moment; a flare's light shows up a stalking hunter, and so does a flashbang a creature throws; a flash scorches a detector's plate, so the ores it showed go and it shows nothing for a minute; a salt bomb smothers a flare burning within 4 blocks.
 
-**The tillers' tools.** The tillers' trading elder sells two tools besides. The crystal whetstone (2 for 4 crystal grit): used for 1.6 seconds, it leaves an edge of grit on your blade, and for 3 minutes your melee blows on crystal drakes, lizards and the crown elder are not turned by their facets (spears and fists no longer ×0.7) and deal ×1.15 on top (greatswords' and hammers' ×1.3 included); shots and arrows are not helped. The resonance fork (1 crystal core, 64 uses): struck, it makes every crystal drake and lizard within 40 blocks glow for 10 seconds, even lizards lying still on the stone; each strike wears 1, and it rests 10 seconds between.
+A target frozen stiff shatters under a blast arrow, hurt the more and thawed, and takes half again from a shock arrow; heavy body armour carries the transit station's surges half again as hard; behind a mouth armour plate stamina comes back a tenth slower.
+
+## Crafting
+
+Every medical item, repair kit, piece of gear and weapon can be crafted or smithed, and the Hunter's Guide's Crafting bookmark shows every recipe with its grid and a description (in chapters: weapons, gear, medicine, repair kits, food and other; the contents page turns to each). Permanent golden bells are found in the world. Keepers drop the Rust God's salt block, an ingredient in tier VI gear.
+
+Redstone soil breeds redstone by itself: ripe every few minutes, it gives two or three to an empty hand, so mending the radio no longer means hunting for redstone.
+
+Small patches of grassy redstone soil lie here and there on the surface (red grains show between the blades from above), and dirt redstone soil in the dirt layers, both ripe when found; four dirt, a bone meal and an iron nugget also make two dirt redstone soil, and grassy soil dug without silk touch becomes the dirt kind. It is found only in chunks generated from now on, not in places an old world has already been.
+
+Weapons and helmets, body armour, leggings and boots take enchantments at the table or the anvil: weapons take Sharpness, Smite, Bane of Arthropods, Fire Aspect, Knockback and Looting, armour takes the protections and its own slot's enchantments, and all of them Unbreaking and Mending; heavy blows count Sharpness and Fire Aspect too.
+
+## Supply drops
+
+The guide's Supply tab orders from the anchor station for salt: tourniquets, a splint, painkillers, a potent injector, a surgery kit, paper cartridges, salt bombs, flares, a bell lure, a ring smoke, a tier III armour and helmet repair kits and the night-vision goggles, 50 to 600 salt each.
+
+One order at a time; half a minute to a minute later a barrel comes down trailing smoke and fire on open ground 8 to 16 blocks from the hunter, and the minimap marks it until it is emptied or for two minutes; where there is no room to stand it, what it held lands loose instead, and nothing is ever built over. The landing is heard 32 blocks off, and whatever is near comes to look.
+
+## Rift beacon
+
+Made of 5 rift shards, a crystal core and an iron ingot (the shards round the core, the iron beneath). Held up for 3 seconds, it tears a sky rift open somewhere off by the same rules as one coming of itself (on land 96 to 192 blocks from every hunter), and from there all goes as usual: three waves, the herald, the reward for sealing it.
+
+Overworld only; it does not answer while another rift hangs open, on Peaceful or in a training world, and is not spent when there is nowhere to tear.
+
+## The tillers' tools
+
+The tillers' trading elder sells two tools besides. The crystal whetstone (2 for 4 crystal grit): used for 1.6 seconds, it leaves an edge of grit on your blade, and for 3 minutes your melee blows on crystal drakes, lizards and the crown elder are not turned by their facets (spears and fists no longer ×0.7) and deal ×1.15 on top (greatswords' and hammers' ×1.3 included); shots and arrows are not helped.
+
+The resonance fork (1 crystal core, 64 uses): struck, it makes every crystal drake and lizard within 40 blocks glow for 10 seconds, even lizards lying still on the stone; each strike wears 1, and it rests 10 seconds between.
 
 ## Every item
 

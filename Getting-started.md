@@ -1,22 +1,38 @@
-<sub>[中文](入門)</sub>
+<sub>[中文](入門) · English</sub>
 
 What to know before your first walk onto the fog shore: installing, the two editions, playing with friends, and the controls.
 
-## At a glance
+## Salt
 
-**Salt.** The currency. Defeating a hostile creature gives salt equal to its maximum health; others give a fifth (at least 1), and an elite that again for each of its affixes. Salt found in structures is worth 10 each when used.
+The currency. Defeating a hostile creature gives salt equal to its maximum health; others give a fifth (at least 1), and an elite that again for each of its affixes. Salt found in structures is worth 10 each when used.
 
-**Title screen.** An original misty shore with a dead lighthouse: drifting fog, glinting water and a last ember in the lamp room.
+## Title screen
 
-**World map.** The title menu's *World Map* is one cut through the world, scrolled top to bottom: the End, Rust Anchor Station on its sea and the water under it, the misty coast, the Nether. It opens on the station and sinks with the drop pod through the water to the coast while the way the story walks draws itself, stop by stop; a stop opens its chapter's story card and what the chapter asks. Far inland of the misty coast lies the Terra highland, which opens the Path of Longing's story cards once they have been seen. Chapters this computer has not reached yet stay in the fog, unless you choose to see everything.
+An original misty shore with a dead lighthouse: drifting fog, glinting water and a last ember in the lamp room.
 
-**Minimap.** Built in, north up; shows your heading, your bell and where you fell, pinned to the edge when off the map.
+## World map
 
-**The map and the way home.** M opens your map: the land you have seen, remembered on your computer for each world (kept in the config folder), with you, your homesteads, the tillers' settlements you have seen, the parts of Terra you have walked, open sky rifts and their scars, a standing bounty and a supply barrel marked; the wheel zooms about the pointer and a drag moves it. Click a homestead to go: from one homestead to another you arrive at once and free; from the wild you stand still for 8 seconds and spend a homeward chip, and moving or being hurt breaks it. Not while down, helping someone up or dragging them, or within 10 seconds of being hurt; two minutes before the next journey.
+The title menu's *World Map* is one cut through the world, scrolled top to bottom: the End, Rust Anchor Station on its sea and the water under it, the misty coast, the Nether. It opens on the station and sinks with the drop pod through the water to the coast while the way the story walks draws itself, stop by stop; a stop opens its chapter's story card and what the chapter asks.
 
-**Hunter's Guide.** Placed in your hotbar the first time you join. A guide screen of its own: fifty-seven pages on the world, the mission, the rules and what you hunt, the stats, the skill tree, the recipes, supply, the bestiary and the achievements.
+Far inland of the misty coast lies the Terra highland, which opens the Path of Longing's story cards once they have been seen. Chapters this computer has not reached yet stay in the fog, unless you choose to see everything.
 
-**Languages.** Taiwanese Traditional Chinese, British English and Japanese, each written and polished line by line; American English, Simplified Chinese and Hong Kong Traditional Chinese are derived from them and checked over.
+## Minimap
+
+Built in, north up; shows your heading, your bell and where you fell, pinned to the edge when off the map.
+
+## The map and the way home
+
+M opens your map: the land you have seen, remembered on your computer for each world (kept in the config folder), with you, your homesteads, the tillers' settlements you have seen, the parts of Terra you have walked, open sky rifts and their scars, a standing bounty and a supply barrel marked; the wheel zooms about the pointer and a drag moves it.
+
+Click a homestead to go: from one homestead to another you arrive at once and free; from the wild you stand still for 8 seconds and spend a homeward chip, and moving or being hurt breaks it. Not while down, helping someone up or dragging them, or within 10 seconds of being hurt; two minutes before the next journey.
+
+## Hunter's Guide
+
+Placed in your hotbar the first time you join. A guide screen of its own: fifty-seven pages on the world, the mission, the rules and what you hunt, the stats, the skill tree, the recipes, supply, the bestiary and the achievements.
+
+## Languages
+
+Taiwanese Traditional Chinese, British English and Japanese, each written and polished line by line; American English, Simplified Chinese and Hong Kong Traditional Chinese are derived from them and checked over.
 
 ## Playing
 
@@ -42,7 +58,9 @@ Existing Bell Salve stacks turn into the same amount of raw gold when the save i
 
 ### Shaders
 
-With Iris installed, the mod's blocks, boats and handheld lights are matched to the nearest vanilla ones in whatever shader pack you use: mist pine leaves, jade grass, jade ferns and mist reeds sway in the wind, the crystal glints, mist pine and vein stone take on the feel of wood and stone, the facilities of metal, no water shows inside a mist pine boat, and a facility lamp or crystal held in the hand casts light of a near colour. [Meridian](https://github.com/keeiv/meridian-shaders), the pack the launcher downloads by default, names most of the mod's blocks itself (leaves and grasses, crystals, lamps and lit facilities, salt and rust); what it does not name is matched as above. The Complementary packs (Reimagined and Unbound) get more: lattice crystal, crystal clusters and lit facilities (the hub, relay pylons, refinery, the workshop's light strips and so on) give off a soft glow, the crystal vein ore glows as ores do, and facilities gone dark stay plain metal. All of this happens in memory as the pack loads; no file of the shader pack is changed, and anything the pack names itself keeps the pack's own settings.
+With Iris installed, the mod's blocks, boats and handheld lights are matched to the nearest vanilla ones in whatever shader pack you use: mist pine leaves, jade grass, jade ferns and mist reeds sway in the wind, the crystal glints, mist pine and vein stone take on the feel of wood and stone, the facilities of metal, no water shows inside a mist pine boat, and a facility lamp or crystal held in the hand casts light of a near colour. [Meridian](https://github.com/keeiv/meridian-shaders), the pack the launcher downloads by default, names most of the mod's blocks itself (leaves and grasses, crystals, lamps and lit facilities, salt and rust); what it does not name is matched as above.
+
+The Complementary packs (Reimagined and Unbound) get more: lattice crystal, crystal clusters and lit facilities (the hub, relay pylons, refinery, the workshop's light strips and so on) give off a soft glow, the crystal vein ore glows as ores do, and facilities gone dark stay plain metal. All of this happens in memory as the pack loads; no file of the shader pack is changed, and anything the pack names itself keeps the pack's own settings.
 
 ### Playing with friends
 

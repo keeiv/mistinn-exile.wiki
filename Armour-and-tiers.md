@@ -1,18 +1,40 @@
-<sub>[中文](防具與品級)</sub>
+<sub>[中文](防具與品級) · English</sub>
 
 The seven tiers, every piece of the main, light and heavy lines, and the three things worn on the face.
 
-## At a glance
+## Tiers
 
-**Tiers.** N and I–VI; names show as "◆ name" in the tier colour, and inventory cells sit on the tier colour.
+N and I–VI; names show as "◆ name" in the tier colour, and inventory cells sit on the tier colour.
 
-**Gear.** A helmet, mask, body armour, chest rig and backpack per tier, plus leggings and boots from N to V, and two more lines beside them, light (helmet, armour, pack) and heavy (helmet, armour, rig, pack): see [Light and heavy lines](Armour-and-tiers#light-and-heavy-lines); each with its own durability, protection, capacity, layout and a two-line story.
+## Gear
 
-**Night-vision goggles.** Cheap twin-tube goggles worn over the upper face, upper face armour +2, and the only cheaply made piece of tier VI (2 string, an iron ingot, 2 blue stained glass panes and a redstone; the recipe unlocks with your first redstone). Right-click with an empty hand at nothing that answers and you reach up and flick the switch (a tube whining up as they come on, winding down as they go off): while they are on the world goes dim but stays readable (the sky and the fog darken with it, and the edge of the view a little), and every creature you can see within 96 blocks shows white, its armour and what it holds not drawn, and so do torches, lanterns, fires, campfires, lit furnaces and the like; one behind a wall stays hidden. No time limit, and a held button flicks them only once; others see your lenses lit. Only blows to the upper face wear them (160 of them), and taken off they switch off. Hold right-click for about a second (a ring of ticks round the crosshair fills as you hold) and they push into the stalking mode for 15 seconds: the rim of the view darkens, scan lines drift down, ice-blue brackets mark the corners and the time left runs down along the top; your steps make no sound, you move three tenths quicker, creatures do not hear your swings, rolls or sprints, and none notices you even close by (one already after you loses you, one you strike fights back; the great ones, the keepers and the crown elder, still see you); meanwhile your blows on creatures and theirs on you are doubled. You are not hidden: others see you and your lit lenses. Each use costs 10 durability and the tube needs a minute to cool after. The station sells them too, for 150 salt. **Burst and flash-blind**: goggles worn through by a blow on the face burst there (sparks, smoke, an electric pop and breaking glass) and the flash burns into the eyes: two minutes flash-blind. A white flash, then a black view in which only the edges of the still world near you float up in white lines (a wall's corner, the seams of the ground, a block's ridges, fainter further off, none behind a wall; turn and the lines catch up a beat late, like an afterimage), and a ringing in the ears. The bleached eyes answer only to a straight, still edge, and a living thing has none and is never quite still even standing, so no creature or player can be seen; nor the minimap, the other hunters' panel, markers, pings or a boss's bar. Open your pack and nothing in it shows: each kind of thing is felt for in turn while it is open (as long as a search in a cache takes), and once felt you know that kind; some cannot be told by feel and show as a black question mark on the plainest tier's colour. What has not been told cannot be taken, moved or thrown, and shows as a question mark on the quick-use wheel too. Over the last 20 seconds sight comes back. It looks the same with or without a shader pack.
+A helmet, mask, body armour, chest rig and backpack per tier, plus leggings and boots from N to V, and two more lines beside them, light (helmet, armour, pack) and heavy (helmet, armour, rig, pack): see [Light and heavy lines](Armour-and-tiers#light-and-heavy-lines); each with its own durability, protection, capacity, layout and a two-line story.
 
-**Detector.** A headset of the natives' survey gear, worn over the upper face (no armour). Right-click with an empty hand at nothing that answers and you reach up and touch it: for 4 minutes the iron, gold, lapis, redstone, emerald, diamond, crystal vein ore and ancient debris within 24 blocks are outlined along their edges, each kind in its own colour, through stone, until dug. Rests 5 minutes between touches; 5 uses. Found in the laboratory of the research ships on the Mistmirror Lakes.
+## Night-vision goggles
 
-**Mouth armour plate.** A tier III plate of hardened steel buckled over the chin, worn over the lower face: lower face armour +3, 240 durability (2 string, 3 iron ingots and a leather; the recipe unlocks with your first iron ingot). A raised breathing ridge down its middle, guards round both sides of the jaw, a thin strap round the back of the head that a helmet hides. Worn with the night-vision goggles, the detector or the dockhand goggle mask.
+Cheap twin-tube goggles worn over the upper face, upper face armour +2, and the only cheaply made piece of tier VI (2 string, an iron ingot, 2 blue stained glass panes and a redstone; the recipe unlocks with your first redstone).
+
+Right-click with an empty hand at nothing that answers and you reach up and flick the switch (a tube whining up as they come on, winding down as they go off): while they are on the world goes dim but stays readable (the sky and the fog darken with it, and the edge of the view a little), and every creature you can see within 96 blocks shows white, its armour and what it holds not drawn, and so do torches, lanterns, fires, campfires, lit furnaces and the like; one behind a wall stays hidden.
+
+No time limit, and a held button flicks them only once; others see your lenses lit. Only blows to the upper face wear them (160 of them), and taken off they switch off.
+
+Hold right-click for about a second (a ring of ticks round the crosshair fills as you hold) and they push into the stalking mode for 15 seconds: the rim of the view darkens, scan lines drift down, ice-blue brackets mark the corners and the time left runs down along the top; your steps make no sound, you move three tenths quicker, creatures do not hear your swings, rolls or sprints, and none notices you even close by (one already after you loses you, one you strike fights back; the great ones, the keepers and the crown elder, still see you); meanwhile your blows on creatures and theirs on you are doubled.
+
+You are not hidden: others see you and your lit lenses. Each use costs 10 durability and the tube needs a minute to cool after. The station sells them too, for 150 salt. **Burst and flash-blind**: goggles worn through by a blow on the face burst there (sparks, smoke, an electric pop and breaking glass) and the flash burns into the eyes: two minutes flash-blind.
+
+A white flash, then a black view in which only the edges of the still world near you float up in white lines (a wall's corner, the seams of the ground, a block's ridges, fainter further off, none behind a wall; turn and the lines catch up a beat late, like an afterimage), and a ringing in the ears.
+
+The bleached eyes answer only to a straight, still edge, and a living thing has none and is never quite still even standing, so no creature or player can be seen; nor the minimap, the other hunters' panel, markers, pings or a boss's bar.
+
+Open your pack and nothing in it shows: each kind of thing is felt for in turn while it is open (as long as a search in a cache takes), and once felt you know that kind; some cannot be told by feel and show as a black question mark on the plainest tier's colour. What has not been told cannot be taken, moved or thrown, and shows as a question mark on the quick-use wheel too. Over the last 20 seconds sight comes back. It looks the same with or without a shader pack.
+
+## Detector
+
+A headset of the natives' survey gear, worn over the upper face (no armour). Right-click with an empty hand at nothing that answers and you reach up and touch it: for 4 minutes the iron, gold, lapis, redstone, emerald, diamond, crystal vein ore and ancient debris within 24 blocks are outlined along their edges, each kind in its own colour, through stone, until dug. Rests 5 minutes between touches; 5 uses. Found in the laboratory of the research ships on the Mistmirror Lakes.
+
+## Mouth armour plate
+
+A tier III plate of hardened steel buckled over the chin, worn over the lower face: lower face armour +3, 240 durability (2 string, 3 iron ingots and a leather; the recipe unlocks with your first iron ingot). A raised breathing ridge down its middle, guards round both sides of the jaw, a thin strap round the back of the head that a helmet hides. Worn with the night-vision goggles, the detector or the dockhand goggle mask.
 
 ## How the main-line helmets look
 
@@ -152,7 +174,11 @@ The six helmets from the Rustskin Hood to the Bellkeeper Crown, as they look in 
 
 Helmets last 70–640, masks 50–480, body armour 110–940, leggings 90–610, boots 60–430; higher tiers protect more and armour and leggings get heavier. A helmet only covers the crown, and the face only what is worn on it; body armour covers the torso, leggings and boots the legs, and nothing covers the arms. Vanilla items follow their material (iron I, gold II, emerald III, diamond IV, netherite V) or vanilla rarity. Salt repairs gear at an anvil.
 
-The face is armoured in two halves, each with its own slot: the upper face (the eyes and the brow) and the lower face (the mouth and the jaw). A blow on the face that lands low lands on the lower face (about one face hit in four), and only what is worn over that half guards it and wears. The rust-hide face wrap (N, lower face 2) and the anchor-guard jaw piece (III, lower face 3) are worn over the lower face; the dockhand goggle mask (I, upper face 2), the detector and the night-vision goggles over the upper face; the tidewatch mask, the mistwalker filter mask, the bellkeeper face plate and the rust god's bone face cover the whole face and guard both halves, but nothing more goes over the mouth while one is worn. A face wrap or jaw piece an old save has in the mask slot moves down to the lower face as you come into the world.
+The face is armoured in two halves, each with its own slot: the upper face (the eyes and the brow) and the lower face (the mouth and the jaw). A blow on the face that lands low lands on the lower face (about one face hit in four), and only what is worn over that half guards it and wears.
+
+The rust-hide face wrap (N, lower face 2) and the anchor-guard jaw piece (III, lower face 3) are worn over the lower face; the dockhand goggle mask (I, upper face 2), the detector and the night-vision goggles over the upper face; the tidewatch mask, the mistwalker filter mask, the bellkeeper face plate and the rust god's bone face cover the whole face and guard both halves, but nothing more goes over the mouth while one is worn.
+
+A face wrap or jaw piece an old save has in the mask slot moves down to the lower face as you come into the world.
 
 ### Light and heavy lines
 

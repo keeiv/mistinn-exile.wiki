@@ -1,31 +1,38 @@
-<sub>[中文](戰鬥)</sub>
+<sub>[中文](戰鬥) · English</sub>
 
 Swings, stamina, rolls and guarding; how the six parts of the body take harm; and what happens when you fall.
 
-## At a glance
+## Swings
 
-**Swings.** Every blow has a wind-up, a strike, an overshoot and a recovery, and leaves a cut of vanilla-style pixel light where it lands, turned to the blow: the blade's diagonal, the greatsword's chop, the spear's line, the dagger's two crossing cuts, the hammer's sweep, the scythe's rising reap. Hold use to charge a **heavy blow** that hits everything in its reach. Third person twists and steps into it. In first person the view swings with the blow and jolts on a hit.
+Every blow has a wind-up, a strike, an overshoot and a recovery, and leaves a cut of vanilla-style pixel light where it lands, turned to the blow: the blade's diagonal, the greatsword's chop, the spear's line, the dagger's two crossing cuts, the hammer's sweep, the scythe's rising reap. Hold use to charge a **heavy blow** that hits everything in its reach. Third person twists and steps into it. In first person the view swings with the blow and jolts on a hit.
 
-**Stamina and rolls.** Swings, sprints and rolls cost stamina. The legs determine how far a roll goes and the arms shape its motion. Badly injured legs can force a dive, whose landing strains the upper body.
+## Stamina and rolls
 
-**Guard and parry.** With a weapon in hand, press `Z` to bring it across your body for 0.6 seconds, for 10 stamina, at most once a second. A melee blow from in front within the first 0.25 seconds is **parried**: nothing taken, the attacker staggers for a second and a half and is pushed back, 18 stamina comes back and the view jolts; later in the guard only half is stopped. Blows from behind, arrows and blasts get through. A boss's blows, such as a keeper's, the crown elder's or the rift herald's, are never stopped whole (three tenths still land through a parry), but a parry counts against a keeper as a full heavy blow, so three in a row throw it off balance as well. Guide page 54.
+Swings, sprints and rolls cost stamina. The legs determine how far a roll goes and the arms shape its motion. Badly injured legs can force a dive, whose landing strains the upper body.
 
-**Body parts.** Hearts are replaced by six parts (head, torso, both arms, both legs), 80 health each (up to 120 with constitution); three destroyed parts kill. Each part is protected only by the gear that covers it, and a destroyed one has lasting effects.
+## Guard and parry
 
-**Bleeding and broken bones.** Blows can open a bleeding wound that slowly kills the part until a tourniquet stops it; falls, explosions and crushing blows can break a limb, which then works as if destroyed (a broken leg only dives) until surgery sets it; a splint holds it for a while.
+With a weapon in hand, press `Z` to bring it across your body for 0.6 seconds, for 10 stamina, at most once a second. A melee blow from in front within the first 0.25 seconds is **parried**: nothing taken, the attacker staggers for a second and a half and is pushed back, 18 stamina comes back and the view jolts; later in the guard only half is stopped. Blows from behind, arrows and blasts get through.
 
-**Residue and gravestones.** When you fall, all the salt you carry becomes residue, and everything else you carry (gear, hotbar, pockets, chest rig and backpack; not the safe box) goes into the same gravestone instead of onto the ground; right-click it to take it all back. Fall again first and the old residue fades: the salt is lost and the things spill where the stone stood.
+A boss's blows, such as a keeper's, the crown elder's or the rift herald's, are never stopped whole (three tenths still land through a parry), but a parry counts against a keeper as a full heavy blow, so three in a row throw it off balance as well. Guide page 54.
 
-**Death scene.** Killed by a creature, every other creature vanishes; the hunter drops to one knee, topples onto one side and turns to smoke. Other deaths are a plain fall. Then the mission ends: the cause, a line from Rust Anchor, and the choice to return or to rest.
+## Residue and gravestones
 
-**Golden bells.** Ring one to set your respawn point; the ring also restores you: every part whole (a lost limb stays lost), bleeding stopped and bones set, tourniquets and splints off, fed, the fire out, and every harmful status effect gone. Each bell cools for an hour of real time for each hunter apart, so teammates need not wait for you. The border world has no such metal, so they cannot be crafted.
+When you fall, all the salt you carry becomes residue, and everything else you carry (gear, hotbar, pockets, chest rig and backpack; not the safe box) goes into the same gravestone instead of onto the ground; right-click it to take it all back. Fall again first and the old residue fades: the salt is lost and the things spill where the stone stood.
 
-**One-time bells.** Fragile bells cast from gold ore (ore or raw gold) and an iron chain. Ringing one restores you too. Every hunter can have it remember them once; it calls each one it remembers back once, and breaks after the last of them. A bell that has rung drops nothing when broken.
+## Death scene
+
+Killed by a creature, every other creature vanishes; the hunter drops to one knee, topples onto one side and turns to smoke. Other deaths are a plain fall. Then the mission ends: the cause, a line from Rust Anchor, and the choice to return or to rest.
+
+## Golden bells
+
+Ring one to set your respawn point; the ring also restores you: every part whole (a lost limb stays lost), bleeding stopped and bones set, tourniquets and splints off, fed, the fire out, and every harmful status effect gone. Each bell cools for an hour of real time for each hunter apart, so teammates need not wait for you. The border world has no such metal, so they cannot be crafted.
+
+## One-time bells
+
+Fragile bells cast from gold ore (ore or raw gold) and an iron chain. Ringing one restores you too. Every hunter can have it remember them once; it calls each one it remembers back once, and breaks after the last of them. A bell that has rung drops nothing when broken.
 
 ## Swings, stamina and rolls
-
-| | |
-| --- | --- |
 
 - **Swings**: every blow has four beats: the wind-up strains harder towards its end and the arms shake, the strike breaks loose and accelerates, the weapon's weight carries the body past the line, and the recovery hauls it back. Heavy weapons wind up and recover longer.
 - **Sword qi**: every blow leaves a cut of vanilla-style pixel light where it lands, turned to the blow and mirrored for the left hand.
@@ -39,9 +46,6 @@ Swings, stamina, rolls and guarding; how the six parts of the body take harm; an
 | Scythe | 1 s | A reap across 200° in front that drags what it catches toward you |
 | Hammer | 1.2 s | A sweep across 180° in front, with heavier knockback |
 | Greatsword | 1.3 s | A chop across 50° in front, 1 block farther, and the ground shakes where it lands (half damage) |
-
-| | |
-| --- | --- |
 
 - **View**: in first person the view turns, dips and tilts with the swing and jolts on a hit (harder for a heavy blow). Press `J` to turn this off; the setting is kept in `config/mistinn-client.properties`.
 - **Stamina**: 100 at most (3 more per point of constitution). Swings (misses too), sprinting and rolls cost it, and it starts coming back a second after you stop spending. At zero you cannot sprint or swing.
@@ -74,6 +78,8 @@ In first person you have a body: look down and there is your chest, your legs wa
 
 ## Body parts
 
+Hearts are replaced by six parts (head, torso, both arms, both legs), 80 health each (up to 120 with constitution); three destroyed parts kill. Each part is protected only by the gear that covers it, and a destroyed one has lasting effects.
+
 | Part | Health | Protected by |
 | --- | --- | --- |
 | Head (with the face) | 80 | Crown: helmet; upper face (eyes and brow) and lower face (mouth and jaw): what each wears |
@@ -88,6 +94,8 @@ In first person you have a body: look down and there is your chest, your legs wa
 - **HUD**: a small figure where the hearts were, each part green to red by its health; a bleeding part flashes red, a broken one shows a crack, and tourniquets and splints show too. The inventory lists each part's wounds and the time left on them.
 
 ### Bleeding and broken bones
+
+Blows can open a bleeding wound that slowly kills the part until a tourniquet stops it; falls, explosions and crushing blows can break a limb, which then works as if destroyed (a broken leg only dives) until surgery sets it; a splint holds it for a while.
 
 | Wound | From | What it does | What to do |
 | --- | --- | --- | --- |

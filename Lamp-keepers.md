@@ -1,23 +1,32 @@
-<sub>[中文](燈守)</sub>
+<sub>[中文](燈守) · English</sub>
 
 The keepers of the fog shore: the Snuffer in the lighthouse, the Sunken Bell in the fog-bell station, the Rust Wheel in the salt works.
 
-## At a glance
+## Fog-shore lighthouses
 
-**Fog-shore lighthouses.** Dead lighthouses on the coast; the lamp room at the top is held by the first keeper, **the Snuffer**, whose every move strikes a set part of the body. The fight has its own music, which turns more frantic in its dark half.
+Dead lighthouses on the coast; the lamp room at the top is held by the first keeper, **the Snuffer**, whose every move strikes a set part of the body. The fight has its own music, which turns more frantic in its dark half.
 
-**Fog-bell stations.** Bell towers on reefs in the shallows off the misty shore, held by the second keeper, **the Sunken Bell**. Each toll of its bell rolls a ring out along the floor and thickens the mist by a layer; a fully charged heavy blow rings its own bell and thins the mist again. See [The fog-bell station and the Sunken Bell](Lamp-keepers#the-fog-bell-station-and-the-sunken-bell).
+## Fog-bell stations
 
-**Salt works.** Dead salt works inland, held by the third keeper, **the Rust Wheel**. It rolls and rams, faster with every run; its front is iron, its back is its weak spot, and a pillar in its way leaves it stuck. See [The salt works and the Rust Wheel](Lamp-keepers#the-salt-works-and-the-rust-wheel).
+Bell towers on reefs in the shallows off the misty shore, held by the second keeper, **the Sunken Bell**. Each toll of its bell rolls a ring out along the floor and thickens the mist by a layer; a fully charged heavy blow rings its own bell and thins the mist again. See [The fog-bell station and the Sunken Bell](Lamp-keepers#the-fog-bell-station-and-the-sunken-bell).
 
-**Head-On.** An optional choice for a new singleplayer world, made for practice and nothing else. Pick one of the story's keepers from the list on the left, with its portrait and emblem on the right; press Enter, watch the opening (Esc skips it) and fight. The kit is laid out afresh for every fight: the anchor blade in hand, the bell greatsword, mist spear, salt fang, potent injectors, painkillers, flashbangs, ring smoke grenades and cooked beef on the hotbar, tourniquets, splints, a surgery kit and an armour repair kit in the pack. Win or fall, you are back at the list, whole again; nothing is recorded, and no achievements, bestiary entries or salt are earned. The Snuffer is the first: lamp oil carried to the lamp room at sea, and the lamp dies as it is being filled. The Sunken Bell follows: a new bell rope carried up the fog-bell station, and the bell tolls before the rope is tied. The Rust Wheel is the third: a sack of salt carried into the dead salt works, the grate comes down behind, and the wheel turns round by itself. 3412 is the fourth: a nap beside the golden bell, and behind closed eyes someone is waiting who draws when you do. Each opponent has a score of its own.
+## Salt works
+
+Dead salt works inland, held by the third keeper, **the Rust Wheel**. It rolls and rams, faster with every run; its front is iron, its back is its weak spot, and a pillar in its way leaves it stuck. See [The salt works and the Rust Wheel](Lamp-keepers#the-salt-works-and-the-rust-wheel).
+
+## Head-On
+
+An optional choice for a new singleplayer world, made for practice and nothing else. Pick one of the story's keepers from the list on the left, with its portrait and emblem on the right; press Enter, watch the opening (Esc skips it) and fight.
+
+The kit is laid out afresh for every fight: the anchor blade in hand, the bell greatsword, mist spear, salt fang, potent injectors, painkillers, flashbangs, ring smoke grenades and cooked beef on the hotbar, tourniquets, splints, a surgery kit and an armour repair kit in the pack. Win or fall, you are back at the list, whole again; nothing is recorded, and no achievements, bestiary entries or salt are earned.
+
+The Snuffer is the first: lamp oil carried to the lamp room at sea, and the lamp dies as it is being filled. The Sunken Bell follows: a new bell rope carried up the fog-bell station, and the bell tolls before the rope is tied.
+
+The Rust Wheel is the third: a sack of salt carried into the dead salt works, the grate comes down behind, and the wheel turns round by itself. 3412 is the fourth: a nap beside the golden bell, and behind closed eyes someone is waiting who draws when you do. Each opponent has a score of its own.
 
 ## The fog-shore lighthouse and the Snuffer
 
 Rust Anchor says the coasts at the world's edge are lined with dead lighthouses, each held by a keeper. Now and then a beach has a **fog-shore lighthouse**. A golden bell waits in a stone shrine by the door. The spiral stair climbs past the supplies to the lamp room, where the Snuffer waits.
-
-| | |
-| --- | --- |
 
 | Move | Tell | Where it lands |
 | --- | --- | --- |
@@ -46,9 +55,6 @@ The Sunken Bell is a drowned bell-ringer, his head and shoulders sealed in a cra
 - He drops the **Rust God's salt block**, 3500 salt, and a 30% chance of a piece of tier III–IV gear.
 
 ## The salt works and the Rust Wheel
-
-| | |
-| --- | --- |
 
 Inland on level ground, rarer than the lighthouses, stand dead **salt works**: a round yard walled in stone, four stone pillars in it and a dry channel round its edge; outside the gate a golden bell, the boiling house with what stores are left, and the salt pans gone to crust. In the middle of the yard waits the third keeper, **the Rust Wheel**.
 

@@ -1,10 +1,10 @@
-<sub>[中文](鏽錨站與難度)</sub>
+<sub>[中文](鏽錨站與難度) · English</sub>
 
 How the three difficulties differ: easy, normal and Rust Anchor.
 
-## At a glance
+## Difficulty
 
-**Difficulty.** Story and training worlds choose Easy, Normal or Rust Anchor. Rust Anchor feeds you only the station's twenty foods, makes weapons from outside hit soft and break fast, can cost you a limb, wears your gear down and takes four tenths of your salt when you fall, and sets creatures and keepers on you without mercy (shorter tells, blows twice as often, feints); the safe box is 3x3. See [Difficulty and Rust Anchor](Difficulty#difficulty-and-rust-anchor).
+Story and training worlds choose Easy, Normal or Rust Anchor. Rust Anchor feeds you only the station's twenty foods, makes weapons from outside hit soft and break fast, can cost you a limb, wears your gear down and takes four tenths of your salt when you fall, and sets creatures and keepers on you without mercy (shorter tells, blows twice as often, feints); the safe box is 3x3. See [Difficulty and Rust Anchor](Difficulty#difficulty-and-rust-anchor).
 
 ## Difficulty and Rust Anchor
 
