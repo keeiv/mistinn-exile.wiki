@@ -2,8 +2,6 @@
 
 What to know before your first walk onto the fog shore: installing, the two editions, playing with friends, and the controls.
 
-<p><img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/drop_station.png" alt="A drop station" width="380"></p>
-
 ## Salt
 
 The currency. Defeating a hostile creature gives salt equal to its maximum health; others give a fifth (at least 1), and an elite that again for each of its affixes. Salt found in structures is worth 10 each when used.
@@ -37,6 +35,8 @@ Placed in your hotbar the first time you join. A guide screen of its own: fifty-
 Taiwanese Traditional Chinese, British English and Japanese, each written and polished line by line; American English, Simplified Chinese and Hong Kong Traditional Chinese are derived from them and checked over.
 
 ## Playing
+
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/drop_station.png" alt="A drop station" width="400">
 
 The easiest way is the [Mistinn Launcher](https://github.com/keeiv/mistinn-launcher/releases): it downloads the game, Java, Fabric and this mod, and tunes the settings to your computer. For now it is an offline launcher: play with an offline account.
 

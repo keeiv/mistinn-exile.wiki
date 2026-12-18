@@ -2,11 +2,9 @@
 
 The keepers of the fog shore: the Snuffer in the lighthouse, the Sunken Bell in the fog-bell station, the Rust Wheel in the salt works.
 
-<p><img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/snuffer.png" alt="The Snuffer" width="250">
-<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/lighthouse.png" alt="The fog-shore lighthouse" width="380">
-<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/salt_works.png" alt="The salt works" width="380"></p>
-
 ## Fog-shore lighthouses
+
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/lighthouse.png" alt="The fog-shore lighthouse" width="400">
 
 Dead lighthouses on the coast; the lamp room at the top is held by the first keeper, **the Snuffer**, whose every move strikes a set part of the body. The fight has its own music, which turns more frantic in its dark half.
 
@@ -15,6 +13,8 @@ Dead lighthouses on the coast; the lamp room at the top is held by the first kee
 Bell towers on reefs in the shallows off the misty shore, held by the second keeper, **the Sunken Bell**. Each toll of its bell rolls a ring out along the floor and thickens the mist by a layer; a fully charged heavy blow rings its own bell and thins the mist again. See [The fog-bell station and the Sunken Bell](Lamp-keepers#the-fog-bell-station-and-the-sunken-bell).
 
 ## Salt works
+
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/salt_works.png" alt="The salt works" width="400">
 
 Dead salt works inland, held by the third keeper, **the Rust Wheel**. It rolls and rams, faster with every run; its front is iron, its back is its weak spot, and a pillar in its way leaves it stuck. See [The salt works and the Rust Wheel](Lamp-keepers#the-salt-works-and-the-rust-wheel).
 
@@ -30,6 +30,7 @@ The Rust Wheel is the third: a sack of salt carried into the dead salt works, th
 
 ## The fog-shore lighthouse and the Snuffer
 
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/snuffer.png" alt="The Snuffer" width="200" align="right">
 Rust Anchor says the coasts at the world's edge are lined with dead lighthouses, each held by a keeper. Now and then a beach has a **fog-shore lighthouse**. A golden bell waits in a stone shrine by the door. The spiral stair climbs past the supplies to the lamp room, where the Snuffer waits.
 
 | Move | Tell | Where it lands |
@@ -42,6 +43,8 @@ Rust Anchor says the coasts at the world's edge are lined with dead lighthouses,
 - Below half health every lamp in the room goes out and you are in darkness. Right-click the four lamp stands to light them; with all four lit it staggers for five seconds and takes half again as much damage, then snuffs them out one by one. In the dark, the ◆ marks on its health bar are the lamps lit.
 - It drops **the Rust God's salt block**, 3000 salt, and a 30% chance of one piece of tier III–IV gear.
 - In the lamp room, or within 32 blocks once it is wounded, the keeper's fight music plays. Below half health, a low bell marks the blackout and leads into the dark track. The music stops when the fight is over.
+
+<br clear="right">
 
 ## The fog-bell station and the Sunken Bell
 
