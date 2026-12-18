@@ -2,35 +2,15 @@
 
 Every quarry the guide's bestiary keeps: what it is, its weakness, the tell before it strikes, and what it leaves behind.
 
-The guide's Bestiary bookmark keeps sixty-three creatures: the shore's, the three keepers, the pirates and bandits, the rift's, Terra's, the lantern fen's and the ochre spires', the deep places', the great beasts of the wilds, and the zombies, skeletons, spiders, creepers and others found everywhere.
-
-Once one strikes you, you strike it or it winds up at you, its name, a picture that turns after the pointer, and what it is are written down; one brought down tells its **weakness**, five its **tell** (a boss such as a keeper, the crown elder or the rift herald tells everything at once). Hunters within 24 blocks share the count. Old worlds fill in the bosses already brought down from the achievements earned.
-
-## Vanilla monsters
-
-Their voices are built from CC0 recordings, lower and more savage; their movement and poses are remade for each rig. They stalk low once they have a hunter, and every melee blow has a windup you can see and hear, and roll away from. A hunter whose legs are both destroyed is executed: see [Vanilla monsters and executions](Bestiary#vanilla-monsters-and-executions).
-
-## Creatures learn
-
-Creatures learn as the world's days go by: from day 10 they slowly grow cleverer, and by day 100 they are at their tactical height. From day 15 they carry weapons; from day 20 the walking dead roll and charge their blows; from day 25 their other hand holds a shield, a fishing rod or blocks (placed, never broken, and your own blocks are never taken). Every move shows itself before it comes, and a pack uses one trick at a time.
-
-They understand throwables too: seeing you pull a pin and aim, one with a shield raises it; a grenade landing beside one of the walking dead after day 20 may see it roll clear; a flash finds the clever ones with an arm across their eyes (you see it go up), and a raised shield takes most of it; and when they throw a flashbang themselves they lead your movement.
-
-## Mist herons
-
-Up to two wary grey herons on the shallows in the fog round the lighthouse, by the water where they can. One sees you at nine blocks, fourteen if you run, and only three and a half if you sneak; when it cries, the herons near it take flight and the monsters that hunt by ear come to look. They fly from what walks in the fog too: a heron flying up where no one walked means something is coming.
-
-Bring one down in a single blow before it cries and there is no sound at all, kept as the achievement Not a Sound.
-
-## The salt mimic and the rust jelly
-
-Both deep places have creatures of their own (only inside the Salt Embers and the Rust Reef, at most three of each round a hunter, taking nothing from the Nether's or the End's own). **The salt mimic**: a long lizard grown over with salt that lies flat and still on the Salt Embers' floor, looking like one more cluster of salt stalks, two ember eyes glowing faintly. Walk within 4.5 blocks and it rises in a spray of salt and bites; creeping crouched, only within 1.8.
-
-Its bite crusts the wound with salt: Slowness II and Mining Fatigue for 4 seconds. It does not stand and fight: after a bite it scurries 6 to 11 blocks off and lies down again, salt among salt. Struck before it stirs, it takes double, and that is the achievement Seen Through. It drops salt and salt stalks. **The rust jelly**: a bell of rust and verdigris with a dim lamp burning inside, drifting slowly among the Rust Reef's islands; it never comes looking for anyone.
-
-Under the bell hang tendrils like anchor chain: drift or climb into them and they wind round you, Slowness III, Slow Falling and Levitation taken away, and drag you down. Struck, it lets go and rises away. Bring it down while its tendrils still hold you for the achievement Chain Cut. It drops chain kelp and iron nuggets.
-
 T​‌​‌​‌​​​‌‌​‌​​​​‌‌​​‌​‌​​‌​​​​​​‌‌‌​​‌‌​‌‌​‌​‌‌​‌‌‌‌​​‌​​‌​​​​​​‌‌​‌​​‌​‌‌‌​​‌‌​​‌​​​​​​‌‌‌​​​​​‌‌​​​​‌​‌‌‌​​​​​‌‌​​‌​‌​‌‌‌​​‌​​​‌​‌‌‌​​​‌​​​​​​‌​​​​​‌​​‌​​​​​​‌‌‌​​​​​‌‌​​‌​‌​‌‌​‌‌‌​​​‌​​​​​​‌‌​​​​‌​‌‌​​​‌​​‌‌​‌‌‌‌​‌‌‌​‌‌​​‌‌​​‌​‌​​‌​​​​​​‌‌​‌​​‌​‌‌‌​‌​​​​‌​​​​​​‌‌​‌​​‌​‌‌‌​​‌‌​​‌​​​​​​‌‌​​​‌‌​‌‌​‌‌‌‌​‌‌‌​​‌​​‌‌‌​​‌​​‌‌​​‌​‌​‌‌​​​‌‌​‌‌‌​‌​​​‌‌​‌​​‌​‌‌​‌‌‌​​‌‌​​‌‌‌​​‌​‌‌‌​he bestiary keeps 63 kinds. The guide writes a page only once you have touched the thing yourself: struck by it, striking it, or it winding up at you, and it notes the name and what it is; one kill tells the weakness, five tell the tell. Set out here as the guide words it, by where each is met.
+
+- The guide's Bestiary bookmark groups them by the same places: the shore's, the three keepers, the pirates and bandits, the rift's, Terra's, the lantern fen's and the ochre spires', the deep places', the great beasts of the wilds, and the zombies, skeletons, spiders, creepers and others found everywhere.
+- Each page keeps the name, a picture that turns after the pointer, and what it is.
+- A boss such as a keeper, the crown elder or the rift herald tells everything once brought down.
+- Hunters within 24 blocks share the count.
+- Old worlds fill in the bosses already brought down from the achievements earned.
+
+How the creatures hear you, gang up on you and execute you, and the elites, come at the end, under [Vanilla monsters and executions](Bestiary#vanilla-monsters-and-executions) and [Elites](Bestiary#elites).
 
 ## The fog shore
 
@@ -85,6 +65,13 @@ T​‌​‌​‌​​​‌‌​‌​​​​‌‌​​‌​‌​​�
 - **What it is**: A grey heron of the shallows, wary and alive.
 - **Weakness**: Crouch to creep close; one blow fells it unheard.
 - **Tell**: Its cry calls the fog. One rising alone: something comes.
+
+Up to two, on the shallows in the fog round the lighthouse, by the water where they can.
+
+- One sees you at nine blocks, fourteen if you run, and only three and a half if you sneak.
+- When it cries, the herons near it take flight and the monsters that hunt by ear come to look.
+- They fly from what walks in the fog too: a heron flying up where no one walked means something is coming.
+- Bring one down in a single blow before it cries and there is no sound at all, kept as the achievement Not a Sound.
 
 ## The lamp keepers
 
@@ -248,6 +235,8 @@ T​‌​‌​‌​​​‌‌​‌​​​​‌‌​​‌​‌​​�
 
 ## The deep places
 
+Both deep places of the Nether and the End have creatures of their own: only inside the Salt Embers and the Rust Reef, at most three of each round a hunter, taking nothing from the Nether's or the End's own.
+
 ### Salt Mimic
 
 - **Kind**: Common
@@ -256,12 +245,27 @@ T​‌​‌​‌​​​‌‌​‌​​​​‌‌​​‌​‌​​�
 - **Tell**: Ember eyes in the salt. It bites, runs, lies down.
 - **Materials**: Salt
 
+A long lizard grown over with salt, looking like one more cluster of salt stalks, two ember eyes glowing faintly.
+
+- Walk within 4.5 blocks and it rises in a spray of salt and bites; creeping crouched, only within 1.8.
+- Its bite crusts the wound with salt: Slowness II and Mining Fatigue for 4 seconds.
+- It does not stand and fight: after a bite it scurries 6 to 11 blocks off and lies down again, salt among salt.
+- Struck before it stirs, it takes double, and that is the achievement Seen Through.
+- It drops salt and salt stalks.
+
 ### Rust Jelly
 
 - **Kind**: Common
 - **What it is**: A rust jellyfish adrift over the void between isles.
 - **Weakness**: Struck, it lets go and rises away. It never hunts.
 - **Tell**: Under its bell, tendrils drag you down like chain.
+
+A bell of rust and verdigris with a dim lamp burning inside, drifting slowly among the Rust Reef's islands.
+
+- Under the bell hang tendrils like anchor chain: drift or climb into them and they wind round you, Slowness III, Slow Falling and Levitation taken away, and drag you down.
+- Struck, it lets go and rises away.
+- Bring it down while its tendrils still hold you for the achievement Chain Cut.
+- It drops chain kelp and iron nuggets.
 
 ## Great beasts
 
@@ -560,23 +564,77 @@ T​‌​‌​‌​​​‌‌​‌​​​​‌‌​​‌​‌​​�
 
 ## Vanilla monsters and executions
 
-- **Hearing and smell**: what a hunter does makes noise. A hostile monster nearby with nothing to chase freezes, turns its head toward the sound, then walks over to look, and gives up if it finds nothing. Heard is not seen: it only locks on once it sees you.
+The game's own monsters are remade too: their voices lower and more savage, their movement and poses remade for each rig. They stalk low once they have a hunter, and every melee blow has a windup you can see and hear, and roll away from; a hunter whose legs are both destroyed is executed.
 
-  | Action | Carries (blocks) |
-  | --- | --- |
-  | Swing, roll, dive | 10 |
-  | Sprinting, slide | 12 |
-  | Starting a treatment | 16 |
-  | Heavy blow | 18 |
-  | Resting at a golden bell | 24 |
+### Hearing and smell
 
-  Crouching halves swings, rolls, slides and sprinting; treatment and the bell are as loud crouched. A bleeding hunter gives off a scent every two seconds that monsters within 20 blocks smell without seeing them, 4 blocks further for each destroyed part. Creatures that only fight when provoked (endermen, zombified piglins, wolves, polar bears) are left alone, and piglins, hoglins, wardens, breezes and the creaking hunt the vanilla way.
-- **Hunting as a pack**: when three or more melee monsters hunt the same hunter, two at most go in to strike and the rest spread round you about 4.5 blocks off, circling and watching. A striker that has struck, or taken too long, gives its turn to whichever has worked furthest round behind you, so the blows keep coming, often from where you are not looking. One or two monsters each hunt as they please; once both your legs are gone they stop taking turns, and whoever can reach you goes in.
-- **Crying out and breaking off**: a monster that first sets on a hunter cries out, and hostile monsters within 16 blocks (24 in a Rust Anchor world) with nothing to chase hear it and come to look; they still have to see you before they strike, and walls and a crouched step count as they always do. One cries at most once in 30 seconds, and those that came to a cry do not cry in turn. Spiders, cave spiders, vindicators and rift walkers keep their wits: badly hurt (down to 35% health) they back off about ten blocks crying for help, wait up to five seconds for others to come up, then go back in together; once in their life, and never when cornered, swimming, winding up a blow or caught in a finisher. The dead, archers, rift hounds, crystal lizards and pirates never break off.
-- **Still while watched**: the walking dead (zombies, husks, drowned and zombie villagers) hunting you from 12 to 32 blocks away stop dead and stare back while you look straight at them; the moment you turn away they come on, faster than they walk. A stare holds one for three seconds at most, after which it comes on whether you look or not. Within 12 blocks they hunt as before. No other monster does this.
-- **Stalking and windups**: a monster that has a hunter closes in low. Before each melee blow it winds up (zombies and spiders quickly, wardens and ravagers slowly) with a cry, then lunges. A roll or a step back during the windup avoids it; backing off too far is chased a short way.
-- **Voices**: 35 creatures (zombies, piglins, the warden, endermen, spiders, wolves with a set for each of their seven variants, polar bears and more) speak with CC0 recordings from OpenGameArt, layered and reshaped. Skeletons and the creaking have no throat; their windups are bone and wood.
-- **Executions**: when both legs are destroyed, a monster in reach pins the hunter and kills them. Each family has its own paired move:
+What a hunter does makes noise. A hostile monster nearby with nothing to chase freezes, turns its head toward the sound, then walks over to look, and gives up if it finds nothing. Heard is not seen: it only locks on once it sees you.
+
+| Action | Carries (blocks) |
+| --- | --- |
+| Swing, roll, dive | 10 |
+| Sprinting, slide | 12 |
+| Starting a treatment | 16 |
+| Heavy blow | 18 |
+| Resting at a golden bell | 24 |
+
+- Crouching halves swings, rolls, slides and sprinting; treatment and the bell are as loud crouched.
+- A bleeding hunter gives off a scent every two seconds that monsters within 20 blocks smell without seeing them, 4 blocks further for each destroyed part.
+- Creatures that only fight when provoked (endermen, zombified piglins, wolves, polar bears) are left alone, and piglins, hoglins, wardens, breezes and the creaking hunt the vanilla way.
+
+How sound goes through walls and round doorways is under [Places](Places#sound-and-light).
+
+### Hunting as a pack
+
+When three or more melee monsters hunt the same hunter, two at most go in to strike and the rest spread round you about 4.5 blocks off, circling and watching.
+
+- A striker that has struck, or taken too long, gives its turn to whichever has worked furthest round behind you, so the blows keep coming, often from where you are not looking.
+- One or two monsters each hunt as they please.
+- Once both your legs are gone they stop taking turns, and whoever can reach you goes in.
+
+### Crying out and breaking off
+
+- A monster that first sets on a hunter cries out, and hostile monsters within 16 blocks (24 in a Rust Anchor world) with nothing to chase hear it and come to look; they still have to see you before they strike, and walls and a crouched step count as they always do. One cries at most once in 30 seconds, and those that came to a cry do not cry in turn.
+- Spiders, cave spiders, vindicators and rift walkers keep their wits: badly hurt (down to 35% health) they back off about ten blocks crying for help, wait up to five seconds for others to come up, then go back in together. Once in their life, and never when cornered, swimming, winding up a blow or caught in a finisher.
+- The dead, archers, rift hounds, crystal lizards and pirates never break off.
+
+### Still while watched
+
+The walking dead (zombies, husks, drowned and zombie villagers) hunting you from 12 to 32 blocks away stop dead and stare back while you look straight at them; the moment you turn away they come on, faster than they walk.
+
+- A stare holds one for three seconds at most, after which it comes on whether you look or not.
+- Within 12 blocks they hunt as before.
+- No other monster does this.
+
+### Stalking and windups
+
+A monster that has a hunter closes in low. Before each melee blow it winds up (zombies and spiders quickly, wardens and ravagers slowly) with a cry, then lunges. A roll or a step back during the windup avoids it; backing off too far is chased a short way.
+
+### Voices
+
+35 creatures (zombies, piglins, the warden, endermen, spiders, wolves with a set for each of their seven variants, polar bears and more) speak with CC0 recordings from OpenGameArt, layered and reshaped. Skeletons and the creaking have no throat; their windups are bone and wood.
+
+### Creatures learn
+
+Creatures learn as the world's days go by:
+
+- From day 10 they slowly grow cleverer, and by day 100 they are at their tactical height.
+- From day 15 they carry weapons.
+- From day 20 the walking dead roll and charge their blows.
+- From day 25 their other hand holds a shield, a fishing rod or blocks (placed, never broken, and your own blocks are never taken).
+
+Every move shows itself before it comes, and a pack uses one trick at a time.
+
+They understand throwables too:
+
+- Seeing you pull a pin and aim, one with a shield raises it.
+- A grenade landing beside one of the walking dead after day 20 may see it roll clear.
+- A flash finds the clever ones with an arm across their eyes (you see it go up), and a raised shield takes most of it.
+- When they throw a flashbang themselves they lead your movement.
+
+### Executions
+
+When both legs are destroyed, a monster in reach pins the hunter and kills them. Each family has its own paired move:
 
 | Move | Who | How |
 | --- | --- | --- |
@@ -593,13 +651,13 @@ T​‌​‌​‌​​​‌‌​‌​​​​‌‌​​‌​‌​​�
 - Another hunter's blow on the monster saves the victim; the victim's own blows do not. Where the monster has no room to stand (a corridor, a cave) there is no execution and the blow is an ordinary one.
 - Bodies do not pass through each other: every move is measured against every monster, tick by tick, and no model box goes more than 0.1 blocks into another.
 
-### Elites
-
-Creatures that spawn of themselves are now and then elites: a golden name, gold dust about them, half again the life, and one to three affixes (Swift, Ironclad, Hulking, Bloodthirsty, Mistwalker, Volatile, Warchief). Commoner by night and far out; they pay more salt and may drop medical supplies. See [Elites](Bestiary#elites).
+## Elites
 
 Zombies of every kind, skeletons of every kind, spiders, endermen and wither skeletons that spawn of themselves are now and then **elites**, creatures that stayed too long in the fog: their names show gold when you look at them (say, "Swift Ironclad Zombie"), gold dust drifts about them, they have half again the life, and they carry one to three affixes.
 
-About 3% anywhere by day, 5% by night, and 1% more for every 500 blocks out from the world's spawn (4% more at most); halved on Easy, half again at Rust Anchor. A second affix comes a quarter of the time, and beyond 1500 blocks from spawn a third may. Never in a training world, on Peaceful, nor the young or a rider.
+- About 3% anywhere by day, 5% by night, and 1% more for every 500 blocks out from the world's spawn (4% more at most); halved on Easy, half again at Rust Anchor.
+- A second affix comes a quarter of the time, and beyond 1500 blocks from spawn a third may.
+- Never in a training world, on Peaceful, nor the young or a rider.
 
 | Affix | What it does |
 | --- | --- |

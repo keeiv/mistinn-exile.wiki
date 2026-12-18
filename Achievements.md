@@ -2,11 +2,9 @@
 
 The seventy-four achievements and their tabs.
 
-## Achievements
-
 Seventy-four of them (five hidden), from the first hunt, a monster down with each of the six branches and three hit by one heavy blow, to bringing down the Snuffer, the Sunken Bell and the Rust Wheel, taking a pirate ship, holding the shore, bringing down an elite of three affixes, the story's two endings, the salt vein in the Nether and the anchor chain in the End, the end of the Path of Longing, and every step of An Epic Written.
 
-The game's toast shows at the top right and some salt is paid; they are kept on six tabs of the advancements screen: the hunt, the mist shore, survival, afar, the Path of Longing and An Epic Written. See [Achievements](Achievements#achievements).
+## Where to find them
 
 Achievements are the game's own **advancements**: press `L` and the mod's achievements are on six tabs: **the Hunt**, **the Mist Shore**, **Survival**, **Afar**, **the Path of Longing**, which shows only in a world of the way or for a hunter who has walked it, and **An Epic Written**, which shows only in a world of the epic or for a hunter whose pack carries its achievements. The guide's deeds bookmark opens the hunt's tab.
 
@@ -14,7 +12,9 @@ When you do something worth remembering, the game's toast shows at the top right
 
 Three hidden ones are two-sided: once earned, their words read by what you chose across your worlds, and a hunter who let others live reads the kind side. Achievements are saved and kept through death; achievements in an older save are moved into the advancements when you enter the world, without paying their salt again; bringing down the Snuffer is also what the Snuffer's Hook asks for.
 
-**The Hunt** (weapons, footwork, stats and elites)
+## The Hunt
+
+Weapons, footwork, stats and elites.
 
 | Achievement | How | Salt |
 | --- | --- | --- |
@@ -35,7 +35,9 @@ Three hidden ones are two-sided: once earned, their words read by what you chose
 | Salt Hail | Rock three or more monsters back with one salt bomb | 200 |
 | Naturalist | Fill the guide's bestiary with every creature in it | 800 |
 
-**The Mist Shore** (the lighthouses, the three keepers and the story's endings)
+## The Mist Shore
+
+The lighthouses, the three keepers and the story's endings.
 
 | Achievement | How | Salt |
 | --- | --- | --- |
@@ -49,7 +51,9 @@ Three hidden ones are two-sided: once earned, their words read by what you chose
 | Once More | Hidden and two-sided; how it is earned is not told | – |
 | Apostle of the Rust Anchor | Hidden; how it is earned is not told. Once earned, 8% less from every blow and 2 more in each of the four stats (past the cap) | 5000 |
 
-**Survival** (wounds, golden bells, residue and the fog tide)
+## Survival
+
+Wounds, golden bells, residue and the fog tide.
 
 | Achievement | How | Salt |
 | --- | --- | --- |
@@ -62,7 +66,9 @@ Three hidden ones are two-sided: once earned, their words read by what you chose
 | Sent Down | Collect a supply drop you ordered | 150 |
 | Fully Kitted | Wear a whole light or heavy set of one tier | 300 |
 
-**Afar** (the fog sea, the sky rifts and the Terra highland)
+## Afar
+
+The fog sea, the sky rifts and the Terra highland.
 
 | Achievement | How | Salt |
 | --- | --- | --- |
@@ -89,7 +95,9 @@ Three hidden ones are two-sided: once earned, their words read by what you chose
 | A Lizard's Friend | Tame a crystal lizard with grit | 200 |
 | What Was Left | Open the chest in a vein ruin | 300 |
 
-**The shore** (each edition's own shore creature)
+## The shore
+
+Each edition's own shore creature; see [Getting started](Getting-started#gilded-and-frostsilver).
 
 | Achievement | How | Salt |
 | --- | --- | --- |
@@ -102,7 +110,9 @@ Three hidden ones are two-sided: once earned, their words read by what you chose
 | Seen Through | Strike a salt mimic before it stirs | 200 |
 | Chain Cut | Bring down a rust jelly while its tendrils hold you | 300 |
 
-**Path of Longing** (only in a world of the Path of Longing, or for a hunter who has walked it)
+## Path of Longing
+
+Only in a world of the Path of Longing, or for a hunter who has walked it.
 
 | Achievement | How | Salt |
 | --- | --- | --- |
@@ -113,7 +123,9 @@ Three hidden ones are two-sided: once earned, their words read by what you chose
 | Taken Up | Take up a fallen tiller's strength | 300 |
 | Back to the Fields | Hidden and two-sided; how it is earned is not told | – |
 
-**An Epic Written** (only in a world of the epic, or for a hunter whose pack carries these)
+## An Epic Written
+
+Only in a world of the epic, or for a hunter whose pack carries these.
 
 | Achievement | What it asks | Salt |
 | --- | --- | --- |
