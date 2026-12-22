@@ -4,7 +4,7 @@
 
 **鏽錨站特派的追獵者，走進世界邊緣的禁區。**
 
-[下載鎏金（Fabric）](https://github.com/keeiv/mistinn-exile/releases) · [下載霜銀（NeoForge）](https://github.com/keeiv/mistinn-exile-neoforge/releases) · [霧宿啟動器](https://github.com/keeiv/mistinn-launcher/releases)
+[下載鎏金（Fabric）](https://github.com/keeiv/mistinn-exile/releases) · [霧宿啟動器](https://github.com/keeiv/mistinn-launcher/releases)
 
 </div>
 

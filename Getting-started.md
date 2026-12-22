@@ -4,7 +4,7 @@ What to know before your first walk onto the fog shore: installing, the two edit
 
 ## Installing
 
-The easiest way is the [Mistinn Launcher](https://github.com/keeiv/mistinn-launcher/releases). It downloads the game, Java, Fabric or NeoForge, the edition you pick (Gilded or Frostsilver) and a full set of performance mods, tunes the settings to your computer, and swaps in a newer release of the mod before each launch.
+The easiest way is the [Mistinn Launcher](https://github.com/keeiv/mistinn-launcher/releases). It downloads the game, Java, Fabric, Mistinn: Exile and a full set of performance mods, tunes the settings to your computer, and swaps in a newer release of the mod before each launch.
 
 Sign in with a Microsoft account, or play with an offline account. A computer needs one Microsoft sign-in before it can add a new offline account.
 
@@ -19,13 +19,15 @@ To install it yourself you need Minecraft Java Edition 26.3, [Fabric Loader](htt
 
 ## Gilded and Frostsilver
 
+> **Frostsilver (NeoForge) is no longer supported as of 22 December 2026.** 1.2.9 is its last version, and only Gilded is updated from here on. See [the announcement](https://hydrogen.shizune.life/news/frostsilver-retired.en); a Frostsilver world can be turned into a Gilded one with the [world converter](https://hydrogen.shizune.life/convert).
+
 Mistinn comes as a pair of editions, like two versions of one game: the Fabric build is **Mistinn: Exile - Gilded**, the [NeoForge build](https://github.com/keeiv/mistinn-exile-neoforge) is **Mistinn: Exile - Frostsilver**. Both hold the same blocks, items and creatures, the same story and play; they differ only in what can be come by where.
 
 - **Edition gear**: a Gilded hunter can forge the bell's and the anchor's gear (the Sunken Bell Greatsword, the Anchor Blade, the Bell Lure, the Shock Arrow), a Frostsilver hunter the tide's, the mist's and the frost's (the Tide-Bell Maul, the Mistwalker Spear, the Salt Fang, the Frost Arrow). This follows your own edition, not the world's; what is made works in anyone's hands, so hunters of the two trade what the other cannot make.
 - **The land**: a world remembers the edition it was made in, and what is raised on it follows that edition. A Frostsilver world holds frostsilver bells in place of golden ones, twice the fog-bell stations out at sea, and half the lighthouses.
 - **What the mist gives up**: what rises out of the shore's fog follows your own edition. Round a Frostsilver hunter there are more Mist Shades and fewer Lamp Thralls; Gilded stays as it was. Every kind still comes in both.
 - **Each edition's own shore creature**: round a Gilded hunter, **Gilt Moths** come out of the fog drawn to carried light; round a Frostsilver hunter, **Rime Hermits** lie dug in under old bells. Moths leave **Gilt Dust** and hermits leave **Rime Bell Shards**; anyone can use either, but only the other edition's hunters can get them, so they are worth trading. Playing alone, a supply drop from the anchor station now and then holds one that a hunter of the other edition left there in trade. The two creatures are in the [Bestiary](Bestiary#the-fog-shore), and the arrows the two materials make are under [Weapons](Weapons#special-arrows).
-- **Playing together**: the two connect to each other, and joining a world of the other edition says which it is first. The connection is the mod's own Mistinn Network Protocol: Fabric and NeoForge only carry the bytes, and who may come in and how the state is kept in step is the mod's decision; when the two sides' protocol, mod version or content do not match, the join screen says exactly what differs.
+- **Playing together**: the two connect to each other on the same version number, so a Gilded newer than 1.2.9 no longer plays with Frostsilver. Joining a world of the other edition says which it is first. The connection is the mod's own Mistinn Network Protocol: Fabric and NeoForge only carry the bytes, and who may come in and how the state is kept in step is the mod's decision; when the two sides' protocol, mod version or content do not match, the join screen says exactly what differs.
 - **Saves**: worlds are not yet shared between the two. The Mistinn Launcher's sidebar switches between the editions, and each is installed on its own with its own game folder.
 
 ## The title screen
