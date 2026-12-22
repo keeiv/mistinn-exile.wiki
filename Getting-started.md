@@ -19,9 +19,9 @@ To install it yourself you need Minecraft Java Edition 26.3, [Fabric Loader](htt
 
 ## Gilded and Frostsilver
 
-> **Frostsilver (NeoForge) is no longer supported as of 22 December 2026.** 1.2.9 is its last version, and only Gilded is updated from here on. See [the announcement](https://hydrogen.shizune.life/news/frostsilver-retired.en); a Frostsilver world can be turned into a Gilded one with the [world converter](https://hydrogen.shizune.life/convert).
+> **Frostsilver (NeoForge) is no longer supported as of 22 December 2026.** 1.2.9 is its last version, it can no longer be downloaded, and only Gilded is updated from here on. See [the announcement](https://hydrogen.shizune.life/news/frostsilver-retired.en); a Frostsilver world can be turned into a Gilded one with the [world converter](https://hydrogen.shizune.life/convert).
 
-Mistinn comes as a pair of editions, like two versions of one game: the Fabric build is **Mistinn: Exile - Gilded**, the [NeoForge build](https://github.com/keeiv/mistinn-exile-neoforge) is **Mistinn: Exile - Frostsilver**. Both hold the same blocks, items and creatures, the same story and play; they differ only in what can be come by where.
+Mistinn comes as a pair of editions, like two versions of one game: the Fabric build is **Mistinn: Exile - Gilded**, the NeoForge build is **Mistinn: Exile - Frostsilver**. Both hold the same blocks, items and creatures, the same story and play; they differ only in what can be come by where.
 
 - **Edition gear**: a Gilded hunter can forge the bell's and the anchor's gear (the Sunken Bell Greatsword, the Anchor Blade, the Bell Lure, the Shock Arrow), a Frostsilver hunter the tide's, the mist's and the frost's (the Tide-Bell Maul, the Mistwalker Spear, the Salt Fang, the Frost Arrow). This follows your own edition, not the world's; what is made works in anyone's hands, so hunters of the two trade what the other cannot make.
 - **The land**: a world remembers the edition it was made in, and what is raised on it follows that edition. A Frostsilver world holds frostsilver bells in place of golden ones, twice the fog-bell stations out at sea, and half the lighthouses.
