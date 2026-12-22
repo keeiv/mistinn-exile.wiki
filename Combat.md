@@ -82,8 +82,8 @@ Hearts are replaced by six parts (head, torso, both arms, both legs), 80 health 
 
 | Wound | From | What it does | What to do |
 | --- | --- | --- | --- |
-| Bleeding | Creatures' blows, arrows | The part loses 0.5 a second until it is destroyed, and does not mend by itself | A **tourniquet** stops it. After 3 minutes under a tourniquet, the part starts to die. Only a surgery kit takes it off |
-| Broken bone (arms and legs) | Falls, explosions, very heavy blows | The limb works as if destroyed before it is: one broken leg slows you and shortens the roll, and two can only dive; a broken arm weakens blows and mining, and with both broken there is no heavy blow and no guard | A **splint** holds it for 4 minutes, then it is broken again; a **surgery kit** sets it |
+| Bleeding | Creatures' blows, arrows | The part loses 0.5 a second until it is destroyed, and does not mend by itself | A **tourniquet** stops it. After 90 s the wound clots: crouch and right-click a block with both hands empty to let it off (a surgery kit takes it off at any time). After 3 minutes the part starts to die |
+| Broken bone (arms and legs) | Falls, explosions, very heavy blows | The limb works as if destroyed before it is: one broken leg slows you and shortens the roll, and two can only dive; a broken arm weakens blows and mining, and with both broken there is no heavy blow and no guard | A **splint** holds it for 4 minutes, then it is broken again; sleep a whole night with it on and the bone knits; a **surgery kit** sets it at once |
 
 - A **surgery kit** treats one part at a time, in order of priority: destroyed parts, broken bones, tourniquets, then bleeding. A destroyed part comes back with 24 health.
 - **Painkillers** keep you from feeling destroyed parts and broken bones for 90 seconds: no slowing, no weakness, no darkened view, stamina recovers as usual, and broken legs roll as if unhurt. The body still pays: while you carry such a wound, every roll, dive or slide spreads 18 damage over the whole of it. A leg that has come off does not grow back, and an iron limb weighs what it weighs.

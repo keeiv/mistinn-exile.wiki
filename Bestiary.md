@@ -805,7 +805,7 @@ What a hunter does makes noise. A hostile monster nearby with nothing to chase f
 | Heavy blow | 18 |
 | Resting at a golden bell | 24 |
 
-- Crouching halves swings, rolls, slides and sprinting; treatment and the bell are as loud crouched.
+- Crouching halves swings, heavy blows, rolls, slides and sprinting; treatment and the bell are as loud crouched.
 - A bleeding hunter gives off a scent every two seconds that monsters within 20 blocks smell without seeing them, 4 blocks further for each destroyed part.
 - Creatures that only fight when provoked (endermen, zombified piglins, wolves, polar bears) are left alone, and piglins, hoglins, wardens, breezes and the creaking hunt the vanilla way.
 

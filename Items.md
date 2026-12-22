@@ -4,7 +4,7 @@ Medicine, repair kits, throwables, supply drops and the tillers' tools; how they
 
 ## Using things
 
-Medicine and repair kits take a few seconds, each with its own motion and sounds, and a heavy hit or a roll breaks it off. Those in the pockets or the rig can be used from the quick-use wheel (hold `R`).
+Medicine and repair kits take a few seconds, each with its own motion and sounds, and a heavy hit breaks it off, as does your own roll, blow, guard or helping a teammate up: one pair of hands does one thing at a time, and a meal goes by the same rule. Those in the pockets or the rig can be used from the quick-use wheel (hold `R`).
 
 On Easy and Normal every hunter gets some medicine once per world: two tourniquets, a splint, painkillers and a potent injector. Rust Anchor gives none.
 
@@ -16,8 +16,8 @@ Where bleeding, broken bones and destroyed parts come from is under [Combat](Com
 
 | Item | What it does |
 | --- | --- |
-| Tourniquet | Takes 2 s to tie and stops bleeding on the part losing the most blood. After 3 minutes under a tourniquet, the part starts to die. Only a surgery kit takes it off. |
-| Splint | Takes 3 s to bind and holds one broken limb for 4 minutes (legs first). The limb stops working again as soon as the splint loosens. Only a surgery kit sets bones. |
+| Tourniquet | Takes 2 s to tie and stops bleeding on the part losing the most blood. The wound clots in 90 s; then crouch and right-click a block with both hands empty to let it off (a surgery kit takes it off at any time). After 3 minutes the part starts to die. |
+| Splint | Takes 3 s to bind and holds one broken limb for 4 minutes (legs first). The limb stops working again as soon as the splint loosens. Sleep a whole night with it on and the bone knits; a surgery kit sets it at once. |
 | Painkillers | 2 s to take; for 90 s nothing destroyed or broken is felt: no slowing, no weakness, no darkened view, no short breath, and you roll as if unhurt. While you carry such a wound, each roll, dive or slide costs 18 health shared over the whole body. 4 doses. |
 | Potent Injector | 3 s to inject; then 60 health over 4 s to living parts, most hurt first. |
 | Surgery Kit | 8 s of surgery on the part that needs it most: a destroyed part comes back to 24 health first, then broken bones are set, tourniquets taken off and bleeding stitched (head, torso, legs, then arms). 3 uses. |
