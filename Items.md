@@ -18,7 +18,7 @@ Where bleeding, broken bones and destroyed parts come from is under [Combat](Com
 | --- | --- |
 | Tourniquet | Takes 2 s to tie and stops bleeding on the part losing the most blood. After 3 minutes under a tourniquet, the part starts to die. Only a surgery kit takes it off. |
 | Splint | Takes 3 s to bind and holds one broken limb for 4 minutes (legs first). The limb stops working again as soon as the splint loosens. Only a surgery kit sets bones. |
-| Painkillers | 2 s to take; for 90 s destroyed parts are not felt: no slowing, no weakness, a roll even on dead legs. While any part is destroyed, each roll or dive costs 18 health shared over the whole body. 4 doses. |
+| Painkillers | 2 s to take; for 90 s nothing destroyed or broken is felt: no slowing, no weakness, no darkened view, no short breath, and you roll as if unhurt. While you carry such a wound, each roll, dive or slide costs 18 health shared over the whole body. 4 doses. |
 | Potent Injector | 3 s to inject; then 60 health over 4 s to living parts, most hurt first. |
 | Surgery Kit | 8 s of surgery on the part that needs it most: a destroyed part comes back to 24 health first, then broken bones are set, tourniquets taken off and bleeding stitched (head, torso, legs, then arms). 3 uses. |
 

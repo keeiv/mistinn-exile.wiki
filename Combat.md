@@ -47,7 +47,7 @@ Stamina is 100 at most, 3 more per point of constitution. Swings (misses too), s
 
 - **Roll** (Left Alt): 22 stamina, in the direction you are moving, or a step back if you are not. You cannot be hit for 10 ticks on whole legs, fewer as they are hurt, and the roll gets shorter too.
 - **The arms shape the roll**: a whole arm tucks in and pushes off; a destroyed arm hangs and is flung about, and the roll leans to that side; with both arms destroyed you roll over a shoulder.
-- **Dive**: an unsplinted broken leg, or two destroyed legs without painkillers, force a dive. It costs 28 stamina and gives no protection from blows. The landing spreads 12 points of damage over the living parts of the upper body.
+- **Dive**: without painkillers, two legs destroyed or broken with no splint force a dive, and so does a single leg that has come off with no iron one in its place. It costs 28 stamina and gives no protection from blows. The landing spreads 12 points of damage over the living parts of the upper body.
 
 ## Guard and parry
 
@@ -74,7 +74,7 @@ Hearts are replaced by six parts (head, torso, both arms, both legs), 80 health 
 - **Death**: any three parts destroyed. Damage to a destroyed part spreads, weakened, over the others, so you cannot become unkillable.
 - **Where hits land**: by height and direction. High from the front is the face, from behind the crown; the middle is the torso or the arm on that side; low is the leg on that side. Falls land on both legs, drowning and starving on the torso, fire and explosions over the whole body.
 - **Recovery**: living parts that are no longer losing blood mend slowly while your food is at 6 or more. Potions and golden apples mend the most hurt living parts first. A surgery kit brings back one destroyed part at a time.
-- **Destroyed parts**: legs slow you and cut your jump; arms weaken blows, attack speed and mining; the torso makes you hungry faster; the head darkens the edges of your view and stops the minimap.
+- **Destroyed parts**: legs slow you and cut your jump; arms weaken blows, attack speed and mining; the torso makes you hungry faster; the head darkens the edges of your view.
 - **HUD**: a small figure where the hearts were, each part green to red by its health; a bleeding part flashes red, a broken one shows a crack, and tourniquets and splints show too. The inventory lists each part's wounds and the time left on them.
 - **Where a blow came from**: hit by a creature, an arrow or a blast, a red arc lights round the crosshair on the side it came from and fades within a second and a half; a fall, fire or hunger, which come from nowhere in particular, show nothing.
 
@@ -83,10 +83,10 @@ Hearts are replaced by six parts (head, torso, both arms, both legs), 80 health 
 | Wound | From | What it does | What to do |
 | --- | --- | --- | --- |
 | Bleeding | Creatures' blows, arrows | The part loses 0.5 a second until it is destroyed, and does not mend by itself | A **tourniquet** stops it. After 3 minutes under a tourniquet, the part starts to die. Only a surgery kit takes it off |
-| Broken bone (arms and legs) | Falls, explosions, very heavy blows | The limb works as if destroyed before it is: a broken leg cannot roll, only dive, and slows you; a broken arm weakens blows and mining | A **splint** holds it for 4 minutes, then it is broken again; a **surgery kit** sets it |
+| Broken bone (arms and legs) | Falls, explosions, very heavy blows | The limb works as if destroyed before it is: one broken leg slows you and shortens the roll, and two can only dive; a broken arm weakens blows and mining, and with both broken there is no heavy blow and no guard | A **splint** holds it for 4 minutes, then it is broken again; a **surgery kit** sets it |
 
 - A **surgery kit** treats one part at a time, in order of priority: destroyed parts, broken bones, tourniquets, then bleeding. A destroyed part comes back with 24 health.
-- **Painkillers** temporarily suppress the effects of destroyed parts.
+- **Painkillers** keep you from feeling destroyed parts and broken bones for 90 seconds: no slowing, no weakness, no darkened view, stamina recovers as usual, and broken legs roll as if unhurt. The body still pays: while you carry such a wound, every roll, dive or slide spreads 18 damage over the whole of it. A leg that has come off does not grow back, and an iron limb weighs what it weighs.
 
 Every kind of medicine is under [Items](Items#medicine).
 
