@@ -107,7 +107,7 @@ The Rust Wheel is the great brine wheel itself, still turning: an iron-shod rim 
 
 An optional choice for a new singleplayer world, made for practice and nothing else. Pick one of the story's keepers from the list on the left, with its portrait and emblem on the right; press Enter, watch the opening (Esc skips it) and fight.
 
-- The kit is laid out afresh for every fight: the anchor blade in hand, the bell greatsword, mist spear, salt fang, potent injectors, painkillers, flashbangs, ring smoke grenades and cooked beef on the hotbar, tourniquets, splints, a surgery kit and an armour repair kit in the pack.
+- The kit is laid out afresh for every fight: the anchor blade in hand, the bell greatsword, mist spear, salt fang, potent injectors, painkillers, flashbangs, ring smoke grenades and cooked beef on the hotbar, tourniquets, splints, a surgery kit and an armour repair kit in the rig, used from the quick-use wheel (hold `R`; with the smallest rigs the tourniquets go to a pocket and the repair kit to the pack).
 - Win or fall, you are back at the list, whole again.
 - Nothing is recorded, and no achievements, bestiary entries or salt are earned.
 
