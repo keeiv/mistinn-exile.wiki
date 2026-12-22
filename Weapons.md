@@ -33,7 +33,7 @@ Materials match vanilla tools (any planks, cobblestone-like stones, iron ingots,
 
 ## Named weapons
 
-The Anchor Blade, the Sunken Bell Greatsword, the Mistwalker Spear and the Salt Fang, one to a branch. A Gilded hunter can forge the Anchor Blade and the Sunken Bell Greatsword, a Frostsilver hunter the Mistwalker Spear and the Salt Fang; once made, they work in anyone's hands (see [Getting started](Getting-started#gilded-and-frostsilver)).
+The Anchor Blade, the Sunken Bell Greatsword, the Mistwalker Spear and the Salt Fang, one to a branch. Any hunter can forge them.
 
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/anchor_blade.png" alt="The Anchor Blade" width="150"> <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/bell_greatsword.png" alt="The Sunken Bell Greatsword" width="150"> <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/mist_spear.png" alt="The Mistwalker Spear" width="150"> <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/salt_fang.png" alt="The Salt Fang" width="150">
 
@@ -82,7 +82,7 @@ For bow or crossbow:
 - **Frost arrow** (two snowballs and four arrows): leaves its mark badly slowed and shivering for 4 seconds.
 - **Shock arrow** (a copper ingot, redstone and four arrows): does 2 more and jolts the hand, so its weapon flies out and must be picked up; great foes like the keepers keep their grip.
 - **Gilt arrow** (gilt dust and four arrows): what it strikes shines through the mist for thirty seconds and cannot be lost.
-- **Chime arrow** (a rime bell shard and four arrows): rings where it lands, and what hunts by ear within 24 blocks and is not yet on you goes there instead: a way to draw things off.
+- **Chime arrow** (a rime bell shard, no longer to be found, and four arrows): rings where it lands, and what hunts by ear within 24 blocks and is not yet on you goes there instead: a way to draw things off.
 
 <br clear="right">
 

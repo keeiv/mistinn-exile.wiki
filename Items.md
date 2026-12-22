@@ -141,8 +141,8 @@ The tillers' trading elder sells two tools besides; see [Tillers and homesteads]
 | Lamp Oil | Lamp thralls often carry a small flask. Halfway up the lighthouse a golden bell has gone dark, and it takes no one until oil lights it; whoever lights it rests there. |
 | Homeward Chip | Spent to go home to a homestead from the wild, by the map. Now and then one falls on open ground in a crystal squall, and the crystal vein ruins hold some. |
 | Paper Cartridge | Powder and a ball rolled in paper: one shot from a flintlock. Paper, gunpowder and an iron nugget make three. |
-| Gilt Dust | Scatter it: for fifteen seconds the fog's creatures within 10 blocks shine through the mist. Scales off a gilt moth's wings, kept in a stoppered phial; only gilded hunters ever meet the moth, and frostsilver hunters trade for it. |
-| Rime Bell Shard | Strike it: the fog's creatures within 5 blocks are badly slowed for five seconds and start to freeze. A piece of the old bell a rime hermit wore, still cold through; only frostsilver hunters ever meet the hermit, and gilded hunters trade for it. |
+| Gilt Dust | Scatter it: for fifteen seconds the fog's creatures within 10 blocks shine through the mist. Scales off a gilt moth's wings, kept in a stoppered phial; a supply drop now and then holds one too. |
+| Rime Bell Shard | Strike it: the fog's creatures within 5 blocks are badly slowed for five seconds and start to freeze. Lost in the long river of history: no longer to be found, but one you have still works. |
 | The Hunter's Guide | Placed in your hotbar the first time you join; see [Getting started](Getting-started#when-you-wake). |
 | Old Hunter's Tag | An earlier hunter's tag, one under each of the three salt cairns on the salt road, with the last words they left; see [Story and modes](Story-and-modes#the-salt-road-and-the-answer). |
 | Unsent Letter | Twelve letters hidden in An Epic Written; see [Story and modes](Story-and-modes#an-epic-written). |

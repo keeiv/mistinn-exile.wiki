@@ -97,15 +97,13 @@ The fog sea, the sky rifts and the Terra highland.
 
 ## The shore
 
-Each edition's own shore creature; see [Getting started](Getting-started#gilded-and-frostsilver).
+The creatures of the fog and the shallows; see the [Bestiary](Bestiary#the-fog-shore). Round the Bell and Feint by Ear needed the Rime Hermit, which no longer appears, and are left to those who have them (see [Getting started](Getting-started#gilded-and-frostsilver)).
 
 | Achievement | How | Salt |
 | --- | --- | --- |
 | Gilt-Dusted | Be dusted gold by a gilt moth | 100 |
-| Round the Bell | Strike a rime hermit from behind, where its bell does not cover it | 200 |
-| Fair Exchange | Use the other edition's shore keepsake: gilt dust or a rime bell shard | 150 |
+| Fair Exchange | Scatter a phial of gilt dust | 150 |
 | Lit Quarry | Bring down a creature while it shines with a gilt arrow's dust | 200 |
-| Feint by Ear | Draw three or more creatures to look with one chime arrow's ring | 300 |
 | Not a Sound | Bring down a mist heron before it can cry | 200 |
 | Seen Through | Strike a salt mimic before it stirs | 200 |
 | Chain Cut | Bring down a rust jelly while its tendrils hold you | 300 |

@@ -55,7 +55,6 @@ How the creatures hear you, gang up on you and execute you, and the elites, come
 - **What it is**: A great dusk moth, drawn to carried light. Harmless itself.
 - **Weakness**: One blow fells it. Hide your light and it loses you.
 - **Tell**: Its touch dusts you gold: you shine in the fog.
-- **Edition**: Gilded only
 
 <br clear="right">
 
@@ -67,7 +66,7 @@ How the creatures hear you, gang up on you and execute you, and the elites, come
 - **What it is**: A shore crab dug in under a cracked old bell.
 - **Weakness**: Its bell turns blows from the front, and rings out; behind, it is soft.
 - **Tell**: It comes up when you get close. Its grip slows and chills.
-- **Edition**: Frostsilver only
+- **Now**: lost in the long river of history; it no longer appears from 1.2.10 on
 
 <br clear="right">
 
