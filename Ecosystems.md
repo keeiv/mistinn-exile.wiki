@@ -149,7 +149,7 @@ Chapters 6 and 7 of the story go into both: the salt vein lies under the middle 
 
 ## Sky rifts
 
-From a world's fourth day, once a day at a random moment (Easy 20%, Normal 30%, Rust Anchor 45%), the sky tears open over land at least 96 and at most 192 blocks from the hunters: a rift some 150 blocks long hangs high above, and within 40 blocks under it the sky turns vermilion, the water blood red, and the ground sears outward from the middle into crimson scab and scorched stone, sprouting rift crystal and blood thorn. Only natural terrain changes, and nothing within 6 blocks of a chest or any other block entity. A [rift beacon](Items#rift-beacon) calls one down on purpose.
+From a world's fourth day, once a day at a random moment (Easy 20%, Normal 30%, Rust Anchor 45%), the sky tears open over land at least 96 and at most 192 blocks from the hunters: a rift some 150 blocks long hangs high above, and within 40 blocks under it the sky turns vermilion, the water blood red, and the ground sears outward from the middle into crimson scab and scorched stone, sprouting rift crystal and blood thorn. The thorn pricks: animals and other monsters walk round it, and only the rift's own creatures go straight through. Only natural terrain changes, and nothing within 6 blocks of a chest or any other block entity. A [rift beacon](Items#rift-beacon) calls one down on purpose.
 
 ### Three waves and the herald
 
