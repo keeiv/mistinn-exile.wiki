@@ -22,6 +22,7 @@ How the creatures hear you, gang up on you and execute you, and the elites, come
 - **What it is**: A hunter pickled in brine and left to dry. It is slow, but hard as stone.
 - **Weakness**: Down doesn't always mean dead. Strike once more while it lies there.
 - **Tell**: Before you go near a body by the lighthouse, look to see if it is moving.
+- **Materials**: Salt, salt crust and now and then a splint, once it is broken for good
 
 <br clear="right">
 

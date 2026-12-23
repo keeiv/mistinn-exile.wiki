@@ -123,6 +123,21 @@ Beside each tier's standard issue there are two lines. Light gear stops less and
 - **Whole sets**: the light helmet, armour and pack of one tier make you 15% quieter again with stamina recovering 10% faster again; the heavy helmet, armour, rig and pack of one tier make wounds and broken bones a quarter rarer.
 - **Where they come from**: all are crafted from their tier's material (the light line with string and wool, the heavy with iron or a chest) and turn up in structure chests as often as the standard issue; what a keeper leaves may be of any line, and an elite brought down leaves a piece of tier I to III (by its affixes) a quarter of the time.
 
+## Hide linings
+
+The scales, pelts and shells that great beasts leave can be sewn into helmets, body armour, leggings and boots at a smithing table, vanilla armour included. No template is needed: armour on the left, hide on the right.
+
+| Whose hide | Each piece eases |
+|---|---|
+| Common kinds and subspecies | 15% |
+| Rare species | 18% |
+| Elder dragons | 20% |
+
+- **What it eases**: the beast's own element. A Cinderback Scale keeps off fire, a Rime Scorchwing Scale keeps off ice. Every piece you wear adds up, so four pieces lined with common hides come to sixty per cent.
+- **Two elements**: some beasts carry two, and the second counts for half.
+- **Changing it**: a new hide replaces the old one, which is lost. Wear, enchantments and trims stay as they were.
+- **Where to look**: both the hide and the lined armour say what they ease in their tooltips.
+
 ## Every piece
 
 The two lines of story in each tooltip, by tier. Open one to read it.
