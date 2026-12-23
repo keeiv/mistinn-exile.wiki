@@ -54,7 +54,7 @@ Hold right-click for about a second; a ring of ticks round the crosshair fills a
 
 - The rim of the view darkens, scan lines drift down, ice-blue brackets mark the corners and the time left runs down along the top.
 - Your steps make no sound and you move three tenths quicker; creatures do not hear your swings, rolls or sprints.
-- None notices you even close by: one already after you loses you, one you strike fights back; the great ones, the keepers and the crown elder, still see you.
+- None notices you even close by: one already after you loses you, one you strike fights back; the great ones, the keepers and the Crown Elder, still see you.
 - Meanwhile your blows on creatures and theirs on you are doubled.
 - You are not hidden: others see you and your lit lenses.
 - Each use costs 10 durability, and the tube needs a minute to cool after.
@@ -132,89 +132,89 @@ The two lines of story in each tooltip, by tier. Open one to read it.
 <details>
 <summary>Tier N, Rustleather</summary>
 
-- **Rustleather Hood**: Sewn from scrap sails and rusted hide. Keeps off the mist, not the blade.
-- **Rustleather Face Wrap**: A strip of rusted leather over mouth and nose against grit and mist. It stops no blade, but no one sees your face.
-- **Rustleather Vest**: Layers of rusted hide tied with rope. Better than nothing: a hunter's first coat.
-- **Rustleather Bandolier**: Two small pouches sewn onto an old belt; the buckles rusted long ago. Better than nothing: at least your hand can reach them.
-- **Rust-Buckle Sack**: A sack tied shut with a rusted buckle. Holds a day's food and a little luck.
-- **Rustleather Leg Wraps**: Strips of rusted leather wound round and round the legs. They loosen as you walk. Tie them again.
-- **Rustleather Boots**: Short boots sewn from rusted leather, soled with an old tyre. They whisper on the salt flats.
+- **Rustleather Hood**: Old canvas and rusty leather. It's the first hood the station gives you. It keeps off rain and fog. Don't expect much more.
+- **Rustleather Face Wrap**: A bit of rusty leather over the nose and mouth. It keeps out grit and fog. It smells rather. After ten minutes you won't notice.
+- **Rustleather Vest**: A few bits of rusty leather, tied together with string. Every hunter's first armour, and the first they get rid of.
+- **Rustleather Bandolier**: Two little pouches sewn on an old belt with a rusty clasp. It isn't much, but you won't have to dig in your pack for medicine.
+- **Rust-Buckle Sack**: A sack with a rusty buckle. It itches after a while. It holds a day's food. For the rest, trust to luck.
+- **Rustleather Leg Wraps**: Strips of rusty leather. Just wind them round your legs. They come loose after a while. Do them up again when you rest.
+- **Rustleather Boots**: Short boots of rusty leather, soled with an old belt. They crunch on salt, but they beat bare feet.
 
 </details>
 
 <details>
 <summary>Tier I, Dockhand</summary>
 
-- **Dockhand Helm**: A Rust Anchor porter's helm, more rivets than padding. Wear it long and you hear the cranes.
-- **Dockhand Goggle Mask**: An iron mesh mask against flying splinters; every docker has one. Anyone ever whipped by a mooring line wants one.
-- **Dockhand Plate**: A porter's iron-strip vest. Takes knocks, not cuts. Just heavy enough to remind you you're standing.
-- **Dockhand Belt Rig**: A canvas tool rig from the docks, four pouches open to the top. It held hooks and rope. Now it holds your life.
-- **Dock Canvas Bag**: A porter's canvas bag: hard-wearing, not picky. The most common pack at Rust Anchor.
-- **Dockhand Leg Guards**: Canvas work trousers lined with iron, thickest at the knees. Kneel on deck all day and feel nothing.
-- **Dockhand Work Boots**: Steel-capped work boots against dropped cargo. The laces are unpicked mooring line.
+- **Dockhand Helm**: An iron helm for the docks, made with falling crates in mind. The padding's thin. Stuff a cloth in it.
+- **Dockhand Goggle Mask**: A wire mask against splinters. Nearly everyone on the docks has one. Once you've been hit by a snapped rope, you don't forget it.
+- **Dockhand Plate**: A working vest with iron plates sewn in. Crates bounce off it. Fair enough against clubs. If it's a knife, dodge.
+- **Dockhand Belt Rig**: A docker's tool belt with four open pouches. Meant for hooks and rope. Tourniquets fit just as well.
+- **Dock Canvas Bag**: A docker's canvas bag. It wears well and it washes. Everybody at the station has one, so put your name on yours.
+- **Dockhand Leg Guards**: Canvas trousers with iron inside and extra padding at the knee. You can kneel on deck all day in them.
+- **Dockhand Work Boots**: Steel-toed work boots. Your toes are safe from crates. The laces are unpicked from ship's rope, and will outlast you.
 
 </details>
 
 <details>
 <summary>Tier II, Tidewatch</summary>
 
-- **Tidewatch Helm**: Worn by the tide patrol along the ebb line. Its fin parts the sea mist, a little.
-- **Tidewatch Mask**: Sea glass for eye windows, clear even when a wave breaks over you. The breathing holes are shaped like gills.
-- **Tidewatch Cuirass**: Salt-cured leather with sea glass set in the chest. Unafraid of the tide, and hardly of the blade.
-- **Tidewatch Chest Rig**: The Tidewatch's light rig, a square pouch at the centre for the signal lamp. Before the tide turns, everything must be one hand away.
-- **Tidewatch Pack**: The tide patrol's long pack, made for climbing reefs. Its bottom is lined with waterproof salt cloth.
-- **Tidewatch Greaves**: Light scale greaves that do not sink when wet. The Tidewatch run the shallows, so only the front is covered.
-- **Tidewatch Waders**: Tall waterproof boots: wade into the shallows and stay dry. A small knife hides in the shaft.
+- **Tidewatch Helm**: The Tidewatch wear these on the shore. Sea water doesn't rust them. The fin cuts the wind. They say it looks good, too.
+- **Tidewatch Mask**: Its lenses are sea glass, so you can see even with spray in your face. The vents look like gills. They don't work like gills.
+- **Tidewatch Cuirass**: Leather cured in brine, with sea glass set in the chest. The Tidewatch can swim in it, and it turns a blade on land.
+- **Tidewatch Chest Rig**: The Tidewatch's light rig. The pouch in the middle is for a lamp. Everything can be reached with one hand. The other is for the railing.
+- **Tidewatch Pack**: The Tidewatch's long pack. You can climb rocks with it on. There's waterproof salt cloth on the bottom, so you can put it down in the wet.
+- **Tidewatch Greaves**: Thin scales that stay light even in water. They only cover the front. The Tidewatch never turn their backs on the sea.
+- **Tidewatch Waders**: Tall waders. You can walk into the shallows and stay dry. There's a place in the top for a small knife, for when kelp gets hold of you.
 
 </details>
 
 <details>
 <summary>Tier III, Anchorguard</summary>
 
-- **Anchorguard Helm**: The station guard's helm, an anchor cast on the brow. Given only to those who held three tides.
-- **Anchorguard Jaw Guard**: A wrought iron jaw guard with an anchor on the chin. When an Anchorguard speaks, the voice rings inside it.
-- **Anchorguard Plate**: Station guard plate with a gilded anchor badge. Wear it and you are a wall of the station.
-- **Anchorguard Chest Rig**: Standard Anchorguard kit: two square pouches and a row of upright ones. First thing the station teaches: never let your hand search.
-- **Anchorguard Rucksack**: Three compartments: food, ammunition, odds and ends. Anchorguards say the untidy don't survive two tides.
-- **Anchorguard Greaves**: Anchorguard plate for the legs, the hinges oiled. Stand firm and you hold the line.
-- **Anchorguard War Boots**: Iron-shod boots with anchor-shaped studs in the heel. Step on a deck and the whole ship hears.
+- **Anchorguard Helm**: The station guards' own helm, with an anchor cast on the brow. You must see out three night watches at high tide to earn one.
+- **Anchorguard Jaw Guard**: A wrought-iron jaw guard with an anchor on the chin. It makes your voice echo, which is excellent for giving orders.
+- **Anchorguard Plate**: The guards' plate armour, with a gilded anchor on the chest. Instructor Stern checks every morning that the anchor's polished.
+- **Anchorguard Chest Rig**: Standard for the Anchorguard, with two square pouches and a row of tall ones. Lesson one at the station is finding your tourniquet with your eyes shut.
+- **Anchorguard Rucksack**: A marching pack in three parts, for food, ammunition and odds and ends. The Anchorguard hold spot checks for tidiness.
+- **Anchorguard Greaves**: The Anchorguard's plate greaves. The hinges are oiled every day. If you stand firm, you can hold a shield for longer.
+- **Anchorguard War Boots**: Iron-plated boots. The studs on the heel are shaped like anchors. They leave a row of little anchors in the mud. Everyone knows whose they are.
 
 </details>
 
 <details>
 <summary>Tier IV, Mistwalker</summary>
 
-- **Mistwalker Visor**: Mist-glass in the visor shows shapes in thick fog. Mistwalkers say seeing too clearly costs too.
-- **Mistwalker Filter Mask**: Eye windows ground from mist glass that sees through thin fog. The filter is packed with salt: every breath of mist tastes of the sea.
-- **Mistwalker Harness**: Heavy plate; its mist-crystal belt spreads a blow. Slows you down, and keeps you alive longer.
-- **Mistwalker Chest Rig**: Made for long hours in the mist; waterproof and hard-wearing. Four long pouches across the chest, each known by touch.
-- **Mistwalker Pack**: A large climbing pack for long trips into the zone. A knot for the way back is tied to its strap.
-- **Mistwalker Greaves**: Leather and iron overlapped so the knee bends without a sound. In the mist, footsteps are deadlier than blades.
-- **Mistwalker Climbing Boots**: Grippy climbing boots with soles made for wet rock shores. On the lighthouse stairs, they will not let you slip.
+- **Mistwalker Visor**: The visor is mist-glass. You can see through thick fog in it. Mistwalkers don't recommend it at night. You see too much.
+- **Mistwalker Filter Mask**: The lenses are ground from mist-glass, and thin fog is no trouble. The filter's packed with salt, so everything tastes of the sea.
+- **Mistwalker Harness**: Heavy armour for long marches. The belt spreads the force of a blow. It slows you down, but the people who wear it tend to get further.
+- **Mistwalker Chest Rig**: Made for long days in the fog. Waterproof, and it wears well. Each of the four pouches feels different, so you can tell them apart blind.
+- **Mistwalker Pack**: A Mistwalker's climbing pack, with room for several days. The knots on the strap are a tally, one for every place it's been.
+- **Mistwalker Greaves**: Leather and iron in layers. The knees don't make a sound. Mistwalkers check every night for a loose plate.
+- **Mistwalker Climbing Boots**: Climbing boots with soles made for wet rock. They grip well on lighthouse steps. First choice for a rainy day.
 
 </details>
 
 <details>
 <summary>Tier V, Bellkeeper</summary>
 
-- **Bellkeeper Crown**: Cast after the golden bells; it hums when still. Only those who understand the toll can bear it.
-- **Bellkeeper Faceplate**: A golden faceplate cast with a bell on the brow. Wearing it, you hear bells from very far away.
-- **Bellkeeper Mail**: Forged of a metal the border world lacks, like the bells. When struck, it rings very softly.
-- **Bellkeeper Tactical Vest**: The vest Bellkeepers wear on their rounds; so many pockets you must remember them. A tiny bell is stitched on every flap.
-- **Bellkeeper Frame**: A metal load frame Bellkeepers use to carry bell shards. Heavy, but it brings the whole haul home.
-- **Bellkeeper Greaves**: Gold-edged greaves, heavy and steady. No one has ever seen a Bellkeeper run.
-- **Bellkeeper Iron Boots**: Heavy gold-iron boots; every step swings like a pendulum. They say Bellkeepers keep time by their footsteps.
+- **Bellkeeper Crown**: Made of the metal left over from casting golden bells, and very strong. It hums when struck. The Bellkeepers say one gets used to it.
+- **Bellkeeper Faceplate**: A Bellkeeper's golden faceplate, with a bell cast on the brow. With it on, you can hear bells from a very long way off.
+- **Bellkeeper Mail**: Forged from the same metal as the golden bells. Nobody else hereabouts can make it. It chimes when it's hit, which can make a fight sound rather grand.
+- **Bellkeeper Tactical Vest**: What Bellkeepers wear on their rounds. You have to learn which pocket is which. Each pocket has a small bell on it. The Bellkeepers are said to embroider their own.
+- **Bellkeeper Frame**: A metal frame the Bellkeepers use to carry pieces of golden bell. It can carry a bell, so your things won't be any trouble.
+- **Bellkeeper Greaves**: The Bellkeepers' greaves, edged in gold. Heavy, and very steady. Nobody has ever seen a Bellkeeper run. This is probably why.
+- **Bellkeeper Iron Boots**: The Bellkeepers' boots of gold and iron. Every step is a heavy one. They say the Bellkeepers tell time by them. Sixty steps to the minute.
 
 </details>
 
 <details>
 <summary>Tier VI, Rust God</summary>
 
-- **Rust God's Skull**: A skull from deep in the zone, crusted with rust and salt. Its wearer dreams of tides running backwards.
-- **Rust God's Face**: Someone's face bone, stained red by rust. It remembers better than you where to look.
-- **Rust God's Scales**: Bone scales overlapping; no one knows whose they were. It remembers the zone's paths better than you.
-- **Rust God's Harness**: Bone plates strung into a rig, the pouches set like ribs. When you put it on, it seems to breathe as well.
-- **Rust God's Reliquary**: A huge bone-framed case, roomier inside than out. No one knows where its first bearer went.
+- **Rust God's Skull**: A huge skull from deep in the Forbidden Zone, crusted with rust and salt. Sleep in it and you'll dream of the tide going out. It's always the same sea.
+- **Rust God's Face**: The bones of a face, stained red with rust. Nobody knows whose. Your eyes will drift to one side. It's best not to follow them.
+- **Rust God's Scales**: Scale upon scale of bone. Nobody knows what creature it came from. You don't often get lost in it. It seems to know the way.
+- **Rust God's Harness**: A rig strung from bone, its pouches laid out like ribs. You may feel it breathing. It's usually you.
+- **Rust God's Reliquary**: A great case framed in bone. It's bigger inside than out. Now and then you'll put your hand on something you didn't pack.
 
 </details>
 
@@ -223,63 +223,63 @@ The two lines of story in each tooltip, by tier. Open one to read it.
 <details>
 <summary>Tier N, Scavenger</summary>
 
-- **Scavenger's Cloth Cap**: A cap patched and patched again, a scrap of tin sewn in. It stops little, but you hear the footsteps.
-- **Scavenger's Padded Coat**: A coat stuffed with rags, the cuffs tied with rope. Warm, light, good against scrapes.
-- **Scavenger's Hip Pouch**: A small cloth pouch hung at the small of the back. It holds a few things and never gets in the way.
+- **Scavenger's Cloth Cap**: A cloth cap, much mended, with a bit of tin sewn on top. Not much protection, but you'll hear every footstep.
+- **Scavenger's Padded Coat**: A coat stuffed with rags and tied at the cuffs. It's warm and it saves you a few scrapes. Scavengers live in them.
+- **Scavenger's Hip Pouch**: A little cloth pouch for the back of your belt. It doesn't bounce. It won't hold much, which makes packing easy.
 
 </details>
 
 <details>
 <summary>Tier I, Fisher</summary>
 
-- **Fisher's Oilskin Hat**: A waxed oilskin sou'wester, the brim long at the back. No sea wind gets in, nor fog.
-- **Fisher's Oilskin Coat**: A long waxed oilskin coat, fish hooks in the pockets. Wet, it still weighs nothing.
-- **Fisher's Sling Bag**: A slung oilskin bag with a cork float. A fisher's whole day is in it.
+- **Fisher's Oilskin Hat**: A fisherman's oilskin hat, long at the back. No rain goes down your neck. That alone is worth it.
+- **Fisher's Oilskin Coat**: A long waxed oilskin. It's no heavier when it's wet. Feel before you put your hand in the pocket. There are usually hooks.
+- **Fisher's Sling Bag**: A fisherman's oilskin bag with a cork float hung on it. Drop it in the sea and it floats. That was a fisherman's idea.
 
 </details>
 
 <details>
 <summary>Tier II, Tide Scout</summary>
 
-- **Tide Scout Light Helm**: A thin leather helm, close to the head, few rivets. Tide scouts outrun the tide.
-- **Tide Scout Leathers**: Close green leathers, riveted only where it matters. Tide scouts trust their feet, not their armour.
-- **Tide Scout Daypack**: A thin leather daypack, two small pockets on top. Reach in without stopping.
+- **Tide Scout Light Helm**: Thin leather, close to the head. It won't slip when you run. Tide Scouts have to outrun the tide. The slow ones swim.
+- **Tide Scout Leathers**: Close-fitting green leather, riveted only where it counts. Tide Scouts run first and ask later, so the lighter the better.
+- **Tide Scout Daypack**: A small pack of thin leather with two pockets on top, within easy reach. You can get your medicine out at a run. Tide Scouts practise it.
 
 </details>
 
 <details>
 <summary>Tier III, Anchor Scout</summary>
 
-- **Anchor Scout Helm**: The anchor scouts' open-faced helm, a small anchor on the brow. It sees far, and clearly.
-- **Anchor Scout Jack**: A quilted navy leather jack, a small anchor pinned at the chest. Half the weight of the issue armour.
-- **Anchor Assault Pack**: An Anchorguard's assault pack, a flat pocket in front. Only what one fight needs.
+- **Anchor Scout Helm**: An open-faced helm for scouts, with a small anchor on the brow. You can see all round. It suits whoever's finding the way.
+- **Anchor Scout Jack**: Quilted leather in navy blue, with a small anchor pinned on. Half the weight of the standard issue. Scouts queue up for it.
+- **Anchor Assault Pack**: The Anchorguard's assault pack, with a flat pocket on the front. Bring enough for one fight, then go home.
 
 </details>
 
 <details>
 <summary>Tier IV, Mistveil</summary>
 
-- **Mistveil Hood**: A quilted hood that swallows sound, a teal glass bead sewn on. In the fog not even your breath is heard.
-- **Mistveil Quilted Armour**: Layer on layer of quilting that swallows sound; no step is heard. The mist-hidden come from behind.
-- **Mistveil Light Pack**: A quilted pack, three little pouches on top. Walk with it and make no sound.
+- **Mistveil Hood**: A quilted hood that muffles sound, with one bead of teal glass. Nobody can even hear you breathe. Unbeatable at hide-and-seek.
+- **Mistveil Quilted Armour**: Layers of quilting that soak up sound. You hardly make a noise in it. If you're standing behind somebody, do say so.
+- **Mistveil Light Pack**: A quilted pack with three little pouches on top. Nothing rattles about inside, so it's very quiet.
 
 </details>
 
 <details>
 <summary>Tier V, Bell Herald</summary>
 
-- **Bell Herald Helm**: A herald's light helm, gold-edged, a small bell stuffed with cotton. The bell is silent so the word runs fast.
-- **Bell Herald Coat**: A gold-edged linen herald's coat, a bell embroidered on the back. Whoever wears it is sent farthest.
-- **Bell Herald's Satchel**: A gold-edged herald's satchel, a message tube at the side. The letter matters more than the life.
+- **Bell Herald Helm**: A herald's light helm. The little bell on it is stuffed with cotton. Pull the cotton out at the village gate, and people know there's news.
+- **Bell Herald Coat**: A herald's linen coat, edged in gold, with a bell on the back. Wear it and every village on the road will offer you a drink.
+- **Bell Herald's Satchel**: A herald's satchel, edged in gold, with a tube for letters. The tube is waterproof. Your lunch goes on the other side.
 
 </details>
 
 <details>
 <summary>Tier VI, Rustfeather</summary>
 
-- **Rustfeather Crown**: A crown of rust-red feathers held up by slivers of bone. Wear it and the fog makes way.
-- **Rustfeather Mantle**: A mantle of rust-red feathers, bone for shoulders. As light as a breath of rust.
-- **Rustfeather Pouch**: A feather pouch on a bone frame, the feathers standing up at the back. So light it is barely there.
+- **Rustfeather Crown**: A crown of rust-red feathers, held up with bone. Walk into the fog with it on, and the fog moves aside.
+- **Rustfeather Mantle**: A mantle of rust-red feathers with bone at the shoulders. It's so light, you may forget you're wearing it. Check a mirror.
+- **Rustfeather Pouch**: A pouch of feathers on a frame of bone. You'll hardly feel it. Hold on to the straps on windy days.
 
 </details>
 
@@ -288,69 +288,69 @@ The two lines of story in each tooltip, by tier. Open one to read it.
 <details>
 <summary>Tier N, Scrap</summary>
 
-- **Scrap Bucket Helm**: A dented iron bucket with two eye slits cut in. Loud, heavy, and it holds.
-- **Scrap Plate**: Scavenged iron plates riveted onto a leather vest. Three clanks to every step.
-- **Scrap Tool Harness**: A tool harness of scrap and rope. Many pockets, much clatter.
-- **Scrap Frame**: An iron frame lashed with everything picked up. Carry it all, slowly.
+- **Scrap Bucket Helm**: A bucket, beaten flat, with two slits to see through. It's heavy and it's noisy, but it really does work.
+- **Scrap Plate**: Scrap plates riveted to a leather vest, one by one. It clanks when you walk. Don't try to surprise anyone.
+- **Scrap Tool Harness**: A tool harness made of iron scraps and string. It has plenty of pockets, and rattles when you run.
+- **Scrap Frame**: An old iron frame. Whatever you find, you tie on. It holds a lot and goes slowly. Plan your route first.
 
 </details>
 
 <details>
 <summary>Tier I, Stevedore</summary>
 
-- **Stevedore's Iron Helm**: A stevedore's iron helm, its rim wrapped in thick hide. Crates have hit it, and fists.
-- **Stevedore's Heavy Leathers**: Two hides stitched together, iron hooks at the shoulders. It bears cargo, and blows.
-- **Stevedore's Tool Vest**: A thick leather tool vest, pockets across the chest. Hooks, rope, everything.
-- **Stevedore's Great Sack**: A stevedore's great sack, thick rope round its mouth. Like carrying half a ship.
+- **Stevedore's Iron Helm**: A stevedore's thick iron helm with a leather rim. Some of the dents are from crates. The rest are from last pay day.
+- **Stevedore's Heavy Leathers**: Two layers of cowhide, with iron hooks on the shoulders for cargo. It will carry crates all day, and take a few knocks as well.
+- **Stevedore's Tool Vest**: A vest of thick leather with pockets all across the front. Stevedores say that whatever you want is always in the last pocket.
+- **Stevedore's Great Sack**: A stevedore's great sack with thick rope round the mouth. Once it's full, try lifting it. If you can't, take something out.
 
 </details>
 
 <details>
 <summary>Tier II, Breakwater</summary>
 
-- **Breakwater Heavy Helm**: The breakwater guards' slate-grey heavy helm, grown with barnacles. Waves do not break it, nor blades.
-- **Breakwater Heavy Armour**: Slate-grey iron armour, weed growing in the seams. On the wall, not even the waves move you.
-- **Breakwater Ammo Vest**: A slate-grey canvas vest hung with ammo pouches. A night on the wall, all on the chest.
-- **Breakwater Supply Pack**: The breakwater's supply pack, a bedroll on top. One guard's whole night is in it.
+- **Breakwater Heavy Helm**: The breakwater guards' heavy grey helm. It has grown a few barnacles. Leave the barnacles on. Blades slide off them.
+- **Breakwater Heavy Armour**: Iron armour for the breakwater guards. Weed grows in the seams. Heavy enough to stand in the surf without being washed away.
+- **Breakwater Ammo Vest**: The breakwater guards' canvas vest, hung all over with ammunition pouches. Filled up, it'll see you through the night, if you can stand.
+- **Breakwater Supply Pack**: The breakwater guards' supply pack, with a bedroll on top. There's room for everything one person needs on a night's watch.
 
 </details>
 
 <details>
 <summary>Tier III, Anchor Breacher</summary>
 
-- **Anchor Breacher Helm**: The breachers' closed helm, covering the face. Worn by the first one through the door.
-- **Anchor Breacher Plate**: The breachers' thick steel plate, a brass anchor at the chest. So heavy it takes two to put on.
-- **Anchor Assault Vest**: The breachers' assault vest, four long pouches. Every pouch full before going in.
-- **Anchor Siege Pack**: An Anchorguard's siege pack, pouches hung at both sides. Carry it, and the breachers will have you.
+- **Anchor Breacher Helm**: The breachers' full steel helm. It covers the whole face. It goes to whoever is first through the door.
+- **Anchor Breacher Plate**: The breachers' thick steel, with a brass anchor on the chest. It takes two to get you into it, and three to get you out.
+- **Anchor Assault Vest**: The breachers' assault vest, with four long pouches. They're checked three times. Nobody goes in with an empty pouch.
+- **Anchor Siege Pack**: A big pack for sieges, with straps for more on each side. To join the breachers, first run three laps with it on.
 
 </details>
 
 <details>
 <summary>Tier IV, Mistwall</summary>
 
-- **Mistwall Full Helm**: A blackened purple full helm, its teal eye slits faintly lit. The mist wall never shows a face.
-- **Mistwall Plate**: Blackened purple plate, teal light in the seams. The mist wall stands before everyone.
-- **Mistwall Ammo Vest**: A heavy blackened purple vest, teal glass set in the flaps. More rounds than men.
-- **Mistwall Expedition Pack**: A blackened purple expedition pack, a teal lamp hung in front. The mist wall goes farthest, and slowest.
+- **Mistwall Full Helm**: A full helm of blackened purple. The eye slits glow teal. The Mistwall won't take theirs off to eat. They drink soup with a straw.
+- **Mistwall Plate**: Plate of blackened purple, with a faint teal glow at the seams. When the Mistwall forms a line, those behind can walk on in peace.
+- **Mistwall Ammo Vest**: A heavy vest of blackened purple with teal glass on the flaps. In fog, the glass glows just enough to show you the opening.
+- **Mistwall Expedition Pack**: An expedition pack of blackened purple with a teal lamp on the front. The Mistwall is the slowest company, but it seldom loses anyone.
 
 </details>
 
 <details>
 <summary>Tier V, Belltower</summary>
 
-- **Belltower Great Helm**: A bell-shaped bronze great helm, engraved in rings. Strike it and the wearer hears the whole tower.
-- **Belltower Heavy Mail**: Heavy bronze and gold mail, ringed with bell engravings. Every step rings like a bell.
-- **Belltower Heavy Vest**: A heavy vest with bronze clasps, a bell on every pouch. Full, the whole body rings.
-- **Belltower Carrying Frame**: A bronze carrying frame, a small bell slung beneath. What the bell tower moves house with.
+- **Belltower Great Helm**: A great helm cast in bronze, in the shape of a bell. First-rate protection. A blow to the head will ring in your ears all day.
+- **Belltower Heavy Mail**: Bronze and gold, engraved with ring upon ring like a bell. It rings as you walk, so the family knows you're nearly home.
+- **Belltower Heavy Vest**: A heavy vest with bronze buckles and a bell on every pocket. You can hear any of them being opened. No thief stands a chance.
+- **Belltower Carrying Frame**: A bronze carrying frame with a small bell hung underneath. It was made for moving a bell tower. The stairs proved harder.
 
 </details>
 
 <details>
 <summary>Tier VI, Rust Coffin</summary>
 
-- **Rust Coffin Skull**: A rust-black iron skull, nailed to the face with bone. It does not come off; no one tries.
-- **Rust Coffin Armour**: A breastplate of rusted iron like a coffin lid, nailed with bone. Whoever wears it no longer fears dying.
-- **Rust Coffin Harness**: A harness of rusted iron plates and bone. Like wearing the lid of a coffin.
-- **The Rust Coffin**: A coffin of rusted iron, carried on the back. What it holds weighs more than the coffin.
+- **Rust Coffin Skull**: A skull of blackened iron, pinned at the sides with bone. It fits surprisingly well, as if it had been made for you.
+- **Rust Coffin Armour**: Rusted iron, held with coffin nails and shaped rather like the lid. Very solid. People do tend to say goodbye when you put it on.
+- **Rust Coffin Harness**: Rusted iron and bone, woven together in the shape of a coffin lid. Nothing put in it has ever gone missing. Not once.
+- **The Rust Coffin**: A coffin of rusted iron. Somebody has added straps. Very roomy. Nobody has asked who had it before.
 
 </details>

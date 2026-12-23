@@ -94,7 +94,7 @@ What an old save keeps where it no longer fits moves to another free place as yo
 
 ## On death
 
-The pockets, chest rig, backpack and what is worn on the face go into the gravestone with everything else you carry; the safe box stays. How to take things back from the gravestone is under [Combat](Combat#residue-and-gravestones).
+The pockets, chest rig, backpack and what is worn on the face go into the gravestone with everything else you carry; the safe box stays. How to take things back from the gravestone is under [Combat](Combat#death-and-graves).
 
 ## Sounds
 

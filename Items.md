@@ -17,20 +17,20 @@ Where bleeding, broken bones and destroyed parts come from is under [Combat](Com
 | Item | What it does |
 | --- | --- |
 | Tourniquet | Takes 2 s to tie and stops bleeding on the part losing the most blood. The wound clots in 90 s; then crouch and right-click a block with both hands empty to let it off (a surgery kit takes it off at any time). After 3 minutes the part starts to die. |
-| Splint | Takes 3 s to bind and holds one broken limb for 4 minutes (legs first). The limb stops working again as soon as the splint loosens. Sleep a whole night with it on and the bone knits; a surgery kit sets it at once. |
-| Painkillers | 2 s to take; for 90 s nothing destroyed or broken is felt: no slowing, no weakness, no darkened view, no short breath, and you roll as if unhurt. While you carry such a wound, each roll, dive or slide costs 18 health shared over the whole body. 4 doses. |
-| Potent Injector | 3 s to inject; then 60 health over 4 s to living parts, most hurt first. |
+| Splint | Takes 3 seconds, and lets you use one broken limb for 4 minutes, legs first. Sleep a full night with it on and the bone will heal. If you're in a hurry, use a surgery kit. |
+| Painkillers | Takes 2 seconds to swallow. 4 doses. For 90 seconds you won't feel destroyed parts or broken bones, and can move as if unhurt. If you roll, dive or slide on such an injury, though, it costs you 18 health across the whole body each time. |
+| Potent Injector | Takes 3 seconds to inject, then restores 60 health over 4 seconds, starting with the worst wound. It does nothing for a part that's already destroyed. |
 | Surgery Kit | 8 s of surgery on the part that needs it most: a destroyed part comes back to 24 health first, then broken bones are set, tourniquets taken off and bleeding stitched (head, torso, legs, then arms). 3 uses. |
 
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/tourniquet.png" alt="A tourniquet" width="200" align="right">
 
 What the tooltips say:
 
-- **Tourniquet**: The last hand to pull it tight left its marks on the strap. The tighter it goes, the less that arm is yours.
-- **Splint**: Two boards, a stick and a turn of string. It will hold for the road, not for the way home.
-- **Painkillers**: A small white bottle of bitter, numbing tablets; brine has long since blurred the label. The pain is still there. It is only kept somewhere else for now.
-- **Potent Injector**: An autoinjector from the Rust Anchor infirmary; the dose is cold as the ebb tide. It saves what is still alive. It cannot bring back what is dead.
-- **Surgery Kit**: A cloth roll of blade, needle and thread; the old blood on it dried long ago. What is sewn back moves, but never quite does as it is told.
+- **Tourniquet**: Tie it above the wound and pull it tight. Take it off once the bleeding stops. Angelica says so every time.
+- **Splint**: Two boards, a stick and a coil of string. Strap it on, get some sleep, and the bone will knit.
+- **Painkillers**: A little bottle of white tablets. They're very bitter, so have water ready. The pain goes away for a while. The injury doesn't.
+- **Potent Injector**: Mixed by Angelica in person. It feels a little cold going in. It works best before a wound goes bad, so don't be stingy with it.
+- **Surgery Kit**: Knives, needles and thread. Angelica has sterilised the lot. It can save a ruined limb. Find somewhere to sit first.
 
 <br clear="right">
 
@@ -45,10 +45,10 @@ Each mends the worn body armour or helmet, so every kind comes as an armour kit 
 | Bellsmith's (V) | Tier V or lower: 50% of its current maximum in 5 s | Only 25%, takes 10% of its original maximum for good, 7 s |
 | Rust God's | Fully, at any tier, in 5 s; each repair takes 5% of its original maximum for good | — |
 
-- **Anchorguard's**: The canvas tool roll an Anchorguard carries: rivets, straps and a little tin of salt oil. It mends gear of its own grade; anything finer it can only patch.
-- **Mistwalker's**: A Mistwalker's tool roll, mist-crystal dust sewn into its lining. On finer gear the hands slow down, and the gear loses something.
-- **Bellsmith's**: Tools left by the smiths who copied the golden bells; they ring faintly when struck. It mends almost anything; only the Rust God's work strains it.
-- **Rust God's**: A tool roll brought back from deep in the zone, its straps crusted with salt, its rivets red. It makes anything whole again, but every repair takes a little from the gear for good.
+- **Anchorguard's**: The station guards' tool roll, with rivets, straps and salt oil. Good enough for ordinary helmets. On anything finer it will only patch the holes.
+- **Mistwalker's**: A Mistwalker's tool roll, with a packet of mist-crystal powder in the lining. It will mend most helmets in the field. The finest takes longer.
+- **Bellsmith's**: A bellfounder's tools. They chime faintly as you work. It will mend nearly anything, short of a rust god's own helmet.
+- **Rust God's**: Tools brought back from deep in the Forbidden Zone. All the rivets are red. It makes anything as good as new, though a little thinner each time.
 
 Salt also repairs gear at an anvil.
 
@@ -81,11 +81,11 @@ Let go before the pin is out and it goes back in, nothing spent. While one is he
 
 What the tooltips say:
 
-- **Salt Bomb**: A clay pot packed with coarse salt and black powder. Salt kills nothing in the fog, but it makes it step back.
-- **Flare**: A brass-capped paper tube; strike it and it burns. However thick the fog, what it lights cannot hide.
-- **Bell Lure**: A small brass bell on a lead sinker, wound up. The bell keepers say what walks the fog follows a bell.
-- **Ring Smoke**: A tin with a ring of vents round its waist, packed with damp sawdust and saltpetre. In the fog, a wall you can make is worth more than one you find.
-- **Flashbang**: A rolled card canister of ground glowstone and powder. In the mist, a moment of white is worse than the dark.
+- **Salt Bomb**: A clay pot full of coarse salt and powder. Pull the pin first. If you're surrounded, drop it at your feet for a few seconds' peace.
+- **Flare**: A paper tube with a copper cap. Strike it and it lights. Throw it where you can't see, and find out what's there.
+- **Bell Lure**: A small clockwork bell. Throw it and it rings by itself. Things in the fog hunt by ear, so let them hunt this.
+- **Ring Smoke**: An iron can with vents all round. The smoke comes out in a ring. If you need to patch yourself up and there's nowhere to hide, hide in this.
+- **Flashbang**: A cardboard can of powdered glowstone and black powder. Look away once you've thrown it. Somebody forgets every year.
 
 <br clear="right">
 
@@ -126,14 +126,14 @@ Held up for 3 seconds, it tears a sky rift open somewhere off by the same rules 
 
 Overworld only; it does not answer while another rift hangs open, on Peaceful or in a training world, and is not spent when there is nowhere to tear.
 
-Its tooltip reads: Five rift shards bound round a crystal core. The sky hears it.
+Its tooltip reads: Five rift crystals bound round a core. Hold it up and it glows. It calls a rift. Be ready for three waves.
 
 ## The tillers' tools
 
 The tillers' trading elder sells two tools besides; see [Tillers and homesteads](Tillers-and-homesteads).
 
-- **Crystal whetstone** (2 for 4 crystal grit): used for 1.6 seconds, it leaves an edge of grit on your blade, and for 3 minutes your melee blows on crystal drakes, lizards and the crown elder are not turned by their facets (spears and fists no longer ×0.7) and deal ×1.15 on top (greatswords' and hammers' ×1.3 included); shots and arrows are not helped. A tiller's honing bar, set thick with crystal grit.
-- **Resonance fork** (1 crystal core, 64 uses): struck, it makes every crystal drake and lizard within 40 blocks glow for 10 seconds, even lizards lying still on the stone; each strike wears 1, and it rests 10 seconds between. The lattice hears this note.
+- **Crystal whetstone** (2 for 4 crystal grit): used for 1.6 seconds, it leaves an edge of grit on your blade, and for 3 minutes your melee blows on crystal drakes, lizards and the Crown Elder are not turned by their facets (spears and fists no longer ×0.7) and deal ×1.15 on top (greatswords' and hammers' ×1.3 included); shots and arrows are not helped. The tillers' sharpening stone. A blade dressed with grit won't slip on a crystal drake.
+- **Resonance fork** (1 crystal core, 64 uses): struck, it makes every crystal drake and lizard within 40 blocks glow for 10 seconds, even lizards lying still on the stone; each strike wears 1, and it rests 10 seconds between. Strike it, and any crystal lizards pretending to be rocks will light up.
 
 ## Other things
 
@@ -143,9 +143,9 @@ The tillers' trading elder sells two tools besides; see [Tillers and homesteads]
 | Salt of the Rust God | Dropped by a fallen keeper. Major skills are learned with it, and tier VI gear is made from it; in the story it is handed in at a drop station's radio. |
 | Lamp Oil | Lamp thralls often carry a small flask. Halfway up the lighthouse a golden bell has gone dark, and it takes no one until oil lights it; whoever lights it rests there. |
 | Homeward Chip | Spent to go home to a homestead from the wild, by the map. Now and then one falls on open ground in a crystal squall, and the crystal vein ruins hold some. |
-| Paper Cartridge | Powder and a ball rolled in paper: one shot from a flintlock. Paper, gunpowder and an iron nugget make three. |
-| Gilt Dust | Scatter it: for fifteen seconds the fog's creatures within 10 blocks shine through the mist. Scales off a gilt moth's wings, kept in a stoppered phial; a supply drop now and then holds one too. |
-| Rime Bell Shard | Strike it: the fog's creatures within 5 blocks are badly slowed for five seconds and start to freeze. Lost in the long river of history: no longer to be found, but one you have still works. |
+| Paper Cartridge | Powder and shot wrapped in paper. A flintlock takes one at a time. Keep them dry. Paper, gunpowder and an iron nugget make three. |
+| Gilt Dust | Scatter it: for fifteen seconds the fog's creatures within 10 blocks shine through the mist. Dust from a Gilt Moth's wings in a small bottle; a supply drop now and then holds one too. |
+| Rime Bell Shard | Strike it: the fog's creatures within 5 blocks are badly slowed for five seconds and start to freeze. It can no longer be found, but any you still have will work. |
 | The Hunter's Guide | Placed in your hotbar the first time you join; see [Getting started](Getting-started#when-you-wake). |
 | Old Hunter's Tag | An earlier hunter's tag, one under each of the three salt cairns on the salt road, with the last words they left; see [Story and modes](Story-and-modes#the-salt-road-and-the-answer). |
 | Unsent Letter | Twelve letters hidden in An Epic Written; see [Story and modes](Story-and-modes#an-epic-written). |
@@ -155,15 +155,15 @@ The tillers' trading elder sells two tools besides; see [Tillers and homesteads]
 
 | Food | How it is made |
 | --- | --- |
-| Hardtack | Four wheat pressed into two. Hard enough to drive nails. |
-| Kelp Cake | Three kelp and a wheat, pressed into two. |
-| Drippings Porridge | A bowl, wheat and pork cracklings. |
-| Bone Broth | A bowl, two bones and a piece of fat. |
-| Offal Soup | A bowl, fish offal and kelp. The station has it every day. |
-| Mushroom Mash | A bowl, a brown and a red mushroom, and mutton fat. |
-| Ration Biscuit | Rust Anchor's ration, the paper stamped in rust red. |
-| Rusted Can | The seam has rusted. Best not to think about it. |
-| Damp Food | Eat it and your stomach never stretches as far again. Food from outside: the moment it's in your hands, you feel it has spoiled. |
+| Hardtack | Four wheat makes two. You could knock a nail in with one. |
+| Kelp Cake | Three kelp and one wheat makes two. |
+| Drippings Porridge | You need a bowl, wheat and pork cracklings. |
+| Bone Broth | You need a bowl, two bones and a piece of fat. |
+| Offal Soup | You need a bowl, fish offal and kelp. The station serves it every day, whether you're tired of it or not. |
+| Mushroom Mash | You need a bowl, a brown mushroom, a red one, and mutton fat. |
+| Ration Biscuit | Station rations. They go down much better dunked in soup. |
+| Rusted Can | The seams have rusted. Open it, have a sniff, then decide. |
+| Damp Food | Eat it and your stomach never stretches as far again. The fog has got into it, and it's gone soft. Only if there's nothing else. |
 
 ## Crafting
 

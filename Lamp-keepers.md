@@ -1,35 +1,35 @@
 <sub>[中文](燈守) · English</sub>
 
-The keepers of the fog shore: the Snuffer in the lighthouse, the Sunken Bell in the fog-bell station, the Rust Wheel in the salt works. All three fight with the same brain, one that looks ahead and learns you, and every move has its tell; each drops **the Rust God's salt block**.
+The keepers of the Mist Shore: the Gloamkeeper in the lighthouse, the Drowned Toller in the fog-bell station, the Wheelbound in the salt works. All three fight with the same brain, one that looks ahead and learns you, and every move has its tell; each drops **the Rust God's salt block**.
 
 | Keeper | Where | Health | Armour | Drops |
 | --- | --- | --- | --- | --- |
-| The Snuffer | The lamp room atop a fog-shore lighthouse | 300 | 8 | The Rust God's salt block, the Snuffer's Hook, 3000 salt, 30% one piece of tier III–IV gear |
-| The Sunken Bell | The belfry atop a fog-bell station | 360 | 10 | The Rust God's salt block, the Bell Clapper, 3500 salt, 30% one piece of tier III–IV gear |
-| The Rust Wheel | The yard in the middle of the salt works | 420 | 12 | The Rust God's salt block, the Rust Rim, 4000 salt, 30% one piece of tier IV–V gear |
+| The Gloamkeeper | The lamp room atop a Mist Shore lighthouse | 300 | 8 | The Rust God's salt block, the Gloamkeeper's Hook, 3000 salt, 30% one piece of tier III–IV gear |
+| The Drowned Toller | The belfry atop a fog-bell station | 360 | 10 | The Rust God's salt block, the Bell Clapper, 3500 salt, 30% one piece of tier III–IV gear |
+| The Wheelbound | The yard in the middle of the salt works | 420 | 12 | The Rust God's salt block, the Rust Rim, 4000 salt, 30% one piece of tier IV–V gear |
 
-The Snuffer's Hook, the Bell Clapper and the Rust Rim are special weapons that answer only a hunter who meets their requirements; see [Weapons](Weapons#special-weapons).
+The Gloamkeeper's Hook, the Bell Clapper and the Rust Rim are special weapons that answer only a hunter who meets their requirements; see [Weapons](Weapons#special-weapons).
 
-## The fog-shore lighthouse and the Snuffer
+## The Mist Shore lighthouse and the Gloamkeeper
 
-<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/lighthouse.png" alt="The fog-shore lighthouse" width="400">
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/lighthouse.png" alt="The Mist Shore lighthouse" width="400">
 
-Rust Anchor says the coasts at the world's edge are lined with dead lighthouses, each held by a keeper. Now and then a beach has a **fog-shore lighthouse**. A golden bell waits in a stone shrine by the door. The spiral stair climbs past the supplies to the lamp room, where the first keeper, **the Snuffer**, waits.
+Rust Anchor says the coasts at the world's edge are lined with dead lighthouses, each held by a keeper. Now and then a beach has a **Mist Shore lighthouse**. A golden bell waits in a stone shrine by the door. The spiral stair climbs past the supplies to the lamp room, where the first keeper, **the Gloamkeeper**, waits.
 
-<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/snuffer.png" alt="The Snuffer" width="200" align="right">
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/snuffer.png" alt="The Gloamkeeper" width="200" align="right">
 
-The Snuffer stands taller than a man and stoops, its lantern head hanging forward on a bent neck, split on the right and at the front, with one burning eye inside; its arms are long and thin and end in three hooked claws, and a chain hangs from its shoulder across to its waist.
+The Gloamkeeper stands taller than a man and stoops, its lantern head hanging forward on a bent neck, split on the right and at the front, with one burning eye inside; its arms are long and thin and end in three hooked claws, and a chain hangs from its shoulder across to its waist.
 
 - 300 health, 8 armour, and a boss health bar.
 - It has 37 moves, looks six steps ahead while it watches you, learns your habits and feints to bait your roll.
 - Every move has a tell you can hear and see, and four honest signals say which kind of move comes next.
-- It drops the **Rust God's salt block**, the special weapon **Snuffer's Hook**, 3000 salt, and a 30% chance of a piece of tier III–IV gear.
+- It drops the **Rust God's salt block**, the special weapon **Gloamkeeper's Hook**, 3000 salt, and a 30% chance of a piece of tier III–IV gear.
 
 <br clear="right">
 
 ### It thinks
 
-The Snuffer keeps no fixed order. It watches you all the time: how far off you stand, which way you run, what you are doing (swinging, rolling, healing, sprinting), how much stamina you have left, whether your legs still work. What it sees is always 0.2 seconds late, so it needs time to react, as a person does.
+The Gloamkeeper keeps no fixed order. It watches you all the time: how far off you stand, which way you run, what you are doing (swinging, rolling, healing, sprinting), how much stamina you have left, whether your legs still work. What it sees is always 0.2 seconds late, so it needs time to react, as a person does.
 
 - **Six steps ahead**: whenever it can act, it plays out up to six moves ahead, weighing how you might answer (roll left, roll right, roll back, back off, strike back, take it), picks the best road, takes only its first step, and thinks again a moment later.
 - **It learns you**: within one fight it remembers what you did after each tell, when you rolled, how far off you like to stand and how soon you strike back after a move. Roll early every time and you will see it feint, or hang in the air until your roll is spent; roll the same way every time and you will meet a move that covers that side. Thirty seconds without a living hunter in the lamp room and it forgets.
@@ -71,11 +71,11 @@ When it is not attacking it does not stand still: it tilts its head, shifts its 
 
 In the lamp room, or within 32 blocks once it is wounded, the keeper's fight music plays. Below half health, a low bell marks the blackout and leads into the more frantic dark track. The music stops when the fight is over.
 
-## The fog-bell station and the Sunken Bell
+## The fog-bell station and the Drowned Toller
 
-Now and then, in the shallows off the misty shore, a **fog-bell station** stands on a reef (about as rare as the lighthouses): in the old days a bell was rung here in the mist to guide the boats in. A golden bell waits in a stone shrine where the boats tied up. The square tower has three floors, the lowest half under water, a stair climbing its walls and stores that get better the higher they are; on top, in an open belfry, a great bell hangs, and the second keeper, **the Sunken Bell**, waits beneath it.
+Now and then, in the shallows off the Mist Shore, a **fog-bell station** stands on a reef (about as rare as the lighthouses): in the old days a bell was rung here in the mist to guide the boats in. A golden bell waits in a stone shrine where the boats tied up. The square tower has three floors, the lowest half under water, a stair climbing its walls and stores that get better the higher they are; on top, in an open belfry, a great bell hangs, and the second keeper, **the Drowned Toller**, waits beneath it.
 
-The Sunken Bell is a drowned bell-ringer, his head and shoulders sealed in a cracked bronze bell grown over with verdigris and barnacles, the bell's chained tongue in his fists. He is shorter than the Snuffer but far broader, and thinks with the same brain that looks ahead and learns you.
+The Drowned Toller is a drowned bell-ringer, his head and shoulders sealed in a cracked bronze bell grown over with verdigris and barnacles, the bell's chained tongue in his fists. He is shorter than the Gloamkeeper but far broader, and thinks with the same brain that looks ahead and learns you.
 
 - 360 health and 10 armour; he cannot be pushed, and has a boss bar.
 - **Toll**: he strikes his own bell with the clapper and a ring rolls out along the floor. Standing on the floor where it passes takes a blow to the head; jump it or roll through it. The bell hums before a toll.
@@ -86,13 +86,13 @@ The Sunken Bell is a drowned bell-ringer, his head and shoulders sealed in a cra
 - Left alone at night, he now and then tolls his bell by himself: it carries a long way, but no ring rolls out and no mist comes of it. Lost in the mist, you can follow the sound.
 - He drops the **Rust God's salt block**, the special weapon **Bell Clapper**, 3500 salt, and a 30% chance of a piece of tier III–IV gear.
 
-## The salt works and the Rust Wheel
+## The salt works and the Wheelbound
 
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/salt_works.png" alt="The salt works" width="400">
 
-Inland on level ground, rarer than the lighthouses, stand dead **salt works**: a round yard walled in stone, four stone pillars in it and a dry channel round its edge; outside the gate a golden bell, the boiling house with what stores are left, and the salt pans gone to crust. In the middle of the yard waits the third keeper, **the Rust Wheel**.
+Inland on level ground, rarer than the lighthouses, stand dead **salt works**: a round yard walled in stone, four stone pillars in it and a dry channel round its edge; outside the gate a golden bell, the boiling house with what stores are left, and the salt pans gone to crust. In the middle of the yard waits the third keeper, **the Wheelbound**.
 
-The Rust Wheel is the great brine wheel itself, still turning: an iron-shod rim with rivets and plates, rotten buckets between the spokes, and a yoke back from the axle with a man chained across it, bent over, his feet dragging. It fights with the same brain as the other keepers, one that plans ahead and learns your habits.
+The Wheelbound is the great brine wheel itself, still turning: an iron-shod rim with rivets and plates, rotten buckets between the spokes, and a yoke back from the axle with a man chained across it, bent over, his feet dragging. It fights with the same brain as the other keepers, one that plans ahead and learns your habits.
 
 - 420 health, 12 armour, unshakeable, with a boss bar.
 - **Front and back**: a blow on its front lands on the iron rim for only 35% of its weight and throws sparks; a blow on its back lands on the axle and the man for half again, and a full heavy blow there counts twice toward its balance. It turns slowly; getting round to its back is the opening.
@@ -107,7 +107,7 @@ The Rust Wheel is the great brine wheel itself, still turning: an iron-shod rim 
 
 An optional choice for a new singleplayer world, made for practice and nothing else. You come to **Godfire Village** in the hills, free to walk about and talk.
 
-- **Who to ask**: Qing, by the hunt board in the square, has eleven **veteran** beasts to send you after; Ting, in the hall, keeps the story's own opponents.
+- **Who to ask**: Clare, by the hunt board in the square, has eleven **veteran** beasts to send you after; Maren, in the hall, keeps the story's own opponents.
 - **How hard**: Trial, Spar, Nightmare or Veteran. 3412 gives no trials, and meets you as a Veteran only after five fights.
 - **The kit**: choose the four weapons, the four pouches and the gear you carry; whatever you leave is laid out by the village. Tourniquets, splints, the surgery kit and the armour repair kit are packed in the rig, a hold of `R` away; the skytow case is on your belt, both bugs home.
 - **The fight**: six strokes of the drum see you out, and after the opening (Esc skips it) the fight is on. Each opponent remembers every fight it has had with you.
@@ -116,7 +116,7 @@ An optional choice for a new singleplayer world, made for practice and nothing e
 
 The story's opponents, each with a score of its own:
 
-- **The Snuffer**: lamp oil carried to the lamp room at sea, and the lamp dies as it is being filled.
-- **The Sunken Bell**: a new bell rope carried up the fog-bell station, and the bell tolls before the rope is tied.
-- **The Rust Wheel**: a sack of salt carried into the dead salt works, the grate comes down behind, and the wheel turns round by itself.
+- **The Gloamkeeper**: lamp oil carried to the lamp room at sea, and the lamp dies as it is being filled.
+- **The Drowned Toller**: a new bell rope carried up the fog-bell station, and the bell tolls before the rope is tied.
+- **The Wheelbound**: a sack of salt carried into the dead salt works, the grate comes down behind, and the wheel turns round by itself.
 - **3412**: a nap beside the golden bell, and behind closed eyes someone is waiting who draws when you do.

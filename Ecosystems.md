@@ -70,7 +70,7 @@ Twenty new blocks:
   - With no flesh they shrug off poison and falls; shots, arrows and spears do 0.7 times their damage, greatswords and hammers 1.3 times.
   - Left alone they come down to rest, and rise when someone comes.
   - Shattered they leave crystal grit, and a hunter's kill a crystal core one time in four.
-- **The crown elder** lives in each Terra's crown, and takes the air when a hunter comes within 96 blocks of the heart.
+- **The Crown Elder** lives in each Terra's crown, and takes the air when a hunter comes within 96 blocks of the heart.
   - 2.2 times a drake's size, 320 health, a boss bar.
   - It rings the ground round its quarry with five circles of light before the lattice erupts there.
   - Half spent, it calls two drakes, then fights in its nest and in the air by turns (20 seconds down, 15 up): on the ground it coils and sweeps its tail through 6.5 blocks round it, or lowers its head, paws the ground and charges in a straight line.
@@ -93,7 +93,7 @@ These animals come to old worlds too: once a highland's chunk has its ground tur
 
 - At night slow curtains of the lattice's light hang over the highlands, jade at their foot fading to a pale violet, gone with the dawn.
 - The highlands have their own music (strings and crystal chimes) and air (highland wind, a crystal hum, now and then crystal touching crystal), which take over from the usual music as you walk in.
-- Fighting a crown elder (within 40 blocks of it, or 72 once it is wounded) brings in its own fight music: driving cellos, brass and crystal chimes.
+- Fighting a Crown Elder (within 40 blocks of it, or 72 once it is wounded) brings in its own fight music: driving cellos, brass and crystal chimes.
 
 The tillers' settlements and homesteads are under [Tillers and homesteads](Tillers-and-homesteads).
 
@@ -208,7 +208,7 @@ For any player, overworld only:
 
 | Command | What it tells you |
 | --- | --- |
-| `/terra` | Which way and how far the nearest Terra highland lies and where its heart is; whether its crown elder is in its nest (or how long until another grows); whether its homestead is woken, its step and where its hub is |
+| `/terra` | Which way and how far the nearest Terra highland lies and where its heart is; whether its Crown Elder is in its nest (or how long until another grows); whether its homestead is woken, its step and where its hub is |
 | `/terra list` | Every highland, by distance |
 | `/rift` | The nearest sky rift hanging open, and the nearest rift scar (a sealed one) |
 | `/eco` | All of them at once, with the nearest lantern fen and ochre spires |

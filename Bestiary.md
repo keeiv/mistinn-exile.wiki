@@ -6,22 +6,22 @@ T​‌​‌​‌​​​‌‌​‌​​​​‌‌​​‌​‌​​�
 
 - The guide's Bestiary bookmark groups them by the same places: the shore's, the three keepers, the pirates and bandits, the rift's, Terra's, the lantern fen's and the ochre spires', the deep places', the great beasts of the wilds, and the zombies, skeletons, spiders, creepers and others found everywhere.
 - Each page keeps the name, a picture that turns after the pointer, and what it is.
-- A boss such as a keeper, the crown elder or the rift herald tells everything once brought down.
+- A boss such as a keeper, the Crown Elder or the rift herald tells everything once brought down.
 - Hunters within 24 blocks share the count.
 - Old worlds fill in the bosses already brought down from the achievements earned.
 
 How the creatures hear you, gang up on you and execute you, and the elites, come at the end, under [Vanilla monsters and executions](Bestiary#vanilla-monsters-and-executions) and [Elites](Bestiary#elites).
 
-## The fog shore
+## The Mist Shore
 
 ### Salt Corpse
 
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/salt_corpse.png" alt="Salt Corpse" width="160" align="right">
 
 - **Kind**: Common
-- **What it is**: A hunter dried in brine: slow and hard.
-- **Weakness**: Fallen, it may get up. Strike it again.
-- **Tell**: Bodies by a lighthouse may not be bodies.
+- **What it is**: A hunter pickled in brine and left to dry. It is slow, but hard as stone.
+- **Weakness**: Down doesn't always mean dead. Strike once more while it lies there.
+- **Tell**: Before you go near a body by the lighthouse, look to see if it is moving.
 
 <br clear="right">
 
@@ -30,9 +30,9 @@ How the creatures hear you, gang up on you and execute you, and the elites, come
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/lamp_thrall.png" alt="Lamp Thrall" width="160" align="right">
 
 - **Kind**: Common
-- **What it is**: A shade with a little blue lamp.
-- **Weakness**: A full heavy blow breaks it as it stops.
-- **Tell**: Its lamp turns orange: it lunges. Roll.
+- **What it is**: A shadow with a little blue lamp that runs errands about the lighthouse. It often carries lamp oil.
+- **Weakness**: It pauses after a lunge. A full heavy blow will break it off then.
+- **Tell**: When the blue flame turns orange, it is about to lunge. Roll.
 
 <br clear="right">
 
@@ -41,9 +41,9 @@ How the creatures hear you, gang up on you and execute you, and the elites, come
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/mist_shade.png" alt="Mist Shade" width="160" align="right">
 
 - **Kind**: Common
-- **What it is**: A figure of the mist. One blow scatters it.
-- **Weakness**: Out of the mist, it comes apart.
-- **Tell**: Its touch blinds. It comes when a keeper's lamps die.
+- **What it is**: A human shape that only appears in fog. One blow scatters it.
+- **Weakness**: If you'd rather not fight, walk out of the fog. It can't follow.
+- **Tell**: Its touch blinds you for a moment, though never twice running. They also come when a keeper puts the lamps out.
 
 <br clear="right">
 
@@ -52,9 +52,9 @@ How the creatures hear you, gang up on you and execute you, and the elites, come
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/gilt_moth.png" alt="Gilt Moth" width="160" align="right">
 
 - **Kind**: Common
-- **What it is**: A great dusk moth, drawn to carried light. Harmless itself.
-- **Weakness**: One blow fells it. Hide your light and it loses you.
-- **Tell**: Its touch dusts you gold: you shine in the fog.
+- **What it is**: A big moth fond of lamplight. It follows anyone carrying a lantern, and does no harm itself.
+- **Weakness**: One blow brings it down. Or just put your lantern away.
+- **Tell**: Its gold dust makes you shine in the fog, for every monster near to see.
 
 <br clear="right">
 
@@ -63,10 +63,10 @@ How the creatures hear you, gang up on you and execute you, and the elites, come
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/rime_hermit.png" alt="Rime Hermit" width="160" align="right">
 
 - **Kind**: Common
-- **What it is**: A shore crab dug in under a cracked old bell.
-- **Weakness**: Its bell turns blows from the front, and rings out; behind, it is soft.
-- **Tell**: It comes up when you get close. Its grip slows and chills.
-- **Now**: lost in the long river of history; it no longer appears from 1.2.10 on
+- **What it is**: A hermit crab that wears a cracked old bell for a shell, and sleeps buried on the shore.
+- **Weakness**: From in front you only hit the bell, and loudly too. Go round behind, where it is soft.
+- **Tell**: Come too close and it wakes. Its pinch slows you, and then you start to freeze.
+- **Now**: it no longer appears from 1.2.10 on
 
 <br clear="right">
 
@@ -75,9 +75,9 @@ How the creatures hear you, gang up on you and execute you, and the elites, come
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/mist_heron.png" alt="Mist Heron" width="160" align="right">
 
 - **Kind**: Common
-- **What it is**: A grey heron of the shallows, wary and alive.
-- **Weakness**: Crouch to creep close; one blow fells it unheard.
-- **Tell**: Its cry calls the fog. One rising alone: something comes.
+- **What it is**: A grey heron that fishes the shallows, and is very shy of people.
+- **Weakness**: Creep up low and bring it down in one before it can cry out, and nothing else will come.
+- **Tell**: If it sees you it flies off crying and brings monsters. If it takes off for no reason, something else is near.
 
 Up to two, on the shallows in the fog round the lighthouse, by the water where they can.
 
@@ -90,38 +90,38 @@ Up to two, on the shallows in the fog round the lighthouse, by the water where t
 
 ## The lamp keepers
 
-### The Snuffer
+### The Gloamkeeper
 
-<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/snuffer.png" alt="The Snuffer" width="160" align="right">
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/snuffer.png" alt="The Gloamkeeper" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: The first keeper. It learns your habits.
-- **Weakness**: In the dark, light all four lamp stands.
-- **Tell**: Chain taut: the hook. Crouched low: a lunge.
-- **Materials**: Snuffer's Hook, Salt of the Rust God
+- **What it is**: The keeper at the top of the lighthouse. It learns your habits, and soon sees through a move used too often.
+- **Weakness**: When the lamps go out, light all four stands. It will stagger and take more damage.
+- **Tell**: If you hear the chain pull taut, the hook is coming. If it sinks low, it is about to pounce.
+- **Materials**: Gloamkeeper's Hook, Salt of the Rust God
 
 <br clear="right">
 
-### The Sunken Bell
+### The Drowned Toller
 
-<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/sunken_bell.png" alt="The Sunken Bell" width="160" align="right">
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/sunken_bell.png" alt="The Drowned Toller" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: The bell tower's keeper; each toll thickens the mist.
-- **Weakness**: Full heavy blows ring its own bell; three, and it staggers.
-- **Tell**: It hums before it tolls. Jump or roll the wave.
+- **What it is**: The keeper of the fog-bell station. Every toll makes the fog thicker.
+- **Weakness**: Ring its own bell with a full heavy blow and a layer of fog clears. Three in a row will stagger it.
+- **Tell**: You will hear a hum before it tolls. Jump the wave when it comes, or roll through.
 - **Materials**: Bell Clapper, Salt of the Rust God
 
 <br clear="right">
 
-### Rust Wheel
+### The Wheelbound
 
-<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/rust_wheel.png" alt="Rust Wheel" width="160" align="right">
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/rust_wheel.png" alt="The Wheelbound" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: The salt works' keeper, iron in front.
-- **Weakness**: Soft behind. Stuck on a pillar, a full heavy blow unbalances it.
-- **Tell**: It spins, then rolls straight at you.
+- **What it is**: The keeper of the salt works. Its front is one great iron wheel that few blades can hurt.
+- **Weakness**: Its back is the weak spot. Lure it into a pillar, and land a full heavy blow while the wheel is stuck.
+- **Tell**: If the wheel spins on the spot, it is about to roll straight at you. Linger behind and the chain will catch you.
 - **Materials**: Rust Rim, Salt of the Rust God
 
 <br clear="right">
@@ -133,9 +133,9 @@ Up to two, on the shallows in the fog round the lighthouse, by the water where t
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/pirate.png" alt="Pirate" width="160" align="right">
 
 - **Kind**: Common
-- **What it is**: Crews of the black-sailed ships.
-- **Weakness**: Bring down the captain: the ship is yours.
-- **Tell**: A musket clicks before the shot. Move.
+- **What it is**: They sail under black canvas in the fogs of the open sea, and rob whoever they meet.
+- **Weakness**: Bring down the captain and the whole ship is yours.
+- **Tell**: You will hear a click before they fire. Move when you do.
 - **Materials**: Flintlock Pistol, Flintlock
 
 <br clear="right">
@@ -145,9 +145,9 @@ Up to two, on the shallows in the fog round the lighthouse, by the water where t
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/bandit.png" alt="Bandit" width="160" align="right">
 
 - **Kind**: Common
-- **What it is**: They rob anyone, each other included.
+- **What it is**: They will rob anybody, and when there is nobody about they rob each other.
 - **Weakness**: Lead them onto [someone else's ground](Places#whose-ground-it-is) and let them fight it out.
-- **Tell**: The archer stands still to aim. Move.
+- **Tell**: Their archers stand still to aim. When you see it, move.
 
 <br clear="right">
 
@@ -158,9 +158,9 @@ Up to two, on the shallows in the fog round the lighthouse, by the water where t
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/rift_hound.png" alt="Rift Hound" width="160" align="right">
 
 - **Kind**: Common
-- **What it is**: Red hounds that circle as a pack.
-- **Weakness**: Bring down the leader and they run.
-- **Tell**: Only one at your side or back lunges. Face them.
+- **What it is**: Red hounds from the rifts. They circle their prey as a pack.
+- **Weakness**: Bring down the leader first, and the rest will run off for a while.
+- **Tell**: They only spring from the side or behind, so keep turning to face them.
 - **Materials**: Rift Shard
 
 <br clear="right">
@@ -170,9 +170,9 @@ Up to two, on the shallows in the fog round the lighthouse, by the water where t
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/rift_walker.png" alt="Rift Walker" width="160" align="right">
 
 - **Kind**: Common
-- **What it is**: A too-tall husk leaking rift light.
-- **Weakness**: None away from the rift's red ground.
-- **Tell**: Fast; it leaps the last stretch.
+- **What it is**: A husk grown far too tall, with red light showing through its cracks. It keeps to ground a rift has burned.
+- **Weakness**: If it is too much for you, get off the red soil. It won't come after you.
+- **Tell**: It walks quickly, and leaps the last few paces.
 
 <br clear="right">
 
@@ -181,9 +181,9 @@ Up to two, on the shallows in the fog round the lighthouse, by the water where t
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/rift_herald.png" alt="Rift Herald" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: It falls with the rift's last wave.
-- **Weakness**: Bring it down and the rift is sewn shut.
-- **Tell**: At half health: lightning in a line, then it steps out behind you.
+- **What it is**: The leader that comes with a rift's final wave.
+- **Weakness**: Bring it down and the rift will close.
+- **Tell**: At half health it roars. Lightning then falls in a line, and it will come at you from behind.
 
 <br clear="right">
 
@@ -192,9 +192,9 @@ Up to two, on the shallows in the fog round the lighthouse, by the water where t
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/rift_child.png" alt="Child of the Rift" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: Hung from the tear over the observatory by a crystal tether.
-- **Weakness**: After its pull its core opens: strike close. Else half gets in.
-- **Tell**: Red ring: step out. Arms spread: crouch.
+- **What it is**: It hangs from the tear above Stade's observatory, on a single tether of crystal.
+- **Weakness**: It normally takes half damage. After it pulls, its core is bared, and blows up close count double.
+- **Tell**: Step out of any red ring. When it opens its arms, crouch so you aren't dragged in.
 - **Materials**: Crystal Core
 
 <br clear="right">
@@ -206,9 +206,9 @@ Up to two, on the shallows in the fog round the lighthouse, by the water where t
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/crystal_lizard.png" alt="Crystal Lizard" width="160" align="right">
 
 - **Kind**: Common
-- **What it is**: In threes, lying on stone like an outcrop.
-- **Weakness**: Grit on the blade bites. Fed grit, one may follow.
-- **Tell**: Come close and all three spring. Bites grind armour.
+- **What it is**: Small lizards that go about in threes. Lying still, they look like lumps of crystal.
+- **Weakness**: Rub grit on your blade to cut deep. Feed them grit and one may let you keep it.
+- **Tell**: Come near and all three jump at once. Their bite wears your armour down.
 - **Materials**: Crystal Grit
 
 <br clear="right">
@@ -218,9 +218,9 @@ Up to two, on the shallows in the fog round the lighthouse, by the water where t
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/crystal_drake.png" alt="Crystal Drake" width="160" align="right">
 
 - **Kind**: Common
-- **What it is**: A drake of grown lattice in Terra's sky.
-- **Weakness**: Greatswords and hammers crack it; spears glance off.
-- **Tell**: It shrieks before it dives; its shadow grows. After, it hangs low.
+- **What it is**: A dragon grown out of crystal, often seen circling over Terra.
+- **Weakness**: Break it with a greatsword or a maul. Bullets, arrows and spears tend to glance off.
+- **Tell**: It shrieks before a dive, and its shadow grows beneath you. Afterwards it hangs low for a moment. That is your chance.
 - **Materials**: Crystal Grit, Crystal Core
 
 <br clear="right">
@@ -230,9 +230,9 @@ Up to two, on the shallows in the fog round the lighthouse, by the water where t
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/gate_sentry.png" alt="Gate Sentry" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: The old keeper of the dam and the station, kneeling at its post.
-- **Weakness**: Its back cracks; its front turns blows. Creep.
-- **Tell**: Fists up: a slam, then an opening. Steam: a charge.
+- **What it is**: A machine the forebears built to guard their dam and station. It still kneels at its post, waiting to be relieved.
+- **Weakness**: Its bronze front is tough, but the core on its back is brittle. Tread softly and you can get very close.
+- **Tell**: Both fists up means a slam, and they stick in the ground after it. Steam means a charge.
 
 <br clear="right">
 
@@ -241,9 +241,9 @@ Up to two, on the shallows in the fog round the lighthouse, by the water where t
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/crystal_elder.png" alt="Crown Elder" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: The crown's elder, rising when one nears the core.
-- **Weakness**: Past half health, lure it into a spire.
-- **Tell**: Five rings of light, then the lattice bursts up.
+- **What it is**: The elder dragon with a crown of crystal. It guards the highland nest, and takes wing when anyone comes near the heart of it.
+- **Weakness**: Below half health, lead it into a spire and it will be stunned for a while.
+- **Tell**: When five rings of light appear on the ground, get off them. Crystal is about to burst up there.
 - **Materials**: Crystal Grit, Crystal Core
 
 <br clear="right">
@@ -255,9 +255,9 @@ Up to two, on the shallows in the fog round the lighthouse, by the water where t
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/lantern_toad.png" alt="Lantern Toad" width="160" align="right">
 
 - **Kind**: Common
-- **What it is**: A fen toad with a moss lamp; it snaps up leeches.
-- **Weakness**: It never fights back, and keeps clear of lurker pools.
-- **Tell**: It hops and stops; at rest, its throat swells.
+- **What it is**: A fen toad with glowing moss on its back. It eats leeches.
+- **Weakness**: It won't fight back, only run. It keeps away from any pool with a lantern lurker in it.
+- **Tell**: It hops, stops and puffs out its throat.
 
 <br clear="right">
 
@@ -266,9 +266,9 @@ Up to two, on the shallows in the fog round the lighthouse, by the water where t
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/lantern_lurker.png" alt="Lantern Lurker" width="160" align="right">
 
 - **Kind**: Common
-- **What it is**: A pool salamander that dangles a lamp like a toad's.
-- **Weakness**: Slow out of water. Fight it from well up the bank.
-- **Tell**: Its lamp goes still before it lunges; a bite drags.
+- **What it is**: A big salamander that lures prey with a false light.
+- **Weakness**: It's slow on land. Lead it away from the water.
+- **Tell**: If the light stops swaying, it's about to lunge.
 
 <br clear="right">
 
@@ -277,9 +277,9 @@ Up to two, on the shallows in the fog round the lighthouse, by the water where t
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/mire_leech.png" alt="Mire Leech" width="160" align="right">
 
 - **Kind**: Common
-- **What it is**: A fat leech sunk in the mire; it smells blood afar.
-- **Weakness**: Strike it off, step onto dry ground, or burn it off.
-- **Tell**: A ridge in the mud ripples towards you as you wade.
+- **What it is**: A leech as long as your forearm. It can smell blood.
+- **Weakness**: Hit it once, or step onto dry ground.
+- **Tell**: A bump in the mud moves towards you.
 
 <br clear="right">
 
@@ -288,9 +288,9 @@ Up to two, on the shallows in the fog round the lighthouse, by the water where t
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/chalk_tortoise.png" alt="Chalk Tortoise" width="160" align="right">
 
 - **Kind**: Common
-- **What it is**: A tortoise whose shell grows a stub of banded chalk.
-- **Weakness**: Drawn in, little gets through. Wait for its head.
-- **Tell**: Struck, or with a dust storm coming, it draws in.
+- **What it is**: A tortoise with a striped stone stump on its shell.
+- **Weakness**: Its shell is hard. Wait for the head to come out.
+- **Tell**: Hides in its shell when hit, or before a dust storm.
 
 <br clear="right">
 
@@ -299,9 +299,9 @@ Up to two, on the shallows in the fog round the lighthouse, by the water where t
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/chalk_scorpion.png" alt="Chalk Scorpion" width="160" align="right">
 
 - **Kind**: Common
-- **What it is**: A scorpion that lies flat on a spire, like a stripe.
-- **Weakness**: Plain to see on ochre grit. Step back as it lands.
-- **Tell**: Chalk grit falls before it drops. Its sting poisons.
+- **What it is**: A large scorpion that hides flat against the pillars.
+- **Weakness**: Step back as it drops, then hit it as it lands.
+- **Tell**: White grit falls just before it does. It's venomous.
 
 <br clear="right">
 
@@ -310,9 +310,9 @@ Up to two, on the shallows in the fog round the lighthouse, by the water where t
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/ochre_vulture.png" alt="Ochre Vulture" width="160" align="right">
 
 - **Kind**: Common
-- **What it is**: Roosts on chalk tops; circles where something died.
-- **Weakness**: Struck once, it climbs off and lets you be a while.
-- **Tell**: It gathers over the badly hurt. Heal, or it comes down.
+- **What it is**: A vulture that nests on the pillars and looks for the hurt.
+- **Weakness**: Hit it once, and it'll keep away for a while.
+- **Tell**: They gather when you're badly hurt. Heal quickly.
 
 <br clear="right">
 
@@ -325,9 +325,9 @@ Both deep places of the Nether and the End have creatures of their own: only ins
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/salt_mimic.png" alt="Salt Mimic" width="160" align="right">
 
 - **Kind**: Common
-- **What it is**: A salt-crusted lizard lying still among the stalks.
-- **Weakness**: Struck before it stirs, it takes double. Crouch past.
-- **Tell**: Ember eyes in the salt. It bites, runs, lies down.
+- **What it is**: A lizard crusted with salt that sleeps among the pillars of the salt embers.
+- **Weakness**: Creep up and it won't wake. Strike while it sleeps for double damage.
+- **Tell**: Two red specks in the salt are its eyes. It bites, runs, and lies down again further off.
 - **Materials**: Salt
 
 A long lizard grown over with salt, looking like one more cluster of salt stalks, two ember eyes glowing faintly.
@@ -345,9 +345,9 @@ A long lizard grown over with salt, looking like one more cluster of salt stalks
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/rust_jelly.png" alt="Rust Jelly" width="160" align="right">
 
 - **Kind**: Common
-- **What it is**: A rust jellyfish adrift over the void between isles.
-- **Weakness**: Struck, it lets go and rises away. It never hunts.
-- **Tell**: Under its bell, tendrils drag you down like chain.
+- **What it is**: A rust-coloured jellyfish that drifts through the void as easily as if it were sea.
+- **Weakness**: It never goes looking for trouble. If it has hold of you, one blow makes it let go and flee.
+- **Tell**: Don't stand beneath it. Its tentacles will drag you down into the void.
 
 A bell of rust and verdigris with a dim lamp burning inside, drifting slowly among the Rust Reef's islands.
 
@@ -365,9 +365,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/cinderback.png" alt="Cinderback" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: A badlands brute; coal smoulders under its back.
-- **Weakness**: Hammer the head, cut the tail. A charge into stone stuns it.
-- **Tell**: It crouches, plates lifting: its back will blow.
+- **What it is**: A heavyweight from the badlands. The coal under its back plates never goes out.
+- **Weakness**: Hammer the head, cut the tail. If it charges into rock, it's stunned.
+- **Tell**: If it crouches and its plates open, its back is about to explode.
 - **Materials**: Cinderback Scale, Cinderback Ember Heart, Cinderback Ruby
 
 <br clear="right">
@@ -377,9 +377,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/grindmaw.png" alt="Grindmaw" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: A deep burrower grown over with the crystal it eats.
-- **Weakness**: Hammers crack its shell. Curled up, it takes half.
-- **Tell**: Where the ground shakes and spits grit, it comes up.
+- **What it is**: It burrows deep down and eats ore. It has eaten so much that crystal grows on its shell.
+- **Weakness**: Hammers crack its shell. It takes half damage curled up, so wait for it to roll into a wall.
+- **Tell**: It comes up wherever the ground shakes and spits out grit.
 - **Materials**: Grindmaw Shell Plate, Grindmaw Gizzard, Grindmaw Heartstone
 
 <br clear="right">
@@ -389,9 +389,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/rockjaw.png" alt="Rockjaw" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: A two-legged brute of the spires; its jaw can scoop up a cartload of stone.
-- **Weakness**: Hammer the head, cut the tail; its back plates turn arrows. A charge into stone stuns it.
-- **Tell**: It rears with its head high: the skull is coming down. Jaws in the ground: a stone is coming.
+- **What it is**: A two-legged giant from the spires and the Rust Wastes. Its jaw can scoop up a cartload of rock, which it will then throw at you.
+- **Weakness**: Hammer the head and cut the tail. Its back stops arrows. If it charges into rock, it's stunned.
+- **Tell**: Head raised high: it's going to slam it down. Jaw in the ground: here comes a rock.
 - **Materials**: Rockjaw Plate, Rockjaw Jawbone
 
 <br clear="right">
@@ -401,9 +401,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/rockjaw_magma.png" alt="Magma Rockjaw" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: Rockjaw of the salt embers; magma runs in the cracks of its plates.
-- **Weakness**: Fire does it no harm. Its blows leave a spark that bursts: when you smoke, move.
-- **Tell**: It draws its head back and its chest swells: fire sweeps from one side to the other.
+- **What it is**: A rockjaw from the Salt Embers that has gone from eating rock to eating magma. You can see it glowing between the plates.
+- **Weakness**: Fire doesn't hurt it. If you start smoking after a hit, run. You're about to explode.
+- **Tell**: When its head goes back and its chest swells, it's going to breathe fire from side to side.
 - **Materials**: Magma Rockjaw Plate, Magma Rockjaw Core
 
 <br clear="right">
@@ -413,9 +413,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/rockjaw_obsidian.png" alt="Obsidian Rockjaw" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: A rockjaw of the deep, black as glass and far older. Few have seen one.
-- **Weakness**: Its plates shrug off blades and fire; a hammer to the head still tells.
-- **Tell**: Angry, it lifts one foot high, then the other: three stamps, each ring wider. Run far.
+- **What it is**: An old rockjaw from deep underground, as black as glass. Few hunters have seen one. Fewer have come back to talk about it.
+- **Weakness**: Blades and fire don't do much. A hammer to the head still works.
+- **Tell**: When it's angry, it stamps three times, and each shockwave goes further. Keep running.
 - **Materials**: Obsidian Rockjaw Plate, Obsidian Rockjaw Jawbone, Obsidian Rockjaw Jewel
 
 <br clear="right">
@@ -425,9 +425,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/scorchwing.png" alt="Scorchwing" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: A wyvern of the hills that walks on its folded wings and rules the sky over its ground.
-- **Weakness**: Arrows tear its wings; blades cut its tail. Bring it down while it lands: that is when it is open.
-- **Tell**: Wings flung high and a deep crouch: it is going up. In the air, when it hangs with wings half raised, it is about to dive.
+- **What it is**: A fire-breathing wyvern of the hills. It's so protective of its territory that it chases off passing birds.
+- **Weakness**: Arrows tear its wings, and blades cut its tail. Hit it just as it lands.
+- **Tell**: Wings up and crouching: it's taking off. If it stops in mid-air, it's going to dive.
 - **Materials**: Scorchwing Scale, Scorchwing Flame Sac
 
 <br clear="right">
@@ -437,9 +437,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/scorchwing_rime.png" alt="Rime Scorchwing" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: Scorchwing of the frost ridge; its breath lays a crust of ice along the ground.
-- **Weakness**: Its ice slows the feet; step out of the breath sideways, not backwards.
-- **Tell**: Its head drops low to the ground, jaws wide: the breath is about to sweep across.
+- **What it is**: A scorchwing from the Frost Ridge. It breathes cold instead of fire, and ices over the ground.
+- **Weakness**: The ice slows you down. Dodge its breath to the side, not backwards.
+- **Tell**: With its head low and its mouth open, it's going to sweep its breath across.
 - **Materials**: Rime Scorchwing Scale, Rime Scorchwing Frost Sac
 
 <br clear="right">
@@ -449,9 +449,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/scorchwing_azure.png" alt="Azure Scorchwing" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: A scorchwing seen only in storms over the crystal highland, blue as lightning.
-- **Weakness**: Fire and lightning both live in it. Its dives land in a ring of thunder: never be under it.
-- **Tell**: It folds its wings tight against its body in the air: it is coming straight down.
+- **What it is**: A blue scorchwing that only comes out over the Crystal Highland in thunderstorms. You're lucky to see it, as long as it doesn't see you.
+- **Weakness**: It uses fire and lightning. Its dive sets off thunder all round, so don't stand underneath.
+- **Tell**: If it folds its wings in mid-air, it's coming straight down.
 - **Materials**: Azure Scorchwing Scale, Azure Scorchwing Horn, Azure Scorchwing Jewel
 
 <br clear="right">
@@ -461,9 +461,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/frostmane.png" alt="Frostmane" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: A great white ape of the frost ridge that walks on its knuckles and throws ice the size of a cart.
-- **Weakness**: Its forearms are armoured; strike the head, or cut the mane from behind.
-- **Tell**: It rises on its hind legs with both fists high: they are about to come down. A deep crouch: it is about to land on you.
+- **What it is**: A great white ape from the Frost Ridge, strong enough to throw lumps of ice the size of a cart. It can't stand the heat.
+- **Weakness**: Its forearms are tough. Go for the head, or cut its mane from behind.
+- **Tell**: Standing with its fists up, it's going to slam. Crouching low, it's going to jump on you.
 - **Materials**: Frostmane Pelt, Frostmane Knuckle
 
 <br clear="right">
@@ -473,9 +473,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/frostmane_miasma.png" alt="Miasma Frostmane" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: Frostmane of the fen; its fur is matted dark and it breathes a sickly fog.
-- **Weakness**: Do not stand in its fog for long. Fire clears it fast.
-- **Tell**: Its chest swells and its head draws back: the fog is coming.
+- **What it is**: A frostmane that has moved to the swamp. Its fur is all in knots, and its breath makes you dizzy.
+- **Weakness**: Don't stay in its fog. You can burn it away with fire.
+- **Tell**: When its chest swells and its head goes back, here comes the fog.
 - **Materials**: Miasma Frostmane Pelt, Miasma Frostmane Gland
 
 <br clear="right">
@@ -485,9 +485,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/frostmane_gold.png" alt="Golden Frostmane" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: A frostmane with a mane like beaten gold, seen on the heights when storms roll in.
-- **Weakness**: Its pelt shrugs off lightning. Stay close when it calls the sky: the strikes land farther out each time.
-- **Tell**: Angered, it stands and flings its arms wide: lightning is coming down three times.
+- **What it is**: A frostmane with a golden mane. It climbs to the heights in storms, and doesn't mind being struck by lightning.
+- **Weakness**: Lightning doesn't hurt it. Stay close when it calls some down, as each bolt lands further out.
+- **Tell**: If it's angry, stands up and spreads its arms, lightning strikes three times.
 - **Materials**: Golden Frostmane Pelt, Golden Frostmane Knuckle, Golden Frostmane Jewel
 
 <br clear="right">
@@ -497,9 +497,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/stormhide.png" alt="Stormhide" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: A long-legged hunter of the plains that stores lightning in its body and runs faster for it.
-- **Weakness**: Its back plates turn blades but crack under hammers. Cut the tail, and break the horns while it gathers.
-- **Tell**: It sinks onto its haunches: a pounce, then another. Legs planted wide and plates standing up: it is gathering.
+- **What it is**: A long-legged hunter of the plains. It stores lightning in its body, and the more it has, the faster it runs.
+- **Weakness**: Its back stops blades but not hammers. Cut the tail, or break its horns while it charges up.
+- **Tell**: Low on its back legs, it'll pounce more than once. With its legs apart and plates up, it's charging.
 - **Materials**: Stormhide Hide, Stormhide Horn
 
 <br clear="right">
@@ -509,9 +509,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/stormhide_mist.png" alt="Mist Stormhide" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: Stormhide of the mist shore that hunts by night; the fog it gathers leaves its quarry blind.
-- **Weakness**: When the fog thickens round it, back away and wait for it to thin.
-- **Tell**: The fog draws in toward it, tighter and tighter: then it is wrapped in it.
+- **What it is**: A stormhide that hunts along the Mist Shore at night. It pulls the fog round itself so you can't see it coming.
+- **Weakness**: Back off when the fog thickens, and wait for it to clear.
+- **Tell**: When the fog starts swirling round it, it's about to disappear.
 - **Materials**: Mist Stormhide Hide, Mist Stormhide Horn
 
 <br clear="right">
@@ -521,9 +521,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/stormhide_white.png" alt="White Stormhide" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: A stormhide white as frost, seen only on the frost ridge in a thunderstorm.
-- **Weakness**: Lightning and frost both. Once it has let its charge go, it is slow for a while: that is the time.
-- **Tell**: Charged and angry, it crouches and the light round it tightens: everything is about to burst out at once.
+- **What it is**: A pure white stormhide. You'll only see one on the Frost Ridge, when it's snowing and thundering at once.
+- **Weakness**: It uses lightning and ice. Once it has let everything go, it slows down. That's your chance.
+- **Tell**: If it's angry, crouches and its glow shrinks, it's about to let everything go.
 - **Materials**: White Stormhide Hide, White Stormhide Horn, White Stormhide Jewel
 
 <br clear="right">
@@ -533,9 +533,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/dunecoil.png" alt="Dunecoil" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: A serpent of the salt flats, longer than a house is wide, that swims through sand as fish swim through water.
-- **Weakness**: Under the sand nothing reaches it. Cut its fins and its tail while it is up; hammer the head when it strikes.
-- **Tell**: Its head rises and then plunges: it is going under. When the sand churns at your feet, run.
+- **What it is**: A giant snake from the White Salt Flats, longer than a house. It swims through sand as fast as a fish.
+- **Weakness**: You can't reach it under the sand. When it comes up, cut its fins and tail, and hammer its head as it bites.
+- **Tell**: Head up, then down: it's diving. If the sand moves under your feet, run.
 - **Materials**: Dunecoil Scale, Dunecoil Fang
 
 <br clear="right">
@@ -545,9 +545,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/dunecoil_tide.png" alt="Tide Dunecoil" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: Dunecoil of the bay shores that hunts in the wet sand where the tide runs out.
-- **Weakness**: Its jet of water knocks hunters flat; take it side on, never head on.
-- **Tell**: Its frill spreads and its head lifts: the water is coming.
+- **What it is**: A dunecoil from Sunken Bell Bay. It hides in the wet sand when the tide's out, and waits for something to walk past.
+- **Weakness**: Its jet of water will knock you over. Come at it from the side.
+- **Tell**: When its frill opens and its head goes up, it's going to spray.
 - **Materials**: Tide Dunecoil Scale, Tide Dunecoil Fang
 
 <br clear="right">
@@ -557,9 +557,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/dunecoil_magma.png" alt="Magma Dunecoil" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: A dunecoil of the salt embers whose scales glow like coals.
-- **Weakness**: Fire does it no harm. When it comes up in its ring of fire, it stays up a moment: strike then.
-- **Tell**: Angered, it goes under and does not come straight back: it will come up three times, in fire.
+- **What it is**: A dunecoil from the Salt Embers. Its scales are red-hot, and it leaves a trail of smoke.
+- **Weakness**: Fire doesn't hurt it. It pauses for a moment after it surfaces, so hit it then.
+- **Tell**: If it goes under when it's angry, it'll burst out three times, in flames.
 - **Materials**: Magma Dunecoil Scale, Magma Dunecoil Core, Magma Dunecoil Jewel
 
 <br clear="right">
@@ -569,9 +569,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/greatpincer.png" alt="Greatpincer" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: A crab of the reef shores as wide as a cottage, with pincers that can lift a hunter whole.
-- **Weakness**: Blades skate off its shell; hammers crack it. Its legs are its soft part.
-- **Tell**: Its claw rises and gapes: step away or be seized. It turns its back: the shell is coming at you.
+- **What it is**: A crab as wide as a cottage. It lives on the reefs, and can pick up a hunter in one claw.
+- **Weakness**: Blades slide off its shell, so use a hammer. Its legs are softer.
+- **Tell**: Claw up and open: it's going to grab you. Back turned: it's going to ram you with its shell.
 - **Materials**: Greatpincer Carapace, Greatpincer Claw
 
 <br clear="right">
@@ -581,9 +581,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/greatpincer_salt.png" alt="Salt Greatpincer" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: Greatpincer of the salt flats; the froth it sprays dries to a crust that bursts.
-- **Weakness**: When the salt crust forms on you, roll or wash it off before it bursts.
-- **Tell**: It rises on its legs and spreads its pincers: the froth is coming.
+- **What it is**: A greatpincer from the White Salt Flats. Its foam dries into a salt crust, and then explodes.
+- **Weakness**: If you get the crust on you, roll or jump into water before it explodes.
+- **Tell**: Standing tall with both claws open, it's about to spray foam.
 - **Materials**: Salt Greatpincer Carapace, Salt Greatpincer Claw
 
 <br clear="right">
@@ -593,9 +593,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/greatpincer_rust.png" alt="Rust Greatpincer" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: A greatpincer of the rust wastes whose shell is crusted with rust as thick as armour.
-- **Weakness**: Its touch numbs the limbs. Keep your distance from both pincers when it is angry.
-- **Tell**: Both pincers lifted high over its shell: they are coming down together.
+- **What it is**: A greatpincer from the Rust Wastes that hides among the scrap. The rust on its shell is thicker than armour.
+- **Weakness**: Its hits numb your limbs. Keep clear of both claws when it's angry.
+- **Tell**: With both claws over its head, it's going to bring them down together.
 - **Materials**: Rust Greatpincer Carapace, Rust Greatpincer Claw, Rust Greatpincer Jewel
 
 <br clear="right">
@@ -605,9 +605,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/scytheweaver.png" alt="Scytheweaver" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: A mantis of the misty woods as tall as a barn, that waits with its scythes raised and moves faster than its size should allow.
-- **Weakness**: Its scythes turn blades aside; strike the abdomen, or bring a hammer to the head.
-- **Tell**: It sinks low on its legs: it is about to spring. Both scythes raised high and spread: they come down crossed.
+- **What it is**: An insect as tall as a barn, from the Old Mist Woods. It can stand still for hours, then move faster than you'd believe.
+- **Weakness**: Its scythes block blades. Go for the abdomen, or hammer the head.
+- **Tell**: Body low: it's going to leap. Both scythes up: it's going to bring them down in a cross.
 - **Materials**: Scytheweaver Chitin, Scytheweaver Scythe
 
 <br clear="right">
@@ -617,9 +617,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/scytheweaver_dream.png" alt="Dreamweaver" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: Scytheweaver of the lantern fen that hunts at night; its thread carries sleep.
-- **Weakness**: Do not stand in the line of its thread; one who falls asleep before it does not wake gently.
-- **Tell**: Its head lifts and its mandibles part: the thread is coming.
+- **What it is**: A scytheweaver from the Lantern Fen. It only comes out at night, and its silk makes you drowsy.
+- **Weakness**: Don't stand in front of it. If you fall asleep there, you'll have a painful awakening.
+- **Tell**: When it lifts its head and opens its jaws, it's going to spit silk.
 - **Materials**: Dreamweaver Chitin, Dreamweaver Scythe
 
 <br clear="right">
@@ -629,9 +629,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/scytheweaver_silver.png" alt="Silverweaver" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: A scytheweaver from deep under the ground whose scythes shine like silver; it climbs out where no one is watching.
-- **Weakness**: Its cuts numb the limbs. When it is angry, keep well out of reach of its whirling.
-- **Tell**: Both scythes thrown out to the sides: it is going to spin.
+- **What it is**: A scytheweaver from deep underground, with scythes that shine like silver. It likes to come up behind you.
+- **Weakness**: Its cuts numb your limbs. It spins when it's angry, so keep your distance.
+- **Tell**: With its scythes out to the sides, it's going to spin.
 - **Materials**: Silverweaver Chitin, Silverweaver Scythe, Silverweaver Jewel
 
 <br clear="right">
@@ -641,9 +641,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/drumbelly.png" alt="Drumbelly" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: A toad of the fens the size of a cottage, whose throat booms like a war drum across the water.
-- **Weakness**: Its throat sac is soft; arrows and blades sink into it. Hammers do little against that hide.
-- **Tell**: Its head draws back and its jaw parts: the tongue is coming, and it reaches farther than you think. Its throat swells tight: get away before the drum.
+- **What it is**: A toad the size of a cottage. Its call sounds like a drum, and nobody who lives nearby gets much sleep.
+- **Weakness**: Its throat is soft, so use arrows or a blade. Hammers bounce off its skin.
+- **Tell**: Head back, mouth open: here comes the tongue, and it's a long one. If its throat is tight, get away.
 - **Materials**: Drumbelly Hide, Drumbelly Sac
 
 <br clear="right">
@@ -653,9 +653,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/drumbelly_blast.png" alt="Blast Drumbelly" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: Drumbelly of the salt marsh whose spew dries to crusts that burst.
-- **Weakness**: Stay out of the cloud it leaves; what clings to you there will burst.
-- **Tell**: Its jaw opens wide and its sac empties: the spew is coming.
+- **What it is**: A drumbelly from the Salt Marsh. What it spits dries out and explodes. You can hear it from miles away.
+- **Weakness**: Don't stay in its cloud. Whatever sticks to you will explode.
+- **Tell**: When its mouth opens wide and its throat goes flat, it's going to spit.
 - **Materials**: Blast Drumbelly Hide, Blast Drumbelly Sac
 
 <br clear="right">
@@ -665,9 +665,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/drumbelly_jade.png" alt="Jade Drumbelly" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: A drumbelly of jade green that comes out only on misty nights; it smells sweet, and that is the danger.
-- **Weakness**: Its cloud brings sleep and poison together. Never fight it alone.
-- **Tell**: Angered, it stops still and swells and swells: run as far as you can before it bursts.
+- **What it is**: A jade-green drumbelly that comes out on misty nights. It smells lovely. Don't breathe in too much of it.
+- **Weakness**: Its cloud puts you to sleep and poisons you. Bring a friend.
+- **Tell**: If it's angry, stops and keeps swelling, it's going to explode. Run as far as you can.
 - **Materials**: Jade Drumbelly Hide, Jade Drumbelly Sac, Jade Drumbelly Jewel
 
 <br clear="right">
@@ -677,9 +677,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/mistcrown.png" alt="Mistcrown" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: The oldest thing in the mist, some say the mist's own source. Its crown is taller than a watchtower; it is seldom seen, and never for long.
-- **Weakness**: The crown can be broken; the wings can be torn. Nothing about it is quick to fall.
-- **Tell**: Brought low, it roars again and the rain comes. After that, when it climbs into the sky, find cover.
+- **What it is**: The oldest thing in the fog, which some say comes off it. Its crown stands higher than a watchtower. Few have seen it, and fewer have seen it well.
+- **Weakness**: Its crown can be broken and its wings torn, but nowhere is it truly weak. Be ready for a long fight.
+- **Tell**: At half health it roars and the rain begins. After that, whenever it flies up, find cover fast.
 - **Materials**: Mistcrown Scale, Mistcrown Horn, Mistcrown Jewel
 
 <br clear="right">
@@ -689,9 +689,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/blazegale.png" alt="Blazegale" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: An elder of the salt embers whose breath lays the ground bare for a hundred paces. Where it lives the sky is always clear and hard.
-- **Weakness**: Fire does it no harm. Cut the tail when it turns; tear the wings when it rears.
-- **Tell**: Its neck rises and its jaw glows: step to the side, not back. The breath sweeps.
+- **What it is**: An elder dragon from the Salt Embers. One breath can burn everything within a hundred paces. There are never any clouds where it lives.
+- **Weakness**: Fire doesn't hurt it. Cut the tail when it turns, and hit the wings when it rears up.
+- **Tell**: When its neck rises and its mouth glows, it's going to sweep the ground with fire. Go sideways, not back.
 - **Materials**: Blazegale Scale, Blazegale Horn, Blazegale Jewel
 
 <br clear="right">
@@ -701,9 +701,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/frostabyss.png" alt="Frostabyss" width="160" align="right">
 
 - **Kind**: Great
-- **What it is**: An elder of the frost ridge that brings the storm with it. Snow falls upward around it before it lands.
-- **Weakness**: Keep warm and keep moving. Its cold slows the hands before it hurts them.
-- **Tell**: Its wings lift high and the body rears: the gale is coming. Brace or be thrown.
+- **What it is**: An elder dragon from the Frost Ridge. The blizzard goes wherever it does. If you see snow falling upwards, it's close by.
+- **Weakness**: Keep moving. The cold slows your hands before it hurts. Something warm will help.
+- **Tell**: If it rears up with its wings high, a gale is coming. Brace yourself, or you'll be blown away.
 - **Materials**: Frostabyss Scale, Frostabyss Horn, Frostabyss Jewel
 
 <br clear="right">
@@ -715,9 +715,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/zombie.png" alt="Zombie" width="160" align="right">
 
 - **Kind**: Common
-- **What it is**: The dead, everywhere.
-- **Weakness**: A full heavy blow breaks its windup.
-- **Tell**: It draws back before it strikes. In Rust Anchor, it feints.
+- **What it is**: The dead you meet everywhere. One is no great worry. Mind the crowds.
+- **Weakness**: A full heavy blow before it leaps will stop it.
+- **Tell**: It stops walking before it strikes. On Rust Anchor difficulty it will also feint to make you roll.
 
 <br clear="right">
 
@@ -726,9 +726,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/husk.png" alt="Husk" width="160" align="right">
 
 - **Kind**: Common
-- **What it is**: Desert dead the sun does not burn.
-- **Weakness**: A full heavy blow breaks its windup.
-- **Tell**: Its blows leave you hungry.
+- **What it is**: The dead of the desert. Sunlight doesn't trouble them.
+- **Weakness**: A full heavy blow before it leaps will stop it.
+- **Tell**: Its blows make you hungry, so bring extra food.
 
 <br clear="right">
 
@@ -737,9 +737,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/drowned.png" alt="Drowned" width="160" align="right">
 
 - **Kind**: Common
-- **What it is**: The dead under the water.
-- **Weakness**: A full heavy blow breaks its windup.
-- **Tell**: A trident raised overhead is about to fly.
+- **What it is**: The dead from under the water. Some of them carry tridents.
+- **Weakness**: A full heavy blow before it leaps will stop it.
+- **Tell**: A trident held overhead is about to be thrown. Run sideways.
 
 <br clear="right">
 
@@ -748,9 +748,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/skeleton.png" alt="Skeleton" width="160" align="right">
 
 - **Kind**: Common
-- **What it is**: Bones with a bow.
-- **Weakness**: Close in: it backs away to shoot.
-- **Tell**: It stops to draw. Roll when the bow is full.
+- **What it is**: Bones with a bow, and a fondness for standing well back.
+- **Weakness**: Close in and it has to shoot while backing away, which spoils its aim.
+- **Tell**: It stops to aim. Roll at the moment the bow is fully drawn.
 
 <br clear="right">
 
@@ -759,9 +759,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/spider.png" alt="Spider" width="160" align="right">
 
 - **Kind**: Common
-- **What it is**: A great wall-climbing spider.
-- **Weakness**: A full heavy blow breaks its windup.
-- **Tell**: It crouches before it leaps.
+- **What it is**: A big spider that climbs walls. By day it will leave you be if you do the same.
+- **Weakness**: A full heavy blow before it leaps will stop it.
+- **Tell**: When it arches its body, it is about to leap.
 
 <br clear="right">
 
@@ -770,9 +770,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/creeper.png" alt="Creeper" width="160" align="right">
 
 - **Kind**: Common
-- **What it is**: It comes close in silence, then bursts.
-- **Weakness**: Knock it out of reach: the fuse stops.
-- **Tell**: A hiss and a swelling body. Run.
+- **What it is**: It walks without a sound, and explodes when it reaches you.
+- **Weakness**: Knock it back out of reach and the fuse goes out.
+- **Tell**: Hissing and swelling mean it is about to go off.
 
 <br clear="right">
 
@@ -781,9 +781,9 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/enderman.png" alt="Enderman" width="160" align="right">
 
 - **Kind**: Common
-- **What it is**: A tall wanderer. Meet its eyes and it comes.
-- **Weakness**: Water hurts it.
-- **Tell**: It screams and blinks to your side.
+- **What it is**: A tall, thin, black figure. Don't look it in the eye and it won't mind you.
+- **Weakness**: It hates water. If it is after you, stand in some, or in the rain.
+- **Tell**: After it shrieks it will appear right beside you. Get your back to a wall.
 
 <!-- No. 2207. Copied out. No questions. -->
 

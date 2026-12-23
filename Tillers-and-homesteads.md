@@ -31,7 +31,7 @@ Harm any of them and the whole settlement holds it against you for five minutes:
 
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/terra_homestead.png" alt="A homestead once it is lit" width="400">
 
-Use three crystal cores on the hub core and it wakes: the settlement becomes every hunter's homestead. A crown elder leaves enough cores; see [Ecosystems](Ecosystems#terras-creatures).
+Use three crystal cores on the hub core and it wakes: the settlement becomes every hunter's homestead. A Crown Elder leaves enough cores; see [Ecosystems](Ecosystems#terras-creatures).
 
 They keep the day:
 
@@ -99,13 +99,13 @@ The elder of a woken homestead has work for hunters (story and free worlds). Rig
 
 | Kind | What it asks |
 | --- | --- |
-| A hunt | Crystal lizards, crystal drakes, rift hounds; with enough trust, a crown elder |
+| A hunt | Crystal lizards, crystal drakes, rift hounds; with enough trust, a Crown Elder |
 | A delivery | Crystal grit, rift shards, crystal cores, handed in from your hand to the one who asked, in parts if you like |
 | A guard | The night after you take it a crystal tide comes for certain; hold it and it is done |
 
 - One at a time, within three days; letting one go costs nothing, and death does not lose it.
 - Once taken it shows under the objective in the top-left corner.
-- Done, it pays salt (a guard, or a hunt for drakes or a crown elder, crystal cores too), and the tillers of the whole world trust the hunters one more.
+- Done, it pays salt (a guard, or a hunt for drakes or a Crown Elder, crystal cores too), and the tillers of the whole world trust the hunters one more.
 - From trust 2 the elder also sells crystal cores, tier V gear and flares.
 - If the elder falls, a warden or another tiller keeps the board.
 - Settlements not yet woken, the Path of Longing and the training ground give none.
@@ -118,7 +118,7 @@ Once commissions are done, the board offers expeditions (story and free worlds):
 | --- | --- | --- |
 | Terra Dam | Once one commission is done | The gate cassette |
 | The Transit Station | Once four are done | The launch key |
-| The Edge of Shi-da's Rift | Once eight are done | Shi-da's notebook |
+| The Edge of Stade's Rift | Once eight are done | Stade's notebook |
 
 ### Going in and coming out
 
@@ -163,17 +163,17 @@ A mountaintop above the clouds, from where the forebears meant to go up into the
 - **Thin air**: stamina comes back at three quarters the rate there.
 - **Relic**: the launch key, in the control room's safe.
 
-### The Edge of Shi-da's Rift
+### The Edge of Stade's Rift
 
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/rift_edge.png" alt="The broken islands of the observatory floating over the clouds, and the bridge climbing from the base" width="400">
 
-When the craft went up from the station the sky tore, and Shi-da's observatory was dragged up after it and dropped back, broken into islands floating over the void, the tear right overhead.
+When the craft went up from the station the sky tore, and Stade's observatory was dragged up after it and dropped back, broken into islands floating over the void, the tear right overhead.
 
 - **The way**: you come in at the south end of the lowest island, the foundation, and two ways climb north. West goes over two islands, the last bridge broken a block wide (jump it); east goes without a jump. Both meet on the hub island under the observatory, and a long stair climbs from there to the observatory itself, the highest piece.
 - **Parapets**: every edge you can walk to has a parapet chest high; only the broken bridge's gap is open to the void.
 - **Foes**: rift walkers stand about the islands, packs of rift hounds keep the east way's high island and the hub, and an elite rift herald keeps the observatory.
 - **Ways out**: the ring walk on the foundation's east side (walkers climb up over the edge, and hounds from the third wave), or the observatory's deck (hounds come up the long stair, and on the fourth wave a herald comes down out of the tear).
-- **Relic**: Shi-da's notebook, in the safe by the sky lens.
+- **Relic**: Stade's notebook, in the safe by the sky lens.
 
 #### The Child of the Rift
 

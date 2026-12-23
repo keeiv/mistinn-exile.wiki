@@ -60,7 +60,7 @@ With a weapon in hand, press `Z` to bring it across your body for 0.6 seconds, f
 - Blows from behind, arrows and blasts get through.
 - A thrust from a spear can be guarded and parried like any blow.
 - Guard with a shield up and the shield goes down for the weapon; keep use held and it comes back up by itself afterwards.
-- A boss's blows, such as a keeper's, the crown elder's or the rift herald's, are never stopped whole: three tenths still land through a parry. But a parry counts against a keeper as a full heavy blow, so three in a row throw it off balance as well.
+- A boss's blows, such as a keeper's, the Crown Elder's or the rift herald's, are never stopped whole: three tenths still land through a parry. But a parry counts against a keeper as a full heavy blow, so three in a row throw it off balance as well.
 
 Guarding is on page 54 of the guide.
 
@@ -119,16 +119,16 @@ Each bell cools for an hour of real time for each hunter apart, so teammates nee
 
 ## Death and the end of the mission
 
-- **Killed by a creature** (keepers too): every other creature vanishes and the view swings out in front of and above the hunter, who drops to one knee, holds themselves up on a shaking hand, then topples onto one side and turns to smoke, leaving the residue.
+- **Killed by a creature** (keepers too): every other creature vanishes and the view swings out in front of and above the hunter, who drops to one knee, holds themselves up on a shaking hand, then topples onto one side and turns to smoke, leaving a grave.
 - **Any other death** (hunger, a fall, drowning, fire): a stagger, then a fall face down, and the same smoke.
 - **The end of the mission**: the view darkens to red words saying the mission is terminated, the cause of death and a line from Rust Anchor that fits it. *Return to the mission* respawns you at your golden bell; *Rest* saves and goes back to the title screen. Below them, a heart run through by a short knife slowly stops; after an execution the heart is bitten open, and the word *executed* in the cause is crimson.
 
-### Residue and gravestones
+### Death and graves
 
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/gravestone.png" alt="A gravestone left where a hunter fell" width="400">
 
-When you fall, all the salt you carry becomes residue, and everything else you carry (gear, hotbar, pockets, chest rig and backpack; not the safe box) goes into the same gravestone instead of onto the ground; right-click it to take it all back.
+When you fall, all the salt you carry and everything else on you (gear, hotbar, pockets, chest rig and backpack; not the safe box) goes into a gravestone instead of onto the ground; right-click it to take it all back.
 
-Fall again first and most of the old residue fades: half of its salt follows you to the new stone on Easy, a quarter on Normal and none in a Rust Anchor world. The things stay in the old stone; right-click it and they fall at your feet.
+Fall again first and most of the old salt fades: half of its salt follows you to the new stone on Easy, a quarter on Normal and none in a Rust Anchor world. The things stay in the old stone; right-click it and they fall at your feet.
 
 The gravestone rises as the body turns to smoke. If something was put down on that spot in the meantime, it rises nearby instead and the minimap mark follows.

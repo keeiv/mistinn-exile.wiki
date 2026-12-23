@@ -1,6 +1,6 @@
 <sub>[中文](地點與建築) · English</sub>
 
-The structures and ruins of the fog shore, the pirates at sea, the things the world does on its own, and how sound and light work on you and on the creatures. The lighthouses, fog-bell stations and salt works are under [Lamp-keepers](Lamp-keepers).
+The structures and ruins of the Mist Shore, the pirates at sea, the things the world does on its own, and how sound and light work on you and on the creatures. The lighthouses, fog-bell stations and salt works are under [Lamp-keepers](Lamp-keepers).
 
 ## Hunter drop stations
 
@@ -13,7 +13,7 @@ You always start on its platform, never inside a wall, with a *Hunter's Guide* i
 
 Real drop stations stand here and there across the land too (uncommon): a one-time golden bell on the platform, and a supply barrel with stone and iron weapons, rations and tier I–II gear. Now and then a drop pod strays and lands at a station long out of use; find a whole one and mend its radio. How the bells work is under [Combat](Combat#golden-bells).
 
-## Structures of the fog shore
+## Structures of the Mist Shore
 
 <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/salt_cairn.png" alt="A salt cairn in the badlands" width="220"> <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/anchor_wreck.png" alt="An anchor wreck half sunk in the sand of a beach" width="220"> <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/watchpost.png" alt="A mist watchpost at the edge of a forest" width="220">
 

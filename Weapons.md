@@ -35,7 +35,7 @@ Materials match vanilla tools (any planks, cobblestone-like stones, iron ingots,
 
 The Anchor Blade, the Sunken Bell Greatsword, the Mistwalker Spear and the Salt Fang, one to a branch. Any hunter can forge them.
 
-<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/anchor_blade.png" alt="The Anchor Blade" width="150"> <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/bell_greatsword.png" alt="The Sunken Bell Greatsword" width="150"> <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/mist_spear.png" alt="The Mistwalker Spear" width="150"> <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/salt_fang.png" alt="The Salt Fang" width="150">
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/anchor_blade.png" alt="The Anchor Blade" width="150"> <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/bell_greatsword.png" alt="The Drowned Toller Greatsword" width="150"> <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/mist_spear.png" alt="The Mistwalker Spear" width="150"> <img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/salt_fang.png" alt="The Salt Fang" width="150">
 
 | Weapon | Swing | Damage | Attacks per second | Reach |
 | --- | --- | --- | --- | --- |
@@ -48,15 +48,15 @@ Damage is the tooltip value (including the 1 point of a bare hand).
 
 ## Special weapons
 
-The Snuffer's Hook, the Mist-Lantern Staff, the Tide-Bell Maul, the Bell Clapper and the Rust Rim only answer a hunter who meets their requirements. Short of them, the weapon hits at half strength, swings slowly and gives no heavy blow; its tooltip lists the requirements, green when met and red when not.
+The Gloamkeeper's Hook, the Mist-Lantern Staff, the Tide-Bell Maul, the Bell Clapper and the Rust Rim only answer a hunter who meets their requirements. Short of them, the weapon hits at half strength, swings slowly and gives no heavy blow; its tooltip lists the requirements, green when met and red when not.
 
 | Weapon | Branch | Requires | Special heavy blow | Found |
 | --- | --- | --- | --- | --- |
-| Snuffer's Hook | Scythe (8 damage) | The Snuffer brought down, strength 3 | After the reap, the farthest foe it caught is hooked to your feet and its attack broken off | Dropped by the Snuffer |
+| Gloamkeeper's Hook | Scythe (8 damage) | The Gloamkeeper brought down, strength 3 | After the reap, the farthest foe it caught is hooked to your feet and its attack broken off | Dropped by the Gloamkeeper |
 | Mist-Lantern Staff | Spear (6 damage) | Intellect 4 | The lantern bursts ahead: everything within 3.5 blocks is hurt and set alight, for (6 + intellect) × (1 + the charge) | `..L` / `.#.` / `#..` (L soul lantern) |
 | Tide-Bell Maul | Hammer (13 damage) | Strength 5, constitution 3 | The bell tolls: everything within 4.5 blocks all around is thrown up | `IBI` / `.#.` / `.#.` (I iron block, B bell) |
-| Bell Clapper | Hammer (11 damage) | The Sunken Bell brought down, strength 4 | Rung back: a full blow rings out all round and breaks off every windup within 6 blocks, struck or not | Dropped by the Sunken Bell |
-| Rust Rim | Greatsword (12 damage) | The Rust Wheel brought down, constitution 4 | Rolling on: a full blow rolls you on some six blocks, running over everything in the path (six tenths of the blow each) and throwing it aside; a wall stops you, dazed for two seconds | Dropped by the Rust Wheel |
+| Bell Clapper | Hammer (11 damage) | The Drowned Toller brought down, strength 4 | Rung back: a full blow rings out all round and breaks off every windup within 6 blocks, struck or not | Dropped by the Drowned Toller |
+| Rust Rim | Greatsword (12 damage) | The Wheelbound brought down, constitution 4 | Rolling on: a full blow rolls you on some six blocks, running over everything in the path (six tenths of the blow each) and throwing it aside; a wall stops you, dazed for two seconds | Dropped by the Wheelbound |
 
 How the three keepers fight is under [Lamp keepers](Lamp-keepers).
 

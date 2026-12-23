@@ -1,6 +1,6 @@
 <sub>[中文](入門) · English</sub>
 
-What to know before your first walk onto the fog shore: installing, what became of the two editions, what to do when you wake, playing with friends, and the controls.
+What to know before your first walk onto the Mist Shore: installing, what became of the two editions, what to do when you wake, playing with friends, and the controls.
 
 ## Installing
 
@@ -44,7 +44,7 @@ The content level, the acoustics and the other options are in Mistinn Settings o
 Rust Anchor Station drops its hunters into the forbidden zone from beyond the edge. Where you wake is a hunter drop station, long since wrecked or built by someone in the station's likeness; see [Places](Places#hunter-drop-stations).
 
 - **The Hunter's Guide**: placed in your hotbar the first time you join; `B` opens it too. Sixty-eight pages on the world, the mission, the rules and what you hunt, with the stats, the skill tree, the recipes, supply, the bestiary and the achievements.
-- **Salt**: the shore's currency. A hostile creature gives salt equal to its maximum health; others give a fifth (at least 1), and an elite that again for each of its affixes. Salt found in structures is worth 10 each when used. The salt you carry turns to residue when you die; see [Combat](Combat#death-and-the-end-of-the-mission).
+- **Salt**: the shore's currency. A hostile creature gives salt equal to its maximum health; others give a fifth (at least 1), and an elite that again for each of its affixes. Salt found in structures is worth 10 each when used. The salt you carry is left in a grave when you die; see [Combat](Combat#death-and-the-end-of-the-mission).
 - **Golden bells**: ring one and it is where you come back, and your body is restored; see [Combat](Combat#golden-bells).
 
 ## The map and the way home
@@ -147,7 +147,7 @@ Taiwanese Traditional Chinese, British English and Japanese, each written and po
 | `J` | Toggle the first-person swing view |
 | `V` | Change your voice (a man's, a girl's, none) |
 | Use a golden bell | Ring it to set your respawn point and be restored |
-| Right-click a gravestone | Take back the salt and things in the residue |
+| Right-click a gravestone | Take back your salt and things |
 | Right-click a lamp stand | Light it |
 | Use a drop station radio | Mend it with 4 redstone; in the story, hand in the Rust God's salt block |
 
@@ -163,7 +163,7 @@ Taiwanese Traditional Chinese, British English and Japanese, each written and po
 | Right-click | Take half; while carrying, put one down |
 | Click a different item while carrying | Swap the two |
 | Double-click | Gather the same item from the grid and the hotbar into one stack (not the safe box) |
-| The Sort button (by the backpack's and rig's titles) | Stacks of a kind merged, the largest laid first; if it all would not fit again, nothing moves |
+| The Sort button (by the backpack's and rig's titles) | Stacks matching items and places the biggest first. If it wouldn't all fit, nothing moves |
 | `Q` over an item | Throw one; `Ctrl`+`Q` the whole stack |
 | Number keys, `F` over a cell | Swap with that hotbar slot or the offhand |
 | Shift-click | Grid item: into the open chest, armour onto the body, else to the hotbar; chest item: the hotbar first, then the grid; hotbar item: into the grid, a backpack or rig put on |
