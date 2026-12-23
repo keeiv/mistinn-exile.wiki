@@ -111,10 +111,10 @@ The goggles, the detector and the mouth plate are under [Armour and tiers](Armou
 
 The guide's Supply tab orders from the anchor station for salt; click once to choose and again to order:
 
-tourniquets, a splint, painkillers, a potent injector, a surgery kit, paper cartridges, salt bombs, flares, a bell lure, a ring smoke, tier III armour and helmet repair kits and the night-vision goggles, 50 to 600 salt each.
+tourniquets, a splint, an iron limb, painkillers, a potent injector, a surgery kit, paper cartridges, salt bombs, flares, a bell lure, a ring smoke, flashbangs, tier III armour and helmet repair kits, the mouth armour plate and the night-vision goggles, 50 to 600 salt each.
 
-- One order at a time. Half a minute to a minute later a barrel comes down trailing smoke and fire on open ground 8 to 16 blocks from the hunter.
-- The minimap marks it until it is emptied or for two minutes.
+- A barrel holds up to three things, and more can be added until it starts to fall. Half a minute to a minute later a barrel comes down trailing smoke and fire on open ground 8 to 16 blocks from the hunter.
+- The minimap marks it until it is emptied or for ten minutes.
 - Where there is no room to stand it, what it held lands loose instead, and nothing is ever built over.
 - The landing is heard 32 blocks off, and whatever is near comes to look.
 

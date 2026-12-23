@@ -105,13 +105,16 @@ The Rust Wheel is the great brine wheel itself, still turning: an iron-shod rim 
 
 ## Head-On
 
-An optional choice for a new singleplayer world, made for practice and nothing else. Pick one of the story's keepers from the list on the left, with its portrait and emblem on the right; press Enter, watch the opening (Esc skips it) and fight.
+An optional choice for a new singleplayer world, made for practice and nothing else. You come to **Godfire Village** in the hills, free to walk about and talk.
 
-- The kit is laid out afresh for every fight: the anchor blade in hand, the bell greatsword, mist spear, salt fang, potent injectors, painkillers, flashbangs, ring smoke grenades and cooked beef on the hotbar, tourniquets, splints, a surgery kit and an armour repair kit in the rig, used from the quick-use wheel (hold `R`; with the smallest rigs the tourniquets go to a pocket and the repair kit to the pack).
-- Win or fall, you are back at the list, whole again.
-- Nothing is recorded, and no achievements, bestiary entries or salt are earned.
+- **Who to ask**: Qing, by the hunt board in the square, has eleven **veteran** beasts to send you after; Ting, in the hall, keeps the story's own opponents.
+- **How hard**: Trial, Spar, Nightmare or Veteran. 3412 gives no trials, and meets you as a Veteran only after five fights.
+- **The kit**: choose the four weapons, the four pouches and the gear you carry; whatever you leave is laid out by the village. Tourniquets, splints, the surgery kit and the armour repair kit are packed in the rig, a hold of `R` away; the skytow case is on your belt, both bugs home.
+- **The fight**: six strokes of the drum see you out, and after the opening (Esc skips it) the fight is on. Each opponent remembers every fight it has had with you.
+- **A loss is not a death**: press Enter while the result shows and you face the same opponent again at once; leave it and you are back in the village, whole.
+- **The reward**: no achievements, bestiary entries or salt are earned here. A win is paid in **tallies**, spent at the store by the gate on goods the porter carries to another world of yours.
 
-The opponents so far, each with a score of its own:
+The story's opponents, each with a score of its own:
 
 - **The Snuffer**: lamp oil carried to the lamp room at sea, and the lamp dies as it is being filled.
 - **The Sunken Bell**: a new bell rope carried up the fog-bell station, and the bell tolls before the rope is tied.

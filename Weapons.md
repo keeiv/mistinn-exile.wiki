@@ -16,7 +16,7 @@ Six branches (blade, greatsword, spear, dagger, hammer, scythe) in five material
 | Greatsword | Raised over the shoulder, then brought down | 0.7 | 3.5 | 1×4 | `.XX` / `.XX` / `#..` |
 | Spear | Draw back, then thrust | 1.1 | 4 | 1×4 | `..X` / `.#X` / `#..` |
 | Dagger | Two crossing cuts in one swing | 2.6 | 2.6 | 1×2 | `X` / `#` |
-| Hammer | Wound up at the side, then swept across; extra knockback | 0.8 | 3 | 2×3 | `XXX` / `XXX` / `.#.` |
+| Hammer | Wound up at the side, then swept across; extra knockback | 0.8 | 3 | 2×3 | `XXX` / `X#X` / `.#.` |
 | Scythe | Two-handed, reaped up from lower left to upper right | 1.0 | 3.8 | 2×4 | `XXX` / `..#` / `.#.` |
 
 The material sets damage, durability and tier:
@@ -26,8 +26,8 @@ The material sets damage, durability and tier:
 | Wood | N | 59 | 4 | 7 | 4.5 | 2.5 | 6 | 5.5 |
 | Stone | N | 131 | 5 | 8 | 5.5 | 3.5 | 7 | 6.5 |
 | Iron | I | 250 | 6 | 9 | 6.5 | 4.5 | 8 | 7.5 |
-| Diamond | IV | 1561 | 7 | 10 | 7.5 | 5.5 | 9 | 8.5 |
-| Netherite | V | 2031 | 8 | 11 | 8.5 | 6.5 | 10 | 9.5 |
+| Diamond | IV | 1561 | 7 | 11 | 8 | 5.25 | 9.5 | 9 |
+| Netherite | V | 2031 | 8 | 13 | 9.5 | 6 | 11 | 10.5 |
 
 Materials match vanilla tools (any planks, cobblestone-like stones, iron ingots, diamonds); netherite weapons are upgraded from diamond ones at a smithing table.
 

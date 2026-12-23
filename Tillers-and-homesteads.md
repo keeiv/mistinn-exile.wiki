@@ -50,7 +50,7 @@ Talk to them at dusk or at night and they speak of the day's end.
 Once its hub wakes, the homestead works (guide page 51).
 
 - **Refinery**: use it with crystal grit in hand (or empty-handed to load all you carry), up to 32; every 8 grit becomes a crystal core in about two minutes. The cores (up to 8) are taken by using it empty-handed. Its stack smokes while it works.
-- **Workshop bench**: hold worn gear and use the bench to mend it whole for crystal grit, more the more worn it is (6 at the most).
+- **Workshop bench**: hold worn gear and use the bench to mend it whole for crystal grit, more the more worn it is (6, 8, 12 or 16 at the most, by tier).
 
 ## Homestead defence
 
@@ -75,7 +75,7 @@ Give a woken hub more crystal cores and its homestead grows three steps. An empt
 
 A crouching hunter does not wake a lizard lying still until within 1.5 blocks (7 standing).
 
-**Taming**: use crystal grit on one lying still. One is spent, and one time in three it is tamed; otherwise the pack springs. A hunter may keep 3.
+**Taming**: use crystal grit on one lying still. One is spent, and the first time it is tamed one time in three, otherwise the pack springs; each refusal adds a third, so the third always takes. A hunter may keep 3.
 
 **While it keeps with you**:
 
@@ -105,7 +105,7 @@ The elder of a woken homestead has work for hunters (story and free worlds). Rig
 
 - One at a time, within three days; letting one go costs nothing, and death does not lose it.
 - Once taken it shows under the objective in the top-left corner.
-- Done, it pays salt (a hunt or a guard a crystal core too), and the tillers of the whole world trust the hunters one more.
+- Done, it pays salt (a guard, or a hunt for drakes or a crown elder, crystal cores too), and the tillers of the whole world trust the hunters one more.
 - From trust 2 the elder also sells crystal cores, tier V gear and flares.
 - If the elder falls, a warden or another tiller keeps the board.
 - Settlements not yet woken, the Path of Longing and the training ground give none.

@@ -146,7 +146,7 @@ Up to two, on the shallows in the fog round the lighthouse, by the water where t
 
 - **Kind**: Common
 - **What it is**: They rob anyone, each other included.
-- **Weakness**: Lead them onto someone else's ground and let them fight it out.
+- **Weakness**: Lead them onto [someone else's ground](Places#whose-ground-it-is) and let them fight it out.
 - **Tell**: The archer stands still to aim. Move.
 
 <br clear="right">

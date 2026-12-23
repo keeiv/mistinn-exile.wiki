@@ -37,12 +37,12 @@ Stamina is 100 at most, 3 more per point of constitution. Swings (misses too), s
 
 | Weapon | Stamina per swing |
 | --- | --- |
-| Dagger | 7 |
+| Dagger | 10 |
 | Blade | 11 |
-| Spear | 13 |
-| Scythe | 15 |
-| Greatsword | 22 |
-| Hammer | 24 |
+| Spear | 12 |
+| Scythe | 14 |
+| Greatsword | 19 |
+| Hammer | 20 |
 | Anything else | 4 |
 
 ## Rolls and dives
@@ -129,6 +129,6 @@ Each bell cools for an hour of real time for each hunter apart, so teammates nee
 
 When you fall, all the salt you carry becomes residue, and everything else you carry (gear, hotbar, pockets, chest rig and backpack; not the safe box) goes into the same gravestone instead of onto the ground; right-click it to take it all back.
 
-Fall again first and the old residue fades: the salt is lost and the things spill where the stone stood.
+Fall again first and most of the old residue fades: half of its salt follows you to the new stone on Easy, a quarter on Normal and none in a Rust Anchor world. The things stay in the old stone; right-click it and they fall at your feet.
 
 The gravestone rises as the body turns to smoke. If something was put down on that spot in the meantime, it rises nearby instead and the minimap mark follows.

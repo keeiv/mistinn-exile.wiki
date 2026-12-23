@@ -43,7 +43,7 @@ The content level, the acoustics and the other options are in Mistinn Settings o
 
 Rust Anchor Station drops its hunters into the forbidden zone from beyond the edge. Where you wake is a hunter drop station, long since wrecked or built by someone in the station's likeness; see [Places](Places#hunter-drop-stations).
 
-- **The Hunter's Guide**: placed in your hotbar the first time you join; `B` opens it too. Fifty-seven pages on the world, the mission, the rules and what you hunt, with the stats, the skill tree, the recipes, supply, the bestiary and the achievements.
+- **The Hunter's Guide**: placed in your hotbar the first time you join; `B` opens it too. Sixty-eight pages on the world, the mission, the rules and what you hunt, with the stats, the skill tree, the recipes, supply, the bestiary and the achievements.
 - **Salt**: the shore's currency. A hostile creature gives salt equal to its maximum health; others give a fifth (at least 1), and an elite that again for each of its affixes. Salt found in structures is worth 10 each when used. The salt you carry turns to residue when you die; see [Combat](Combat#death-and-the-end-of-the-mission).
 - **Golden bells**: ring one and it is where you come back, and your body is restored; see [Combat](Combat#golden-bells).
 

@@ -71,6 +71,24 @@ By night on the shore, pirates may row in and land: two or three boarders and a 
 
 ## What the world does on its own
 
+### Whose ground it is
+
+Five powers fight over the land beyond the fog: the Riftborn, bandits, villagers, illagers and the Rust Anchor Station. The land is parted into squares of 128 blocks, and the map shows in colour who holds each; walk onto somebody's ground and the screen says so. Their people are about from a world's second day.
+
+- **Bands**: three or four people, one about every three minutes, coming from thirty-odd blocks off. You hear them before you see them: a hound, a horn, the village bell, a raid horn or a radio. They walk about for three minutes and go. Near your bed or homestead they only pass by.
+- **Fights**: out in the open, two sides meet twenty or thirty blocks from you about every seven minutes. They look to each other first; leave them be and they leave you be. Whoever wins takes the ground, or holds it more firmly.
+- **Rout**: a band with a third of its people left turns and runs. The Riftborn never do, nor does a village's watch.
+- **Lending a hand**: strike the enemies of the militia or the station's patrol, and if they win they leave you something for it: emeralds and bread, or a tourniquet and a splint.
+- **Villages**: a village with people in it is the villagers' from end to end and cannot be taken; two to four militia keep watch in it. Only with everyone gone is it nobody's, and it is a village again once somebody moves back.
+
+### Camps
+
+About one in three of the squares held by bandits, illagers or the station has a camp on it: tents, a fire, a barrel, and three or four people who keep it. Camps go up only on level ground as the land made it, sixty blocks or more from you, and never beside a village, a bed or a homestead.
+
+- A camp you have come upon is a tent on the map in its keepers' colour, grey once it is empty.
+- Drive them off and the fire goes out, and what is in the barrel is yours. After three days whoever holds the ground moves in again, with something for the empty barrel.
+- Break up the fire and the camp is no more.
+
 ### Fog tide
 
 From a world's third night on, each night has about a 15% chance (10% on Easy, 25% at Rust Anchor): a bell tolls far off and the fog rolls in on every side and stays all night, the world ending twenty or thirty blocks off.
@@ -86,7 +104,7 @@ From a world's second day, about a third of mornings bring a bounty: an elite of
 
 - The chat gives the way and the distance, and the minimap marks it with a red cross.
 - It shows when a hunter comes within 48 blocks.
-- Its killer is paid 800 salt and every hunter within 32 blocks 400, and it leaves a piece of tier III or IV gear.
+- A hunter alone is paid 800 salt for it; those who bring it down together (having struck it, or standing within 32 blocks) share a larger sum: 600 each for two, 533 each for three. It also leaves a piece of tier III or IV gear.
 - Unclaimed, it is withdrawn after three days.
 
 ## Nether reactor

@@ -1,8 +1,8 @@
 <sub>[中文](成就) · English</sub>
 
-The seventy-four achievements and their tabs.
+The eighty-five achievements and their tabs.
 
-Seventy-four of them (five hidden), from the first hunt, a monster down with each of the six branches and three hit by one heavy blow, to bringing down the Snuffer, the Sunken Bell and the Rust Wheel, taking a pirate ship, holding the shore, bringing down an elite of three affixes, the story's two endings, the salt vein in the Nether and the anchor chain in the End, the end of the Path of Longing, and every step of An Epic Written.
+Eighty-five of them (five hidden), from the first hunt, a monster down with each of the six branches and three hit by one heavy blow, to bringing down the Snuffer, the Sunken Bell and the Rust Wheel, taking a pirate ship, holding the shore, bringing down an elite of three affixes, the story's two endings, the salt vein in the Nether and the anchor chain in the End, the end of the Path of Longing, and every step of An Epic Written.
 
 ## Where to find them
 
@@ -84,6 +84,8 @@ The fog sea, the sky rifts and the Terra highland.
 | Made It Out | Get out of an expedition alive for the first time | 200 |
 | The Sky Lens | Get out of an expedition carrying Shi-da's sky lens | 500 |
 | Relic | Show an elder a relic brought home from an expedition | 300 |
+| What the Forebears Left | Show an elder the relic of every expedition's ground | 800 |
+| Under the Tear | Bring down the Child of the Rift on Shi-da's observatory | 1000 |
 | Shatter | Bring down a crystal drake | 400 |
 | The Crown | Bring down a crown elder | 1000 |
 | Homestead | Wake the hub of a crystal tillers' settlement | 500 |
@@ -107,6 +109,10 @@ The creatures of the fog and the shallows; see the [Bestiary](Bestiary#the-fog-s
 | Not a Sound | Bring down a mist heron before it can cry | 200 |
 | Seen Through | Strike a salt mimic before it stirs | 200 |
 | Chain Cut | Bring down a rust jelly while its tendrils hold you | 300 |
+| One More Game | Play a game on the salt board until it is decided | – |
+| Whole as Pressed | Win a game on the salt board without your piece crumbling once | – |
+| Under One Lamp | Win a game on the salt board sat on one side with another hunter | – |
+| Across the Board | Win a game on the salt board against a hunter sat across from you | – |
 
 ## Path of Longing
 
@@ -118,6 +124,7 @@ Only in a world of the Path of Longing, or for a hunter who has walked it.
 | Xirang | Walk the Path of Longing to the sea with no one fallen on the way | 3000 |
 | The Land | Reach the sea on the Path of Longing over some of the fallen (its words weigh how many) | 1500 |
 | Twelve Slain | Let all twelve of the settlement fall on the Path of Longing. Having fun? | 12 |
+| Thirteen Slain | Hidden; how it is earned is not told | – |
 | Taken Up | Take up a fallen tiller's strength | 300 |
 | Back to the Fields | Hidden and two-sided; how it is earned is not told | – |
 

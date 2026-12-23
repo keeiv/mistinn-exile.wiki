@@ -32,7 +32,7 @@ The safe box grows to 3x3 (2x2 otherwise); see [Grid inventory](Grid-inventory).
 
 ### Station food only
 
-- Vanilla food turns into red-named Damp Food the moment it is in your hands; each one eaten takes a drumstick off the hunger bar for good, down to four, and the lost ones are drawn mouldy. Cake cannot be eaten.
+- Vanilla food turns into red-named Damp Food the moment it is in your hands; each one eaten takes a drumstick off the hunger bar, down to four, and the lost ones are drawn mouldy; a night slept through brings one back. Cake cannot be eaten.
 - Animals and catches drop pig, beef and mutton fat, sinew, chicken scraps and fish offal instead; cook them, or make hardtack, kelp cake, drippings porridge, bone broth, offal soup and mushroom mash.
 - Crates hold ration biscuits and rusted cans.
 

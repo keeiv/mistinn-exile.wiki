@@ -146,14 +146,14 @@ The game the people of the inn play by the hearth, with pieces pressed from salt
 
 - Everything you carry is kept for you when you sit down, and handed back as it was when you get up.
 - Falling on the board is not dying, only crumbling, and you are pressed again in your own court a moment later.
-- Nothing on the board counts towards achievements, the bestiary or the salt you carry outside.
+- The board has four achievements of its own; nothing else on it counts towards achievements, the bestiary or the salt you carry outside.
 
 ### The board
 
 The board is a map of its own, Lamp to the south and Bell to the north, with five roads to the other side's seat.
 
 - Each road has an outer and an inner post, and a court post stands at each way into a court. Every so often a handful of salt pawns sets out along each road from both ends.
-- A road's outer and inner posts must fall before its court post can be struck, and the court post before the seat.
+- Once a road's outer and inner posts have both fallen, the court posts and the seat can all be struck.
 - The side that puts the other's seat out first wins.
 - The red ring is how far a post of the other side reaches, and with none of your pawns inside it the post strikes you.
 - Hold a salt well east or west alone for a few seconds and your whole side earns more salt every second.

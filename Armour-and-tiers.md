@@ -75,7 +75,7 @@ Over the last 20 seconds sight comes back. It looks the same with or without a s
 
 A headset of the natives' survey gear, worn over the upper face (no armour). Found in the laboratory of the research ships on the Mistmirror Lakes.
 
-Right-click with an empty hand at nothing that answers and you reach up and touch it: for 4 minutes the iron, gold, lapis, redstone, emerald, diamond, crystal vein ore and ancient debris within 24 blocks are outlined along their edges, each kind in its own colour, through stone, until dug. It rests 5 minutes between touches and has 5 uses.
+Right-click with an empty hand at nothing that answers and you reach up and touch it: for 4 minutes the iron, gold, lapis, redstone, emerald, diamond, crystal vein ore and ancient debris within 24 blocks are outlined along their edges, each kind in its own colour, through stone, until dug. It rests 5 minutes between touches and has 5 uses to a charge; once spent it goes dark until a homestead's workshop bench charges it with grit.
 
 ### Mouth armour plate
 
