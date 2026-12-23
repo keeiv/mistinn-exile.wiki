@@ -12,7 +12,7 @@ Even at a lower content level, some horror elements and heavy storytelling remai
 
 ## Other settings
 
-- **Swing Camera**: The camera turns with the body as a weapon swings.
+- **Swing Camera**: The camera moves with the body: swinging a weapon, running, landing, being struck, the ground shaking. Turn it off if it makes you dizzy; a roll then only nods the view a little.
 - **Acoustics**: Sound rings in caves and rooms, comes dull through walls, and finds its way round doorways and corners.
 - **Carried Light**: A lantern, torch or flare in the hand lights the ground round it and moves with you; so does one in a creature's hand. Stands aside while a shader pack is in use.
 - **Pressure**: When something hunts you, you hear your heart and the edges of the view close in; hunted hard, the world sounds dull.
