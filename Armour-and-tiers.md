@@ -122,6 +122,7 @@ Beside each tier's standard issue there are two lines. Light gear stops less and
 - **Noise and breath**: noise multiplies how far every action carries (never below half); stamina recovery multiplies how fast it comes back (never below two fifths); the helmet, armour, rig and pack add up. How noise reaches the creatures is under [Places](Places#sound-and-light).
 - **Whole sets**: the light helmet, armour and pack of one tier make you 15% quieter again with stamina recovering 10% faster again; the heavy helmet, armour, rig and pack of one tier make wounds and broken bones a quarter rarer.
 - **Where they come from**: all are crafted from their tier's material (the light line with string and wool, the heavy with iron or a chest) and turn up in structure chests as often as the standard issue; what a keeper leaves may be of any line, and an elite brought down leaves a piece of tier I to III (by its affixes) a quarter of the time.
+- **Against what you have on**: point at another piece of gear or another weapon and its tooltip lists how much more or less it gives than the one you are wearing or holding.
 
 ## Hide linings
 
