@@ -54,6 +54,14 @@ Looking down through your own eyes, the straps over the shoulders stay out of th
 
 Backpacks and rigs never go into the pockets, a backpack, a rig or the safe box: wear them, keep them on the hotbar or leave them in a chest. Any an old save keeps inside are taken out when you arrive or put a bag on, onto the hotbar or at your feet.
 
+A backpack or rig with things in it goes into no shulker box and no bundle either, by hand or by hopper; an empty one does.
+
+## Alongside other screens
+
+- Shift-clicking what you have crafted, smelted or traded for sends it on into the pockets, the backpack and the rig once the hotbar is full.
+- Picking a trade from a villager's list pays for it out of your packs; pick another and what lay there goes back.
+- Picking the block you look at (middle click) brings it out of the packs into your hand, and what you held goes in.
+
 ## How many cells things take
 
 An item takes cells by what it is and how big:
