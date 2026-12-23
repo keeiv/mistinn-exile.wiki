@@ -13,7 +13,7 @@ Every blow has four beats: the wind-up strains harder towards its end and the ar
 
 With a weapon in hand, **hold use** to charge (a gauge appears under the crosshair) and **let go** to strike.
 
-- A heavy blow hits everything in its reach, not only what the crosshair is on.
+- A heavy blow hits everything in its reach, not only what the crosshair is on. Villagers, the militia, the tillers and the station's people are passed over, unless there is no one else and you look straight at one; beasts you or your team keep, and the one you ride, are never struck. The sweep of an ordinary sword swing keeps to the same rule.
 - It deals the weapon's damage × (1 + the charge), and 4% more per point of strength.
 - At a full charge a bell chimes, and the blow breaks off the attack a creature it hits was winding up.
 - Let go under 30% and nothing happens.

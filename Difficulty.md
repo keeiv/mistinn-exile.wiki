@@ -47,7 +47,7 @@ All twenty foods exist on every difficulty; see [Items](Items#food).
 
 - A destroyed arm or leg struck hard again, a blow that goes clean through, or a limb left to rot under a tourniquet may be lost for good, until death.
 - A lost leg takes the sprint, the jump, the roll and the slide; with both gone you crawl.
-- Without your working arm you cannot dig or strike; a lost hand holds nothing, and two-handed things cannot be used.
+- Without your working arm you cannot dig or strike; a lost hand holds nothing, and two-handed things cannot be used. Doors, chests and levers still open to you, and the hand that is left still sets things down.
 
 How limbs are hurt is under [Combat](Combat#body-parts).
 
