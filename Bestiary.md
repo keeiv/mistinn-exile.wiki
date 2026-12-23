@@ -897,4 +897,5 @@ Zombies of every kind, skeletons of every kind, spiders, endermen and wither ske
 | Warchief | Once it is after a hunter, its kind within 12 blocks go faster and hit harder, and those with no quarry join in |
 
 - While an elite is fighting you (or you it), hunters within 24 blocks see its golden bar at the top of the screen.
+- An elite that turns into another monster in water or in the cold is the same elite still, with its affixes, its wounds and its name.
 - An elite pays (its affixes + 1) times its kind's salt, counting the extra life; brought down by a hunter, each affix has a 60% chance to leave something: salt, a tourniquet, a splint, painkillers, now and then a surgery kit or a potent injector.

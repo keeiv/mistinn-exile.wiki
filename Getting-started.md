@@ -134,8 +134,9 @@ Taiwanese Traditional Chinese, British English and Japanese, each written and po
 | Left Alt | Roll or dive, depending on leg injuries and painkillers |
 | `Z` | Guard with a weapon in hand; a blow just as it comes up is parried |
 | Hold use with a weapon | Charge; let go for a heavy blow |
+| Tap use with a weapon | Use what the other hand holds: place a torch or a block, throw a snowball or an ender pearl |
 | Crouch while running | Slide (once learned) |
-| Hold `R` | Quick-use wheel: food, medicine and repair kits in the pockets and rig, used where they lie; move the mouse to pick, let go to use, or bring it back to the middle and let go to put it away; keep walking |
+| Hold `R` | Quick-use wheel: food, medicine and repair kits in the pockets and rig, used where they lie; move the mouse to pick, let go or left-click to use; right-click, or bring it back to the middle and let go, to put it away; keep walking |
 | `G` | Mark what is under the crosshair (a place, a creature or a thing) for the whole team |
 | Hold `F` (by a downed teammate) | Bring them back where they lie, ten seconds |
 | `H` (by a downed teammate) | Drag them along while bringing them back, ten seconds; `H` again lets go |

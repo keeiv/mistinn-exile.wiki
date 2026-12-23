@@ -99,6 +99,8 @@ Things answer one another, so think before you use them:
 - A flash scorches a detector's plate, so the ores it showed go and it shows nothing for a minute.
 - A salt bomb smothers a flare burning within 4 blocks.
 - A target frozen stiff shatters under a blast arrow, hurt the more and thawed, and takes half again from a shock arrow.
+- What is made of cold does not freeze: frost beasts such as the Frostmane, rime hermits and strays; nor does a hunter in leather.
+- A dispenser throws all of these, and they go off where they land.
 - Heavy body armour carries the transit station's surges half again as hard.
 - Behind a mouth armour plate stamina comes back a tenth slower.
 

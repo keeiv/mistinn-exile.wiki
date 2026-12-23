@@ -19,6 +19,8 @@ With a weapon in hand, **hold use** to charge (a gauge appears under the crossha
 - Let go under 30% and nothing happens.
 - You walk slowly and cannot sprint while charging, and stamina does not come back; letting go costs the swing's stamina × (1 + the charge) and 2 durability.
 - Speed makes the charge quicker.
+- Knockback on the weapon counts, and your wolves go for what a heavy blow strikes.
+- **Tap use** instead and the other hand does its work: a torch or a block is placed, a snowball or an ender pearl thrown. Food and bows, which are held, are used as ever.
 
 | Branch | Full charge | Heavy blow |
 | --- | --- | --- |
@@ -56,6 +58,8 @@ With a weapon in hand, press `Z` to bring it across your body for 0.6 seconds, f
 - **Parry**: a melee blow from in front within the first 0.25 seconds is parried. Nothing is taken, the attacker staggers for a second and a half and is pushed back, 18 stamina comes back and the view jolts.
 - Later in the guard only half is stopped.
 - Blows from behind, arrows and blasts get through.
+- A thrust from a spear can be guarded and parried like any blow.
+- Guard with a shield up and the shield goes down for the weapon; keep use held and it comes back up by itself afterwards.
 - A boss's blows, such as a keeper's, the crown elder's or the rift herald's, are never stopped whole: three tenths still land through a parry. But a parry counts against a keeper as a full heavy blow, so three in a row throw it off balance as well.
 
 Guarding is on page 54 of the guide.
@@ -72,10 +76,11 @@ Hearts are replaced by six parts (head, torso, both arms, both legs), 80 health 
 | Left and right leg | 80 each | Leggings and boots |
 
 - **Death**: any three parts destroyed. Damage to a destroyed part spreads, weakened, over the others, so you cannot become unkillable.
-- **Where hits land**: by height and direction. High from the front is the face, from behind the crown; the middle is the torso or the arm on that side; low is the leg on that side. Falls land on both legs, drowning and starving on the torso, fire and explosions over the whole body.
+- **Where hits land**: by height and direction. High from the front is the face, from behind the crown; the middle is the torso or the arm on that side; low is the leg on that side. Falls land on both legs, starving on the torso, fire and explosions over the whole body. Drowning, and being buried in a wall, take the torso, then the head, then the limbs, one after another, and kill in about twenty seconds. Poison wears the body down to its last breath and never kills.
 - **Recovery**: living parts that are no longer losing blood mend slowly while your food is at 6 or more. Potions and golden apples mend the most hurt living parts first. A surgery kit brings back one destroyed part at a time.
 - **Destroyed parts**: legs slow you and cut your jump; arms weaken blows, attack speed and mining; the torso makes you hungry faster; the head darkens the edges of your view.
 - **HUD**: a small figure where the hearts were, each part green to red by its health; a bleeding part flashes red, a broken one shows a crack, and tourniquets and splints show too. The inventory lists each part's wounds and the time left on them.
+- **Others can tell**: a hunter limps on a bad leg and stands off it; a hurt arm lets its weapon hang, or is held in against the ribs when empty; a badly hurt chest is hunched over and breathes hard, and a badly hurt head hangs and wanders. Painkillers hide all of it until they wear off.
 - **Where a blow came from**: hit by a creature, an arrow or a blast, a red arc lights round the crosshair on the side it came from and fades within a second and a half; a fall, fire or hunger, which come from nowhere in particular, show nothing.
 
 ### Bleeding and broken bones
@@ -97,6 +102,8 @@ In first person you have a body: look down and there is your chest, your legs wa
 - **The hand that holds it**: the work is done by the body's own arms, raised from its shoulders, fist closed on the grip of what it holds; a swing, a heavy blow, a drawn bow, a pick at work or food brought up is those hands moving the thing. No second pair of hands floats in front of the eye, and the body never loses its arms. While the hands work the body steps up under the eye and turns square to where you look, so they reach far enough. Each of the six weapon branches has its own swing, the hand stays in sight all the way through it, and a left-handed hunter sees it mirrored.
 - **The view moves with the body**: it rocks from foot to foot at a walk and harder at a sprint; a landing dips it, harder from higher. Below 35% stamina it heaves with your breath.
 - **Running looks like running**: at a sprint the body leans in and the arms pump, in the same stride the view rocks to. A hand with a weapon in it pumps less.
+- **Every branch is carried its own way**, standing, running, crouched, swimming, gliding or in the saddle, and drawn from the back or the hip when you change to it.
+- **Hands do what they are at**: they take the rungs of a ladder and the oars of a boat, and bring food and drink to the mouth; the body moves with a jump, a fall and a landing.
 - **Treatment with your own hands**: to inject, tie a tourniquet, splint or operate, the body's own hands come up in front of the eye: one holds the tool and the other forearm is held out for it to work on, so the hand with the needle never works on its own arm. The injector is drawn back and driven into the forearm near the wrist, the tourniquet slipped over the hand, pulled up the forearm and wrenched tight, the splint laid along the forearm, the stitches put in one after another; pills are tipped to the mouth with one hand and the head thrown back. Whatever the other hand held is put away meanwhile and taken up again after; left-handed, the sides swap. Armour and helmet repair are still done looking down at the body, pressed beat by beat.
 - **Your own voice**: the first time you enter a world you are asked for a man's voice, a girl's, or none (you can listen first), and it stays with that hunter; `V` changes it at any time. You hear yourself struck, badly wounded, straining behind a heavy blow or a roll, out of breath, landing hard and falling; others nearby hear your cries too.
 

@@ -83,6 +83,7 @@ For bow or crossbow:
 - **Shock arrow** (a copper ingot, redstone and four arrows): does 2 more and jolts the hand, so its weapon flies out and must be picked up; great foes like the keepers keep their grip.
 - **Gilt arrow** (gilt dust and four arrows): what it strikes shines through the mist for thirty seconds and cannot be lost.
 - **Chime arrow** (a rime bell shard, no longer to be found, and four arrows): rings where it lands, and what hunts by ear within 24 blocks and is not yet on you goes there instead: a way to draw things off.
+- Power and Punch on the bow count for all five, and a dispenser shoots them with their effects.
 
 <br clear="right">
 

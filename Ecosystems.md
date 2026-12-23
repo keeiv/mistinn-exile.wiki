@@ -58,6 +58,8 @@ Twenty new blocks:
 - Four vein stone make four vein stone bricks, and four bricks four polished vein stone (or the stonecutter cuts it to either).
 - Vein stone serves as cobblestone and cobbled deepslate do for stone tools, the furnace and the brewing stand.
 - Mist pine logs make planks, and the planks everything wood makes: stairs, slabs, fences and gates, doors, trapdoors, buttons, pressure plates, signs, hanging signs, boats and chest boats; an axe strips the bark.
+- Everything of mist pine burns as fuel, and its needles, jade grass, jade fern, mist reed and the other plants can be composted.
+- Jade turf, vein soil and peat can be tilled with a hoe and trodden into paths with a shovel. Water washes the grass and reeds away.
 - Jade grass sometimes drops crystal sprouts, and sprouts planted on farmland or jade turf bear crystal grit.
 
 ### Terra's creatures
