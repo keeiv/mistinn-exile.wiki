@@ -144,7 +144,9 @@ Taiwanese Traditional Chinese, British English and Japanese, each written and po
 | `N` | Minimap zoom (1, 2 or 4 blocks per pixel) |
 | `K` | Mission journal |
 | Use the Hunter's Guide, or `B` | Open the guide: pages, stats, skills and recipes |
+| `H` | Open the Hunter's Chart: every skill on one map (beside a downed teammate it drags them instead) |
 | `J` | Toggle the first-person swing view |
+| `F7` | In a fight with No. 3412, see what they are thinking: off, code, plain words |
 | `V` | Change your voice (a man's, a girl's, none) |
 | Use a golden bell | Ring it to set your respawn point and be restored |
 | Right-click a gravestone | Take back your salt and things |
