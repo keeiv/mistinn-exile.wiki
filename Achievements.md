@@ -1,8 +1,8 @@
 <sub>[中文](成就) · English</sub>
 
-The eighty-five achievements and their tabs.
+The ninety-eight achievements and their tabs.
 
-Eighty-five of them (five hidden), from the first hunt, a monster down with each of the six branches and three hit by one heavy blow, to bringing down the Gloamkeeper, the Drowned Toller and the Wheelbound, taking a pirate ship, holding the shore, bringing down an elite of three affixes, the story's two endings, the salt vein in the Nether and the anchor chain in the End, the end of the Path of Longing, and every step of An Epic Written.
+Ninety-eight of them (five hidden), from the first hunt, a monster down with each of the six branches and three hit by one heavy blow, to bringing down the Gloamkeeper, the Drowned Toller and the Wheelbound, taking a pirate ship, holding the shore, bringing down an elite of three affixes, the story's two endings, the salt vein in the Nether and the anchor chain in the End, the end of the Path of Longing, and every step of An Epic Written.
 
 ## Where to find them
 
@@ -34,6 +34,21 @@ Weapons, footwork, stats and elites.
 | Bounty Hunter | Bring down an elite the anchor station put a bounty on | 500 |
 | Pinch of Salt | Stagger three or more monsters with one salt bomb | 200 |
 | Naturalist | Complete the bestiary | 800 |
+| Riven and Fallen | Kill a riven great beast | 300 |
+| As Bad as It Gets | Kill a great beast riven to level 10 | 1500 |
+| Measured Twice | Earn a gold crown by killing a great beast large or small enough | 300 |
+| Nothing Left to Learn | Earn all four marks against one kind of great beast | 1000 |
+| Awake in the Hand | Unbind the first step of a weapon at the stand | 300 |
+| Holding Nothing Back | Unbind all five steps of one weapon | 1500 |
+| Without Sitting Down | Bring down three great beasts in one run | 400 |
+| Until Sunrise | Bring down five great beasts in one run | 1500 |
+| Known by Name | See a writ done | 300 |
+| Good as Their Word | See ten writs done | 1500 |
+| First Timbers | Raise the first stage of a building at a Builder's Stake | 300 |
+| Topped Out | Finish all three stages of a building | 800 |
+| A Village of Hunters | Finish all four kinds of building, close to one another | 3000 |
+
+The last thirteen belong to the [late game](Late-game).
 
 ## The Mist Shore
 

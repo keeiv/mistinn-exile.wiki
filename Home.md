@@ -17,7 +17,7 @@
 
 **戰鬥與裝備**　[戰鬥](戰鬥) · [武器](武器) · [防具與品級](防具與品級) · [道具](道具) · [屬性與技能](屬性與技能) · [格子背包](格子背包)
 
-**世界**　[魔物圖鑑](魔物圖鑑) · [燈守](燈守) · [地點與建築](地點與建築) · [生態系](生態系) · [晶耕族與家園](晶耕族與家園)
+**世界**　[魔物圖鑑](魔物圖鑑) · [燈守](燈守) · [地點與建築](地點與建築) · [生態系](生態系) · [晶耕族與家園](晶耕族與家園) · [後期狩獵](後期狩獵)
 
 **故事**　[故事與模式](故事與模式) · [成就](成就) · [勘誤](勘誤)
 
@@ -40,6 +40,6 @@ The players' wiki for Mistinn: Exile, written from the game as of 1.2.5: how to 
 
 **Fighting and gear.** [Combat](Combat) · [Weapons](Weapons) · [Armour and tiers](Armour-and-tiers) · [Items](Items) · [Stats and skills](Stats-and-skills) · [Grid inventory](Grid-inventory)
 
-**The world.** [Bestiary](Bestiary) · [Lamp keepers](Lamp-keepers) · [Places](Places) · [Ecosystems](Ecosystems) · [Tillers and homesteads](Tillers-and-homesteads)
+**The world.** [Bestiary](Bestiary) · [Lamp keepers](Lamp-keepers) · [Places](Places) · [Ecosystems](Ecosystems) · [Tillers and homesteads](Tillers-and-homesteads) · [Late game](Late-game)
 
 **Stories.** [Story and modes](Story-and-modes) · [Achievements](Achievements) · [Errata](Errata)
