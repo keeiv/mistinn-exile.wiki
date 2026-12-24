@@ -31,6 +31,31 @@ With a weapon in hand, **hold use** to charge (a gauge appears under the crossha
 | Hammer | 1.2 s | A sweep across 180° in front, with heavier knockback |
 | Greatsword | 1.3 s | A chop across 50° in front, 1 block farther, and the ground shakes where it lands (half damage) |
 
+A longsword has no heavy blow, guards nothing and takes no shield beside it. It lives on one move leading to the next.
+
+### Longswords
+
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/longsword.png" alt="Four moves of the longsword: above, sheathing and the drawing cut; below, spirit cuts one and three" width="640">
+
+The scabbard hangs at the left hip (the right, if you are left-handed) and turns with it. Cuts that land build **spirit**, and right-click spends it. The gauge under the crosshair shows only while there is spirit or a move under way.
+
+| Keys | When | Move |
+| --- | --- | --- |
+| Left-click | Any time, up to three | Cuts; each that lands builds spirit |
+| Right-click | Any time, up to four | Spirit cuts one, two and three, then the **spirit whirl**; land the whirl and the edge brightens a step |
+| `Shift` + left-click (back, left or right) | Among other cuts | A cut on the way out |
+| `Z` | Among other cuts | **Foresight**: lean out of a blow and cut back. Slip one at the right moment and the spirit comes back; land the answer and right-click goes straight to the whirl |
+| `Z` | Standing | A step back that ends with the blade sheathed |
+| `Shift` + right-click | Among other cuts | Sheathe the blade, hand still on it |
+| Left-click | Sheathed | A drawing cut |
+| Right-click | Sheathed | A **drawing spirit cut**: loosed the instant a blow comes, it slips the blow and answers hard |
+| `Shift` + forward + left-click | Among other cuts, with a bright edge | A thrust; land it and you leap off the foe and **fall on it** from above, at the cost of one step |
+| `C` | Sheathed, with a bright edge and both skytows home | The same fall, hung from their silk |
+
+- **The edge**: white, yellow, red. Each step makes every cut deeper, 12% at red. Left unused it fades a step at a time, and another longsword starts from nothing.
+- **Out of spirit**: right-click still swings, but it is a light cut that leads nowhere.
+- **The off hand**: with a torch or the like in it, right-click at a block uses that first, and cuts only if there is nothing for it to do.
+
 ## Stamina
 
 Stamina is 100 at most, 3 more per point of constitution. Swings (misses too), sprinting and rolls cost it, and it starts coming back a second after you stop spending; at zero you cannot sprint or swing. A destroyed torso slows stamina recovery; destroyed legs make sprinting cost more.
@@ -40,6 +65,7 @@ Stamina is 100 at most, 3 more per point of constitution. Swings (misses too), s
 | Dagger | 10 |
 | Blade | 11 |
 | Spear | 12 |
+| Longsword (left-click cuts) | 12 |
 | Scythe | 14 |
 | Greatsword | 19 |
 | Hammer | 20 |
@@ -58,6 +84,7 @@ With a weapon in hand, press `Z` to bring it across your body for 0.6 seconds, f
 - **Parry**: a melee blow from in front within the first 0.25 seconds is parried. Nothing is taken, the attacker staggers for a second and a half and is pushed back, 18 stamina comes back and the view jolts.
 - Later in the guard only half is stopped.
 - Blows from behind, arrows and blasts get through.
+- A longsword has no guard: the same key is its foresight and its step back, under [Longswords](#longswords).
 - A thrust from a spear can be guarded and parried like any blow.
 - Guard with a shield up and the shield goes down for the weapon; keep use held and it comes back up by itself afterwards.
 - A boss's blows, such as a keeper's, the Crown Elder's or the rift herald's, are never stopped whole: three tenths still land through a parry. But a parry counts against a keeper as a full heavy blow, so three in a row throw it off balance as well.
@@ -99,7 +126,7 @@ Every kind of medicine is under [Items](Items#medicine).
 
 In first person you have a body: look down and there is your chest, your legs walking, your hands hanging at your sides with whatever they hold. They come up in front of you only to swing, charge, draw a bow, eat or dig, and sink back afterwards.
 
-- **The hand that holds it**: the work is done by the body's own arms, raised from its shoulders, fist closed on the grip of what it holds; a swing, a heavy blow, a drawn bow, a pick at work or food brought up is those hands moving the thing. No second pair of hands floats in front of the eye, and the body never loses its arms. While the hands work the body steps up under the eye and turns square to where you look, so they reach far enough. Each of the six weapon branches has its own swing, the hand stays in sight all the way through it, and a left-handed hunter sees it mirrored.
+- **The hand that holds it**: the work is done by the body's own arms, raised from its shoulders, fist closed on the grip of what it holds; a swing, a heavy blow, a drawn bow, a pick at work or food brought up is those hands moving the thing. No second pair of hands floats in front of the eye, and the body never loses its arms. While the hands work the body steps up under the eye and turns square to where you look, so they reach far enough. Each of the seven weapon branches has its own swing, the hand stays in sight all the way through it, and a left-handed hunter sees it mirrored.
 - **The view moves with the body**: it rocks from foot to foot at a walk and harder at a sprint; a landing dips it, harder from higher. Below 35% stamina it heaves with your breath.
 - **Running looks like running**: at a sprint the body leans in and the arms pump, in the same stride the view rocks to. A hand with a weapon in it pumps less.
 - **Every branch is carried its own way**, standing, running, crouched, swimming, gliding or in the saddle, and drawn from the back or the hip when you change to it.

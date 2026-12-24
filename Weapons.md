@@ -1,14 +1,14 @@
 <sub>[中文](武器) · English</sub>
 
-Six weapon families in five materials, four named weapons and five special ones, and the flintlock, the pistol and the special arrows.
+Seven weapon families in five materials, four named weapons and five special ones, and the flintlock, the pistol and the special arrows.
 
 Each weapon has vanilla-style art and a held model, its own swing and hit sounds, and its own first- and third-person swing. How to swing and charge a heavy blow is under [Combat](Combat#swings).
 
-## The six branches
+## The seven branches
 
-Six branches (blade, greatsword, spear, dagger, hammer, scythe) in five materials (wood, stone, iron, diamond, netherite), so there is something to fight with from day one. The branch sets the swing, the footprint and the feel:
+Seven branches (blade, greatsword, spear, dagger, hammer, scythe, longsword) in five materials (wood, stone, iron, diamond, netherite), so there is something to fight with from day one. The branch sets the swing, the footprint and the feel:
 
-<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/weapon_families.png" alt="An iron weapon of each branch: top row left to right blade, greatsword, spear; bottom row dagger, hammer, scythe" width="400">
+<img src="https://raw.githubusercontent.com/wiki/keeiv/mistinn-exile/images/weapon_families.png" alt="An iron weapon of each of the first six branches: top row left to right blade, greatsword, spear; bottom row dagger, hammer, scythe" width="400">
 
 | Branch | Swing | Attacks per second | Reach | Footprint | Recipe (`X` material, `#` stick, `.` empty) |
 | --- | --- | --- | --- | --- | --- |
@@ -18,16 +18,17 @@ Six branches (blade, greatsword, spear, dagger, hammer, scythe) in five material
 | Dagger | Two crossing cuts in one swing | 2.6 | 2.6 | 1×2 | `X` / `#` |
 | Hammer | Wound up at the side, then swept across; extra knockback | 0.8 | 3 | 2×3 | `XXX` / `X#X` / `.#.` |
 | Scythe | Two-handed, reaped up from lower left to upper right | 1.0 | 3.8 | 2×4 | `XXX` / `..#` / `.#.` |
+| Longsword | Three cuts on left-click; spirit moves on right-click, see [Longswords](Combat#longswords) | 1.4 | 3.5 | 1×4 | `..X` / `.XP` / `#P.` (`P` any planks, for the scabbard) |
 
 The material sets damage, durability and tier:
 
-| Material | Tier | Durability | Blade | Greatsword | Spear | Dagger | Hammer | Scythe |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Wood | N | 59 | 4 | 7 | 4.5 | 2.5 | 6 | 5.5 |
-| Stone | N | 131 | 5 | 8 | 5.5 | 3.5 | 7 | 6.5 |
-| Iron | I | 250 | 6 | 9 | 6.5 | 4.5 | 8 | 7.5 |
-| Diamond | IV | 1561 | 7 | 11 | 8 | 5.25 | 9.5 | 9 |
-| Netherite | V | 2031 | 8 | 13 | 9.5 | 6 | 11 | 10.5 |
+| Material | Tier | Durability | Blade | Greatsword | Spear | Dagger | Hammer | Scythe | Longsword |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Wood | N | 59 | 4 | 7 | 4.5 | 2.5 | 6 | 5.5 | 4 |
+| Stone | N | 131 | 5 | 8 | 5.5 | 3.5 | 7 | 6.5 | 5 |
+| Iron | I | 250 | 6 | 9 | 6.5 | 4.5 | 8 | 7.5 | 6 |
+| Diamond | IV | 1561 | 7 | 11 | 8 | 5.25 | 9.5 | 9 | 7 |
+| Netherite | V | 2031 | 8 | 13 | 9.5 | 6 | 11 | 10.5 | 8 |
 
 Materials match vanilla tools (any planks, cobblestone-like stones, iron ingots, diamonds); netherite weapons are upgraded from diamond ones at a smithing table.
 

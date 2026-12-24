@@ -2,7 +2,7 @@
 
 The ninety-eight achievements and their tabs.
 
-Ninety-eight of them (five hidden), from the first hunt, a monster down with each of the six branches and three hit by one heavy blow, to bringing down the Gloamkeeper, the Drowned Toller and the Wheelbound, taking a pirate ship, holding the shore, bringing down an elite of three affixes, the story's two endings, the salt vein in the Nether and the anchor chain in the End, the end of the Path of Longing, and every step of An Epic Written.
+Ninety-eight of them (five hidden), from the first hunt, a monster down with each of six branches and three hit by one heavy blow, to bringing down the Gloamkeeper, the Drowned Toller and the Wheelbound, taking a pirate ship, holding the shore, bringing down an elite of three affixes, the story's two endings, the salt vein in the Nether and the anchor chain in the End, the end of the Path of Longing, and every step of An Epic Written.
 
 ## Where to find them
 
@@ -19,7 +19,7 @@ Weapons, footwork, stats and elites.
 | Achievement | How | Salt |
 | --- | --- | --- |
 | First Hunt | Bring down a monster yourself | 50 |
-| Armory | Bring one down with each of the six branches: blade, greatsword, spear, dagger, hammer, scythe | 600 |
+| Armory | Bring one down with each of six branches (any six of the seven) | 600 |
 | Three in One | Hit three or more monsters with one heavy blow | 200 |
 | Not So Fast | Break off a monster's attack with a full heavy blow | 200 |
 | Meant for You | Land a special weapon's own heavy blow | 400 |
