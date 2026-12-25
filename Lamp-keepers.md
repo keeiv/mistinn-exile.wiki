@@ -109,7 +109,7 @@ An optional choice for a new singleplayer world, made for practice and nothing e
 
 - **Who to ask**: Clare, by the hunt board in the square, has eleven **veteran** beasts to send you after; Maren, in the hall, keeps the story's own opponents.
 - **How hard**: Trial, Spar, Nightmare or Veteran. 3412 gives no trials, and meets you as a Veteran only after five fights.
-- **The kit**: choose the four weapons, the four pouches and the gear you carry; whatever you leave is laid out by the village. Tourniquets, splints, the surgery kit and the armour repair kit are packed in the rig, a hold of `R` away; the skytow case is on your belt, both bugs home.
+- **The kit**: choose the four weapons, the four pouches and the gear you carry; whatever you leave is laid out by the village. Tourniquets, splints, the surgery kit and the armour repair kit are packed in the rig, a hold of `R` away. The scabbard and the case have places of their own: carry a longsword without choosing a scabbard and the village lays out one of the same metal; leave the belt alone and a skytow case hangs there as before, its bugs all home.
 - **The fight**: six strokes of the drum see you out, and after the opening (Esc skips it) the fight is on. Each opponent remembers every fight it has had with you.
 - **A loss is not a death**: press Enter while the result shows and you face the same opponent again at once; leave it and you are back in the village, whole.
 - **The reward**: no achievements, bestiary entries or salt are earned here. A win is paid in **tallies**, spent at the store by the gate on goods the porter carries to another world of yours.
