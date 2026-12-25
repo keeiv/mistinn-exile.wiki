@@ -1,8 +1,8 @@
 <sub>[中文](成就) · English</sub>
 
-The ninety-eight achievements and their tabs.
+The ninety-nine achievements and their tabs.
 
-Ninety-eight of them (five hidden), from the first hunt, a monster down with each of six branches and three hit by one heavy blow, to bringing down the Gloamkeeper, the Drowned Toller and the Wheelbound, taking a pirate ship, holding the shore, bringing down an elite of three affixes, the story's two endings, the salt vein in the Nether and the anchor chain in the End, the end of the Path of Longing, and every step of An Epic Written.
+Ninety-nine of them (six hidden), from the first hunt, a monster down with each of six branches and three hit by one heavy blow, to bringing down the Gloamkeeper, the Drowned Toller and the Wheelbound, taking a pirate ship, holding the shore, bringing down an elite of three affixes, the story's two endings, the salt vein in the Nether and the anchor chain in the End, the end of the Path of Longing, and every step of An Epic Written.
 
 ## Where to find them
 
@@ -36,6 +36,7 @@ Weapons, footwork, stats and elites.
 | Naturalist | Complete the bestiary | 800 |
 | Riven and Fallen | Kill a riven great beast | 300 |
 | As Bad as It Gets | Kill a great beast riven to level 10 | 1500 |
+| 天下潔 | Hidden, and how it is earned is not told. If petals start coming down out of a clear sky, step to one side | 514 |
 | Measured Twice | Earn a gold crown by killing a great beast large or small enough | 300 |
 | Nothing Left to Learn | Earn all four marks against one kind of great beast | 1000 |
 | Awake in the Hand | Unbind the first step of a weapon at the stand | 300 |
