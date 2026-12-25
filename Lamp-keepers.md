@@ -119,4 +119,4 @@ The story's opponents, each with a score of its own:
 - **The Gloamkeeper**: lamp oil carried to the lamp room at sea, and the lamp dies as it is being filled.
 - **The Drowned Toller**: a new bell rope carried up the fog-bell station, and the bell tolls before the rope is tied.
 - **The Wheelbound**: a sack of salt carried into the dead salt works, the grate comes down behind, and the wheel turns round by itself.
-- **3412**: a nap beside the golden bell, and behind closed eyes someone is waiting who draws when you do.
+- **3412**: a nap beside the golden bell, and behind closed eyes someone is waiting who draws when you do. They favour the longsword, with every other weapon still to hand. When the blade is back in its scabbard and they stand still, a blow from the front gets a drawing cut for an answer; from behind, it breaks the stance. With skytows left they haul themselves into the air, come down blade first and whirl twice on landing. Cut them while the silk is taut and it still snaps.

@@ -52,9 +52,25 @@ The scabbard hangs at the left hip (the right, if you are left-handed) and turns
 | `Shift` + forward + left-click | Among other cuts, with a bright edge | A thrust; land it and you leap off the foe and **fall on it** from above, at the cost of one step |
 | `C` | Sheathed, with a bright edge and both skytows home | The same fall, hung from their silk |
 
+- **Scabbards**: a scabbard has its own slot, to the right of the safe box, and right-clicking with one in hand hangs it at your hip too. Without one a longsword can only swing, falter and cut on the way out, and builds no spirit. Longswords you make come bare. Those you find come with a scabbard of their own material. All nine materials have one: `..X` / `.PS` / `P..` (`P` planks, `S` string, `X` the material), netherite and up at the smithing table.
+- **Blade and scabbard**: any scabbard takes any longsword, and how far apart their materials are changes damage and wear. Left-click cuts, faltering cuts and the cut on the way out go by the blade alone. A scabbard harder than the blade makes drawing cuts deeper but wears the edge. A softer one makes them weaker and wears itself down until it is gone.
+
+  | Scabbard and blade | Drawing cuts | Other spirit moves | Scabbard wear per draw |
+  | --- | --- | --- | --- |
+  | Same material | +4% | +2% | 1 |
+  | Scabbard one step harder / two or more | +6% / +12% | +3% / +6% | 1, and 1 more on the blade |
+  | Scabbard one / two / three steps softer | −8% / −16% / −24% | −4% / −8% / −12% | 2 / 3 / 4 |
+  | Wooden blade, diamond scabbard | +12% | +6% | 1, and 1 more on the blade |
+  | Diamond blade, wooden scabbard | −24% | −12% | 4 |
+
+  The scabbard also holds the spirit. Left-click cuts build it at ×0.8 in wood, 0.9 in stone, 1 in iron, 1.05 in diamond, 1.1 in netherite and 1.15 in high-carbon or better. A wooden scabbard keeps the edge no brighter than white, a stone one yellow, iron and up red.
 - **The edge**: white, yellow, red. Each step makes every cut deeper, 12% at red. Left unused it fades a step at a time, and another longsword starts from nothing.
 - **Out of spirit**: right-click still swings, but it is a light cut that leads nowhere.
 - **The off hand**: with a torch or the like in it, right-click at a block uses that first, and cuts only if there is nothing for it to do.
+
+## Drawing and stowing
+
+Weapons and tools on the hotbar hang on you, on the back, at the hip or in the small of the back, and a longsword rests in its scabbard. Choose one and the hand goes there for it; it can be swung once it is out and held true, and a click made too early is kept until then. Choosing something else hangs it up first. Daggers are quick, heavy arms slow; a hurt or broken arm takes longer.
 
 ## Stamina
 

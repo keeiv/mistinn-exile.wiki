@@ -18,7 +18,7 @@ Seven branches (blade, greatsword, spear, dagger, hammer, scythe, longsword) in 
 | Dagger | Two crossing cuts in one swing | 2.6 | 2.6 | 1×2 | `X` / `#` |
 | Hammer | Wound up at the side, then swept across; extra knockback | 0.8 | 3 | 2×3 | `XXX` / `X#X` / `.#.` |
 | Scythe | Two-handed, reaped up from lower left to upper right | 1.0 | 3.8 | 2×4 | `XXX` / `..#` / `.#.` |
-| Longsword | Three cuts on left-click; spirit moves on right-click, see [Longswords](Combat#longswords) | 1.4 | 3.5 | 1×4 | `..X` / `.XP` / `#P.` (`P` any planks, for the scabbard) |
+| Longsword | Three cuts on left-click; spirit moves on right-click, see [Longswords](Combat#longswords) | 1.4 | 3.5 | 1×4 | `..X` / `.XP` / `#P.` (`P` any planks, for the hilt); it comes bare, [make a scabbard for it](Combat#longswords) |
 
 The material sets damage, durability and tier:
 
