@@ -147,7 +147,7 @@ The tillers' trading elder sells two tools besides; see [Tillers and homesteads]
 | Gilt Dust | Scatter it: for fifteen seconds the fog's creatures within 10 blocks shine through the mist. Dust from a Gilt Moth's wings in a small bottle; a supply drop now and then holds one too. |
 | Rime Bell Shard | Strike it: the fog's creatures within 5 blocks are badly slowed for five seconds and start to freeze. It can no longer be found, but any you still have will work. |
 | The Hunter's Guide | Placed in your hotbar the first time you join; see [Getting started](Getting-started#when-you-wake). |
-| Old Hunter's Tag | An earlier hunter's tag, one under each of the three salt cairns on the salt road, with the last words they left; see [Story and modes](Story-and-modes#the-salt-road-and-the-answer). |
+| Old Hunter's Tag | An earlier hunter's tag, one under each of the three salt cairns on the salt road, with the last words they left; see [Story and modes](Story-and-modes#the-salt-road-and-the-answer). Those who lose themselves in thought with one in hand at night sometimes feel that they are not the one holding it. |
 | Unsent Letter | Twelve letters hidden in An Epic Written; see [Story and modes](Story-and-modes#an-epic-written). |
 | Pack Seal | Given once An Epic Written is written, to seal gear into the Epic's Pack; see [Story and modes](Story-and-modes#an-epic-written). |
 
