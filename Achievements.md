@@ -1,8 +1,8 @@
 <sub>[中文](成就) · English</sub>
 
-The ninety-nine achievements and their tabs.
+The hundred achievements and their tabs.
 
-Ninety-nine of them (five hidden), from the first hunt, a monster down with each of six branches and three hit by one heavy blow, to bringing down the Gloamkeeper, the Drowned Toller and the Wheelbound, taking a pirate ship, holding the shore, bringing down an elite of three affixes, the story's two endings, the salt vein in the Nether and the anchor chain in the End, the end of the Path of Longing, and every step of An Epic Written.
+A hundred of them (five hidden), from the first hunt, a monster down with each of six branches and three hit by one heavy blow, to bringing down the Gloamkeeper, the Drowned Toller and the Wheelbound, taking a pirate ship, holding the shore, bringing down an elite of three affixes, the story's two endings, the salt vein in the Nether and the anchor chain in the End, the end of the Path of Longing, and every step of An Epic Written.
 
 ## Where to find them
 
@@ -32,6 +32,7 @@ Weapons, footwork, stats and elites.
 | Elite Hunter | Kill an elite | 300 |
 | Triple Threat | Kill an elite with three affixes | 900 |
 | Bounty Hunter | Bring down an elite the anchor station put a bounty on | 500 |
+| Old Scores | Settle the score with a creature that once killed you | 500 |
 | Pinch of Salt | Stagger three or more monsters with one salt bomb | 200 |
 | Naturalist | Complete the bestiary | 800 |
 | Riven and Fallen | Kill a riven great beast | 300 |

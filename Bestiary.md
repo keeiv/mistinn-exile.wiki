@@ -2,9 +2,9 @@
 
 Every quarry the guide's bestiary keeps: what it is, its weakness, the tell before it strikes, and what it leaves behind.
 
-T​‌​‌​‌​​​‌‌​‌​​​​‌‌​​‌​‌​​‌​​​​​​‌‌‌​​‌‌​‌‌​‌​‌‌​‌‌‌‌​​‌​​‌​​​​​​‌‌​‌​​‌​‌‌‌​​‌‌​​‌​​​​​​‌‌‌​​​​​‌‌​​​​‌​‌‌‌​​​​​‌‌​​‌​‌​‌‌‌​​‌​​​‌​‌‌‌​​​‌​​​​​​‌​​​​​‌​​‌​​​​​​‌‌‌​​​​​‌‌​​‌​‌​‌‌​‌‌‌​​​‌​​​​​​‌‌​​​​‌​‌‌​​​‌​​‌‌​‌‌‌‌​‌‌‌​‌‌​​‌‌​​‌​‌​​‌​​​​​​‌‌​‌​​‌​‌‌‌​‌​​​​‌​​​​​​‌‌​‌​​‌​‌‌‌​​‌‌​​‌​​​​​​‌‌​​​‌‌​‌‌​‌‌‌‌​‌‌‌​​‌​​‌‌‌​​‌​​‌‌​​‌​‌​‌‌​​​‌‌​‌‌‌​‌​​​‌‌​‌​​‌​‌‌​‌‌‌​​‌‌​​‌‌‌​​‌​‌‌‌​he bestiary keeps 63 kinds. The guide writes a page only once you have touched the thing yourself: struck by it, striking it, or it winding up at you, and it notes the name and what it is; one kill tells the weakness, five tell the tell. Set out here as the guide words it, by where each is met.
+T​‌​‌​‌​​​‌‌​‌​​​​‌‌​​‌​‌​​‌​​​​​​‌‌‌​​‌‌​‌‌​‌​‌‌​‌‌‌‌​​‌​​‌​​​​​​‌‌​‌​​‌​‌‌‌​​‌‌​​‌​​​​​​‌‌‌​​​​​‌‌​​​​‌​‌‌‌​​​​​‌‌​​‌​‌​‌‌‌​​‌​​​‌​‌‌‌​​​‌​​​​​​‌​​​​​‌​​‌​​​​​​‌‌‌​​​​​‌‌​​‌​‌​‌‌​‌‌‌​​​‌​​​​​​‌‌​​​​‌​‌‌​​​‌​​‌‌​‌‌‌‌​‌‌‌​‌‌​​‌‌​​‌​‌​​‌​​​​​​‌‌​‌​​‌​‌‌‌​‌​​​​‌​​​​​​‌‌​‌​​‌​‌‌‌​​‌‌​​‌​​​​​​‌‌​​​‌‌​‌‌​‌‌‌‌​‌‌‌​​‌​​‌‌‌​​‌​​‌‌​​‌​‌​‌‌​​​‌‌​‌‌‌​‌​​​‌‌​‌​​‌​‌‌​‌‌‌​​‌‌​​‌‌‌​​‌​‌‌‌​he bestiary keeps 70 kinds. The guide writes a page only once you have touched the thing yourself: struck by it, striking it, or it winding up at you, and it notes the name and what it is; one kill tells the weakness, five tell the tell. Set out here as the guide words it, by where each is met.
 
-- The guide's Bestiary bookmark groups them by the same places: the shore's, the three keepers, the pirates and bandits, the rift's, Terra's, the lantern fen's and the ochre spires', the deep places', the great beasts of the wilds, and the zombies, skeletons, spiders, creepers and others found everywhere.
+- The guide's Bestiary bookmark groups them by the same places: the shore's, the three keepers, the pirates and bandits, the rift's, Terra's, the lantern fen's and the ochre spires', the deep places', the great beasts of the wilds, and the zombies, skeletons, spiders, creepers, phantoms, witches and others found everywhere.
 - Each page keeps the name, a picture that turns after the pointer, and what it is.
 - A boss such as a keeper, the Crown Elder or the rift herald tells everything once brought down.
 - Hunters within 24 blocks share the count.
@@ -790,6 +790,55 @@ A bell of rust and verdigris with a dim lamp burning inside, drifting slowly amo
 
 <br clear="right">
 
+### Phantom
+
+- **Kind**: Common
+- **What it is**: It comes at night for hunters who have gone days without sleep, circling high overhead.
+- **Weakness**: Any blow that lands as it dives will bring it to the ground.
+- **Tell**: When it stops circling and comes straight down, have your weapon ready.
+
+### Blaze
+
+- **Kind**: Common
+- **What it is**: It keeps to the fortresses of the Nether, hovering, and throws fire from a distance.
+- **Weakness**: Throw a snowball or a bottle of water. Its fire goes out, and down it comes.
+- **Tell**: When it flares up, three fireballs are coming, one after another.
+
+### Ghast
+
+- **Kind**: Common
+- **What it is**: It drifts over the Nether and sounds like crying. It can see you from a very long way off.
+- **Weakness**: Shoot it while its mouth is open. The fireball is lost, and it drops out of the sky.
+- **Tell**: It opens its eyes and mouth just before it spits. You can knock the fireball back.
+
+### Witch
+
+- **Kind**: Common
+- **What it is**: She lives in the swamps and throws potions. Hurt, she drinks one to mend herself.
+- **Weakness**: Hit her while she is drinking. The bottle breaks and she gets nothing from it.
+- **Tell**: A bottle at her lips means she is mending. A bottle held up is for you, so step aside.
+
+### Evoker
+
+- **Kind**: Common
+- **What it is**: An illager who never fights hand to hand. Fangs and vexes do it for him.
+- **Weakness**: Reach him and hit him while his arms are up, and the spell is broken.
+- **Tell**: Fangs come up in a line towards you, or in a ring if you are close. Don't stand still.
+
+### Pillager
+
+- **Kind**: Common
+- **What it is**: Illagers with crossbows, who go about in bands.
+- **Weakness**: Get in close while the string is being drawn. A hit then and it has to start again.
+- **Tell**: Once the crossbow is loaded and raised, the bolt comes at once.
+
+### Guardian
+
+- **Kind**: Common
+- **What it is**: A big one-eyed fish that guards the monuments under the sea.
+- **Weakness**: While its beam is on you, it can't defend itself. Hit it then and the beam breaks.
+- **Tell**: The beam hurts once it changes colour. Get behind something and it loses you. Don't touch its spines when they are out.
+
 ## Vanilla monsters and executions
 
 The game's own monsters are remade too: their voices lower and more savage, their movement and poses remade for each rig. They stalk low once they have a hunter, and every melee blow has a windup you can see and hear, and roll away from; a hunter whose legs are both destroyed is executed.
@@ -860,6 +909,22 @@ They understand throwables too:
 - A flash finds the clever ones with an arm across their eyes (you see it go up), and a raised shield takes most of it.
 - When they throw a flashbang themselves they lead your movement.
 
+### Openings
+
+Strike one of these at the right moment, however lightly, and it loses what it was doing and staggers:
+
+| Creature | When | What happens |
+| --- | --- | --- |
+| Phantom | While it dives at you | It drops out of the sky and lies there for two and a half seconds |
+| Witch | While she drinks a potion | The bottle breaks, she gets nothing of it, and is stunned for two seconds |
+| Evoker | While its arms are up in a spell | The spell is lost: no fangs, no vexes, and it is stunned for two seconds |
+| Blaze | Any time, with a snowball or a splash of water | Its fire goes out: it drops, stunned for three seconds, and the fireballs it was readying are gone |
+| Ghast | While its mouth is open for a fireball | The fireball never comes, and it falls and cannot rise for four seconds |
+| Guardian | While its beam is on you | The beam breaks and it cannot move for two and a half seconds. An elder guardian does not mind |
+| Pillager | While it winds its crossbow | The string slips and must be wound again, and it is stunned for two seconds |
+
+- One that has been caught is on its guard for ten seconds. Blades, arrows, shot and anything thrown all count.
+
 ### Executions
 
 When both legs are destroyed, a monster in reach pins the hunter and kills them. Each family has its own paired move:
@@ -896,7 +961,22 @@ Zombies of every kind, skeletons of every kind, spiders, endermen and wither ske
 | Mistwalker | Struck by a hunter, 35% of the time it goes into the fog and steps out beside or behind you (once in three seconds; never mid-windup, staggered or in a finisher) |
 | Volatile | A breath and a half after it dies it bursts: white salt gathers and hisses first, so back off |
 | Warchief | Once it is after a hunter, its kind within 12 blocks go faster and hit harder, and those with no quarry join in |
+| Bonebreaker | A blow on an arm or a leg breaks the bone half the time (less on Easy, more at Rust Anchor); bring splints |
+| Saltcrusted | Grown over with salt: a blow does four tenths of its damage. Whatever staggers it (a full heavy blow, a perfect parry, a salt bomb) cracks the crust, and for eight seconds every blow does its whole |
+| Hushed | It makes no sound walking or hurt, and gives no cry before it strikes: watch how it moves. Nor does it call others to it |
 
 - While an elite is fighting you (or you it), hunters within 24 blocks see its golden bar at the top of the screen.
 - An elite that turns into another monster in water or in the cold is the same elite still, with its affixes, its wounds and its name.
 - An elite pays (its affixes + 1) times its kind's salt, counting the extra life; brought down by a hunter, each affix has a 60% chance to leave something: salt, a tourniquet, a splint, painkillers, now and then a surgery kit or a potent injector.
+
+## Your nemesis
+
+A creature of a kind that may be an elite becomes your **nemesis** once it has killed you, with a red "[Nemesis]" before its name.
+
+- An ordinary one becomes an elite, and an elite gains an affix; each further time it kills you it gains another, up to three, and is healed whole.
+- It never despawns and does not burn in the sun. With nobody to fight, it walks back to where you fell and loiters there.
+- A red skull marks it on the minimap and the large map, or where it was last seen while it is far off. Only you see yours.
+- It knows you: it sees you from half again as far as its kind does, and leaves whoever it was after for you. Behind a wall, down, or stalking with your night-vision goggles, you are as hidden from it as from any other.
+- Its bar is red, and counts how many times it has killed you.
+- Settling it pays 160 to 400 salt on top of an elite's (more the more often it has killed you, up to five), shared with those fighting beside you within 32 blocks. Be there yourself for the achievement Old Scores.
+- You have one at a time. None comes of a training world, head-on fights, the salt board, an expedition or Peaceful; nor of a bounty, the land's big game, or a creature with a name of its own.

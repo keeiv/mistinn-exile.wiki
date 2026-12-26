@@ -43,7 +43,7 @@ The content level, the acoustics and the other options are in Mistinn Settings o
 
 Rust Anchor Station drops its hunters into the forbidden zone from beyond the edge. Where you wake is a hunter drop station, long since wrecked or built by someone in the station's likeness; see [Places](Places#hunter-drop-stations).
 
-- **The Hunter's Guide**: placed in your hotbar the first time you join; `B` opens it too. Sixty-eight pages on the world, the mission, the rules and what you hunt, with the stats, the skill tree, the recipes, supply, the bestiary and the achievements.
+- **The Hunter's Guide**: placed in your hotbar the first time you join; `B` opens it too. Eighty-one pages on the world, the mission, the rules and what you hunt, with the stats, the skill tree, the recipes, supply, the bestiary and the achievements.
 - **Salt**: the shore's currency. A hostile creature gives salt equal to its maximum health; others give a fifth (at least 1), and an elite that again for each of its affixes. Salt found in structures is worth 10 each when used. The salt you carry is left in a grave when you die; see [Combat](Combat#death-and-the-end-of-the-mission).
 - **Golden bells**: ring one and it is where you come back, and your body is restored; see [Combat](Combat#golden-bells).
 
@@ -96,8 +96,8 @@ When the relay cannot be reached, the screen switches to a direct connection: en
 - **Growing together**: major skills (the ones a rust god salt unlocks, such as the slide) belong to the whole team: when one hunter learns one, everyone has it, those who join later included. Minor skills and salt are still each hunter's own. Major skills already learned in an old world are handed to the others the next time they arrive.
 - **No friendly fire**: the first time a world is loaded, friendly fire is turned off (old worlds too); the host can turn it back on with `/gamerule pvp true`.
 - **Knowing who is who**: every hunter's name has a colour of its own (name tag, chat, player list), and the minimap marks the others in the same colour, pinned to its edge when they are far.
-- **The team panel**: under the minimap, every other hunter. A square in their colour comes before their name, a health bar under it (blinking below a third), and to the right an arrow toward them, turned with your view, and how far. A teammate who is down shows in blinking red with the seconds they have before they bleed out; one in another world (the Nether, say) says so.
-- **Marks for the team**: press `G` to mark what is under the crosshair, up to 160 blocks off. On a creature the mark rides on it and reads Enemy; on a thing on the ground, Item. The whole team sees it in your colour with how far it is and who made it, blinking on the minimap too, for twelve seconds; when it is out of view a small pointer round the crosshair shows which way. Three each at most.
+- **The team panel**: under the minimap, every other hunter: a square in their colour before their name, a health bar under it (blinking below a third) with small signs beside it for what is wrong with them (a drop for a wound still bleeding, a snapped bone for one with no splint, a cross for a part that is gone), and to the right an arrow toward them, turned with your view, and how far. A teammate who is down shows in blinking red with the seconds they have before they bleed out; one in another world (the Nether, say) says so.
+- **Marks for the team**: press `G` to mark what is under the crosshair, up to 160 blocks off. On a creature the mark rides on it and gives its name; on a thing on the ground, what it is and how many. A teammate too far off to make it out sees only Enemy or Item. The whole team sees it in your colour with how far it is and who made it, blinking on the minimap too, for twelve seconds; when it is out of view a small pointer round the crosshair shows which way. Three each at most. **Press it twice** for a red danger mark, to warn the others off.
 - **Marker beacons**: a torch, an iron ingot and a stick in a column make two. Plant one to mark a place: everyone's minimap draws it, and looking its way shows its name and distance over it (within a thousand blocks). Name it at an anvil; it takes its planter's colour, and a dye right-clicked onto it changes the colour. A world keeps 64; past that the oldest goes.
 
 Story worlds remember whether the keeper has fallen and the salt block has been turned in. Friends who join later can continue their own objectives when they reach those steps.
@@ -137,7 +137,7 @@ Taiwanese Traditional Chinese, British English and Japanese, each written and po
 | Tap use with a weapon | Use what the other hand holds: place a torch or a block, throw a snowball or an ender pearl |
 | Crouch while running | Slide (once learned) |
 | Hold `R` | Quick-use wheel: food, medicine and repair kits in the pockets and rig, used where they lie; move the mouse to pick, let go or left-click to use; right-click, or bring it back to the middle and let go, to put it away; keep walking |
-| `G` | Mark what is under the crosshair (a place, a creature or a thing) for the whole team |
+| `G` | Mark what is under the crosshair (a place, a creature or a thing) for the whole team; twice, a danger mark |
 | Hold `F` (by a downed teammate) | Bring them back where they lie, ten seconds |
 | `H` (by a downed teammate) | Drag them along while bringing them back, ten seconds; `H` again lets go |
 | `M` | Open the map (the land seen, homesteads, Terra, rifts, bounties and supply drops; click a homestead to travel) |
