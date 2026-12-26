@@ -6,7 +6,7 @@ A hundred and one of them (five hidden), from the first hunt, a monster down wit
 
 ## Where to find them
 
-Achievements are the game's own **advancements**: press `L` and the mod's achievements are on six tabs: **the Hunt**, **the Mist Shore**, **Survival**, **Afar**, **the Path of Longing**, which shows only in a world of the way or for a hunter who has walked it, and **An Epic Written**, which shows only in a world of the epic or for a hunter whose pack carries its achievements. The guide's deeds bookmark opens the hunt's tab.
+Achievements are the game's own **advancements**: press `L` and the mod's achievements are on six tabs, with one more for [the hardest challenges](#the-hardest-challenges). The six are **the Hunt**, **the Mist Shore**, **Survival**, **Afar**, **the Path of Longing**, which shows only in a world of the way or for a hunter who has walked it, and **An Epic Written**, which shows only in a world of the epic or for a hunter whose pack carries its achievements. The guide's deeds bookmark opens the hunt's tab.
 
 When you do something worth remembering, the game's toast shows at the top right (left of the minimap, so neither hides the other), a bell chimes and some salt is paid (the first time only); the chat tells everyone who earned what, as it does for the game's own advancements (hover the name for what it asks; `/gamerule show_advancement_messages false` turns it off). The Armory shows how many of the six weapon branches are done.
 
@@ -164,3 +164,63 @@ Only in a world of the epic, or for a hunter whose pack carries these.
 | An Epic Written | Write the last page's title | 5000 |
 
 The epic's achievements are sealed into the pack with its gear: in a world where the pack can be opened (your own single-player Road of Rust or Free exploration), they are recorded as you come in, and their tab appears; achievements carried in this way pay no salt.
+
+## The hardest challenges
+
+The achievements screen has one more tab for the hardest challenges, with frames and pictures of their own; they are not counted among the hundred and one. All thirty-one can be seen from the start: hover one for what it asks, what it gives and how far you are. Besides salt, each teaches you a skill that isn't on the Hunter's Chart.
+
+- **Which worlds count**: only those on Normal or Rust Anchor.
+- **Where veterans are found**: about one in 48 of the great beasts met in the wild is a veteran (one in 32 with the game's own difficulty on Hard), and is named so. Where a challenge asks for a veteran or one riven to level 10, either will do.
+- **Head-On**: what you meet there is written down first. You have the skill in every singleplayer world of your own, and the salt once, in one on Normal or Rust Anchor. Nothing is brought to someone else's server, so the last challenge there doesn't ask for the ones only Head-On has.
+- **Where the skills are**: behind the icon at the top right of the Hunter's Chart. Click one you have learnt to put it away, and again to bring it back. They do nothing in Head-On or on the salt board.
+
+### Combat
+
+| Challenge | What it asks | Salt | Skill learnt |
+| --- | --- | --- | --- |
+| Hush Now | Kill a warden with nothing but melee weapons, without being touched once. | 5000 | **Listening**: Whilst you crouch, enemies within 24 blocks show in outline. Darkness and blindness don't touch you. |
+| Overdressed | Kill the Child of the Rift alone, wearing no armour at all. | 6000 | **Nothing to Lose**: Hits on a part with no armour do 40% less. |
+| Before the Kettle Boils | Kill a great beast riven to level 10 alone, within four minutes. | 6000 | **Opening Lines**: You deal 25% more damage for the first minute of a fight. |
+| Not a Hair | Alone and unhurt, kill a great beast that is a veteran or riven to level 10. Any Head-On fight won at Veteran counts too. | 8000 | **That One Didn't Count**: Every 45 s, the first attack to hit you does nothing. |
+| Dull as Ditchwater | Alone, kill a great beast that is a veteran or riven to level 10, using only melee weapons that have already gone blunt. | 8000 | **Still a Blade**: A blunt weapon keeps 75% of its damage instead of 40%, and goes blunt half as fast. |
+| One After Another | Bring down five great beasts in one run, every one of them riven to level 10. | 10000 | **No Time to Breathe**: Your stamina starts coming back almost as soon as you spend it. |
+| Three Lamps, One Night | In Head-On, beat the Gloamkeeper, the Drowned Toller and the Wheelbound at Veteran, one after another. Lose or leave, and it starts over. | 10000 | **Afterglow**: When a great foe falls, your stamina refills and a quarter of your health comes back. |
+| Empty Pockets | In Head-On, beat 3412 at Veteran without treating a wound, eating or drinking. | 12000 | **Blood for Blood**: Every melee hit mends your worst-hurt part a little. |
+| Everyone on the List | In Head-On, beat every opponent on the list at Veteran. | 16000 | **Old Acquaintance**: You deal 20% more damage to great foes. |
+| Not a Scratch | In Head-On, beat 3412 at Veteran without being hurt. | 20000 | **The Shadow's Answer**: When you dodge or perfectly parry an attack, your shadow strikes back for 60% of your damage. |
+
+### Footwork
+
+| Challenge | What it asks | Salt | Skill learnt |
+| --- | --- | --- | --- |
+| Coming Through | Dodge the attacks of four different kinds of enemy in a single roll. | 4000 | **Somersault**: You can roll in mid-air, once before you land. |
+| Return to Sender | Knock aside 25 enemy arrows in a row without being hurt. | 5000 | **Undeliverable**: Arrows you knock aside fly back at whoever shot them, twice as hard. |
+| The Floor Is Lava | Land five full blows on a great foe without touching the ground. Great foes are great beasts, keepers and the like. | 5000 | **One Step More**: Jump again in mid-air, for a little stamina. |
+| A Breath of Fresh Air | In the Nether, get 3,000 blocks from where you set out, on foot and unhurt. Walking on the roof doesn't count. | 6000 | **Cool Head**: Fire and lava do 70% less, and you stop burning within a second. |
+| Twenty Times No | Perfectly parry 20 attacks from great foes in a row, without being hurt or blocking too early. | 8000 | **On All Sides**: Perfect parries are easier to time, and you can block from behind. |
+| High and Dry | Stay unhurt through a whole fog tide, and kill 40 hostile creatures before dawn. | 10000 | **At Home in the Fog**: At night, creatures notice you from half as far. Your first hit on an unhurt enemy, struck crouching before it sees you, does double damage. |
+| Fifty Near Misses | Dodge 50 attacks from great foes in a row without being hurt. | 10000 | **Still Water**: When you dodge or perfectly parry an attack, enemies within 5 blocks slow down for 1.5 s. |
+| Just Walking | Win the same fight as Not a Hair, without rolling, blocking, sliding or using the Skytow. | 12000 | **Stroll**: Whenever you aren't sprinting, you walk 15% faster and stamina comes back half as fast again. |
+| Twelve Words | In Head-On, beat 3412 at Nightmare or above, with twelve perfect parries in that one fight. | 12000 | **Watertight**: A perfect parry lets nothing through, even from a great foe. |
+| Three Quiet Days | Win three fights in a row the way Not a Hair asks. Any scratch in one of them starts the count over. | 16000 | **Up Close**: Within 3 blocks of a great foe, its attacks do 20% less and nothing knocks you back. |
+
+### The long haul
+
+| Challenge | What it asks | Salt | Skill learnt |
+| --- | --- | --- | --- |
+| Twenty Nights | Live through 20 fog tides. | 6000 | **Salt Wind**: Enemies you kill leave 30% more salt. |
+| Home Every Time | Get out of 30 expeditions safely in a row. | 8000 | **Packed Light**: Backpacks and rigs slow you 40% less, and you search half as fast again. |
+| How Many Pairs of Boots | Travel 300 km on your own two feet. | 6000 | **Knows the Way**: You walk straight up a block without jumping, and sprinting costs half the stamina. |
+| Still Standing | Kill 2,000 hostile creatures without going down once. | 8000 | **Stubborn**: Your body mends by itself twice as fast, and a wound stops bleeding after 20 s. |
+| Ten Thousand | Kill 10,000 hostile creatures. Those from spawners don't count. | 10000 | **Tidying Up**: Ordinary enemies fall at once when your melee hit leaves them under 15% health. |
+| Three Hundred Entries | Kill 300 great beasts. | 12000 | **One for the Road**: Every hunt brings you one more share of materials. |
+| Every Road Walked | Walk all eight roads of the Hunter's Chart to their ends. | 12000 | **Off the Chart**: Strength, Speed, Constitution and Intellect each gain 2, even past the limit. |
+| All Seven Awake | Unbind all five steps of a weapon of each of the seven kinds. | 12000 | **Changing Hands**: Your first hit within 3 s of switching to another kind of weapon does 40% more. Once every 8 s. |
+| The Worst of Each | Kill every kind of great beast riven to level 10. | 16000 | **Warm Blood**: Fire, poison, wither and cold do half damage to you. |
+| The Long and the Short of It | Earn both gold crowns, largest and smallest, for every kind of great beast. | 20000 | **Taken Their Measure**: Great beasts do 15% less damage to you. |
+
+### The last
+
+| Challenge | What it asks | Salt | Skill learnt |
+| --- | --- | --- | --- |
+| A Lamp Left On | Complete every other challenge on this page. | 34120 | **Answered**: Once a day, when you are about to die, you are whole again instead. Enemies nearby are thrown back, and nothing hurts you for 3 s. |

@@ -112,7 +112,7 @@ An optional choice for a new singleplayer world, made for practice and nothing e
 - **The kit**: choose the four weapons, the four pouches and the gear you carry; whatever you leave is laid out by the village. Tourniquets, splints, the surgery kit and the armour repair kit are packed in the rig, a hold of `R` away. The scabbard and the case have places of their own: carry a longsword without choosing a scabbard and the village lays out one of the same metal; leave the belt alone and a skytow case hangs there as before, its bugs all home.
 - **The fight**: six strokes of the drum see you out, and after the opening (Esc skips it) the fight is on. Each opponent remembers every fight it has had with you.
 - **A loss is not a death**: press Enter while the result shows and you face the same opponent again at once; leave it and you are back in the village, whole.
-- **The reward**: no achievements, bestiary entries or salt are earned here. A win is paid in **tallies**, spent at the store by the gate on goods the porter carries to another world of yours.
+- **The reward**: no salt, bestiary entries or ordinary achievements are earned here, only a few of [the hardest challenges](Achievements#the-hardest-challenges). A win is paid in **tallies**, spent at the store by the gate on goods the porter carries to another world of yours.
 
 The story's opponents, each with a score of its own:
 
