@@ -52,6 +52,8 @@ Each mends the worn body armour or helmet, so every kind comes as an armour kit 
 
 Salt also repairs gear at an anvil.
 
+- **Whetstone** (two cobblestone or the like + flint): opens your pack to pick a worn weapon; you sit down and have it fully sharp in 2 seconds. 12 uses; a supply drop can bring one too. Coarse side first, then the fine. See [Sharpness](Weapons#sharpness).
+
 ## Throwables
 
 Throwing is held:
@@ -111,7 +113,7 @@ The goggles, the detector and the mouth plate are under [Armour and tiers](Armou
 
 The guide's Supply tab orders from the anchor station for salt; click once to choose and again to order:
 
-tourniquets, a splint, an iron limb, painkillers, a potent injector, a surgery kit, paper cartridges, salt bombs, flares, a bell lure, a ring smoke, flashbangs, tier III armour and helmet repair kits, the mouth armour plate and the night-vision goggles, 50 to 600 salt each.
+tourniquets, a splint, an iron limb, painkillers, a potent injector, a surgery kit, a whetstone, paper cartridges, salt bombs, flares, a bell lure, a ring smoke, flashbangs, tier III armour and helmet repair kits, the mouth armour plate and the night-vision goggles, 50 to 600 salt each.
 
 - A barrel holds up to three things, and more can be added until it starts to fall. Half a minute to a minute later a barrel comes down trailing smoke and fire on open ground 8 to 16 blocks from the hunter.
 - The minimap marks it until it is emptied or for ten minutes.

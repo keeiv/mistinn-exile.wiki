@@ -78,7 +78,7 @@ The minimap's marker shows only in the world it belongs to. The Salt Embers and 
 
 The second road of Story mode, single-player only and very hard. You are a crystal tiller of a Terra highland: the elders say the lattice's end is the world's end, but you have heard there is a sea past the fog.
 
-- **Setting out**: from the settlement of the highland nearest spawn, with only a stone spear and bread.
+- **Setting out**: from the settlement of the highland nearest spawn, with only a stone spear, a whetstone and bread.
 - **The way**: gather crystal dust, wake the hub, open an ancestors' ruin, hold a crystal tide, bring down the Crown Elder, and at last walk out of the highland to the sea.
 - **Difficulty**: always Rust Anchor. A tiller's food does not go damp.
 - **The fallen**: do not respawn; the next of the settlement walks on from the homestead, and a memorial lantern with the fallen one's name is set outside it, the row running from the hub out toward the highland's edge. The settlement has twelve; when all twelve have fallen, the way is cut.

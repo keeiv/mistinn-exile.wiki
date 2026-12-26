@@ -47,6 +47,19 @@ The Anchor Blade, the Sunken Bell Greatsword, the Mistwalker Spear and the Salt 
 
 Damage is the tooltip value (including the 1 point of a bare hand).
 
+## Sharpness
+
+An item has two bars: green for durability, yellow for sharpness, on red once there is none left.
+
+Every melee weapon that wears has sharpness, under one set of rules for the mod's own, the named ones, and the game's swords, axes, spears, trident and mace. It has nothing to do with durability:
+
+- **The most it can have** goes by durability, but far less steeply: wood 45, stone 70, iron 95, diamond 235, netherite 270.
+- **Only a hit takes any**: 1 for a light hit; 2 for a heavy blow, however many it reaches; 1 for each stab of a dagger's flurry; a longsword's moves take as much as they do of its durability. Iron golems, shulkers, crystal drakes and lizards, the Crown Elder and gate sentries take twice that, unless the blade is dressed with a crystal whetstone. Misses and mining take none.
+- **Damage** is untouched down to half, then falls away to 40% with none left, for light and heavy blows alike. You are told once as it drops below half, and once when it is gone.
+- Skills that save durability, and Rust Anchor's wear, count for sharpness too; Unbreaking and Mending don't.
+- **The whetstone** (two cobblestone or the like + flint, 12 uses): use it from the hand or the quick-use wheel, and your pack opens with the worn weapons lit and all else in shadow. Click one, and you sit down cross-legged, lay it over your lap and draw the stone along it three times; 2 seconds later it is fully sharp. It takes solid ground and two hands; a heavy hit, a shove, a roll or a blow of your own breaks it off.
+- A blunt weapon used on a grindstone is sharp at once, and mending one at an anvil or a homestead bench sharpens it as well.
+
 ## Special weapons
 
 The Gloamkeeper's Hook, the Mist-Lantern Staff, the Tide-Bell Maul, the Bell Clapper and the Rust Rim only answer a hunter who meets their requirements. Short of them, the weapon hits at half strength, swings slowly and gives no heavy blow; its tooltip lists the requirements, green when met and red when not.
